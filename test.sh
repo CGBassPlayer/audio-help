@@ -11,6 +11,10 @@ pages=$(find content -name '*.md' -exec grep -L '^draft: true' {} + | wc -l)
 # find, not grep --include: BusyBox grep (in the Docker image) rejects it, which made this check pass silently.
 bad=$(find "$out" -name '*.html' -exec grep -lE '<script|frontmatter|\[!|:::' {} +) || true
 [ -z "$bad" ] || fail "script tag or unconverted VitePress/alert syntax: $bad"
+css=$(find "$out" -name '*.css')
+for rule in -c-bg .prose; do
+  { [ -n "$css" ] && grep -q -e "$rule" $css; } || fail "Tailwind output lacks $rule"
+done
 guides=$(find content/*/ -name '*.md' ! -name _index.md -exec grep -L '^draft: true' {} + | wc -l)
 for page in $(find "$out" -name index.html ! -path "$out/index.html"); do
   links=$(grep -oE 'href=/(x32|sq)/[a-z0-9-]+/' "$page" | sort -u | wc -l)

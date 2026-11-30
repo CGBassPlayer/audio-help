@@ -51,3 +51,6 @@ PAGES = [
     *(f"/{s.slug}/" for s in SECTIONS),
     *(g.url for g in GUIDES),
 ]
+
+# Page background per theme, as the browser reports it.
+LIGHT, DARK = "rgb(244, 242, 236)", "rgb(20, 23, 27)"

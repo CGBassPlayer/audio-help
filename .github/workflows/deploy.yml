@@ -34,6 +34,16 @@ jobs:
           curl -sSfL "${base}/hugo_${HUGO_VERSION}_checksums.txt" | sha256sum -c --ignore-missing
           sudo dpkg -i "${deb}"
 
+      # Keep node-version in step with the Node in the Hugo image used by compose.yaml.
+      - name: Setup Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install Node packages
+        run: npm ci
+
       - name: Check rendered site
         run: ./test.sh
 

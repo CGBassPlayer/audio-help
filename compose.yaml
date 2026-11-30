@@ -1,8 +1,30 @@
 services:
-  hugo:
-    # Keep this tag in step with HUGO_VERSION in .github/workflows/deploy.yml.
+  # Tailwind needs Node packages built for this image's Alpine libc. Skips when the install is current, so a
+  # running preview keeps its packages. The musl check matters: a host install still loads through a WASM
+  # fallback here, then fails inside Hugo.
+  deps:
     image: ghcr.io/gohugoio/hugo:v0.171.0
     user: "${UID_GID:-1000:1000}"
+    volumes:
+      - .:/project
+    environment:
+      HOME: /tmp
+    entrypoint:
+      - sh
+      - -c
+      - |
+        [ node_modules/.package-lock.json -nt package-lock.json ] \
+          && ls -d node_modules/@tailwindcss/oxide-linux-*-musl >/dev/null 2>&1 && exit 0
+        npm ci
+
+  hugo:
+    # Keep this tag (also on deps) in step with HUGO_VERSION in .github/workflows/deploy.yml,
+    # and node-version there with the image's Node major.
+    image: ghcr.io/gohugoio/hugo:v0.171.0
+    user: "${UID_GID:-1000:1000}"
+    depends_on:
+      deps:
+        condition: service_completed_successfully
     command: server --bind 0.0.0.0 --noBuildLock --destination /tmp/public
     ports:
       - "127.0.0.1:1313:1313"

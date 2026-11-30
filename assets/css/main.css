@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@source "hugo_stats.json";
+
+@font-face { font-family: Barlow; font-weight: 400; font-display: swap; src: url("/fonts/barlow-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: Barlow; font-weight: 600; font-display: swap; src: url("/fonts/barlow-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: Barlow; font-weight: 700; font-display: swap; src: url("/fonts/barlow-latin-700-normal.woff2") format("woff2"); }
+
+:root {
+  color-scheme: light;
+  --c-bg: #f4f2ec; --c-fg: #16191d; --c-card: #ffffff; --c-accent: #00605a;
+  --c-key-bg: #2a2f36; --c-key-fg: #ffffff; --c-warn-bg: #fbeab5;
+}
+/* The dark values appear twice because a media query and a selector cannot share one rule. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --c-bg: #14171b; --c-fg: #e4e7ea; --c-card: #1f242a; --c-accent: #4fd1c5;
+    --c-key-bg: #3a424c; --c-key-fg: #ffffff; --c-warn-bg: #342a10;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --c-bg: #14171b; --c-fg: #e4e7ea; --c-card: #1f242a; --c-accent: #4fd1c5;
+  --c-key-bg: #3a424c; --c-key-fg: #ffffff; --c-warn-bg: #342a10;
+}
+
+@theme inline {
+  --color-bg: var(--c-bg);
+  --color-fg: var(--c-fg);
+  --color-card: var(--c-card);
+  --color-accent: var(--c-accent);
+  --color-key-bg: var(--c-key-bg);
+  --color-key-fg: var(--c-key-fg);
+  --color-warn-bg: var(--c-warn-bg);
+  --font-sans: Barlow, system-ui, sans-serif;
+}
+
+@layer base {
+  body { background: var(--c-bg); color: var(--c-fg); font-size: 1.125rem; line-height: 1.6; }
+  a { color: var(--c-accent); }
+}

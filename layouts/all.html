@@ -3,7 +3,7 @@
     {{ partial "sidebar.html" . }}
     <main>
       <h1>{{ .Title }}</h1>
-      {{ .Content }}
+      <div class="prose">{{ .Content }}</div>
       {{ if not .Lastmod.IsZero }}<p class="updated">Last Updated: <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "1/2/2006" }}</time></p>{{ end }}
     </main>
   </div>

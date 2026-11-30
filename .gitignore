@@ -12,3 +12,7 @@ resources/_gen/
 test-results/
 .venv/
 __pycache__/
+
+# Node / Tailwind
+node_modules/
+hugo_stats.json

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ site.Title }}</title>
   <meta name="description" content="{{ site.Params.description }}">
-  {{ with resources.Get "style.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+  {{ with (templates.Defer (dict "key" "global")) }}{{ partial "css.html" . }}{{ end }}
 </head>
 <body>
   <header>
