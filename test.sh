@@ -3,7 +3,7 @@
 set -eu
 out=$(mktemp -d)
 trap 'rm -rf "$out"' EXIT
-"${HUGO:-hugo}" --gc --minify --panicOnWarning --quiet -d "$out"
+"${HUGO:-hugo}" --gc --minify --panicOnWarning --noBuildLock --quiet -d "$out"
 fail() { echo "FAIL: $1" >&2; exit 1; }
 pages=$(find content -name '*.md' | wc -l)
 [ "$(find "$out" -name index.html | wc -l)" -ge "$pages" ] || fail "expected at least $pages pages"
