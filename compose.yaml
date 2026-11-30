@@ -2,7 +2,7 @@ services:
   hugo:
     # Keep this tag in step with HUGO_VERSION in .github/workflows/deploy.yml.
     image: ghcr.io/gohugoio/hugo:v0.171.0
-    command: server --bind 0.0.0.0 --noBuildLock
+    command: server --bind 0.0.0.0 --noBuildLock --destination /tmp/public
     ports:
       - "127.0.0.1:1313:1313"
     volumes:
