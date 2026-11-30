@@ -1,0 +1,10 @@
+[project]
+name = "audio-help-tests"
+version = "0"
+requires-python = ">=3.12"
+
+[dependency-groups]
+dev = ["pytest==9.2.0", "pytest-playwright==0.10.0", "playwright==1.65.2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/e2e"]

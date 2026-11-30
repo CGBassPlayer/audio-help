@@ -7,3 +7,8 @@ resources/_gen/
 .idea/*
 !.idea/codeStyles
 !.idea/runConfigurations
+
+# E2E tests
+test-results/
+.venv/
+__pycache__/

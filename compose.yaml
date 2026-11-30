@@ -2,6 +2,7 @@ services:
   hugo:
     # Keep this tag in step with HUGO_VERSION in .github/workflows/deploy.yml.
     image: ghcr.io/gohugoio/hugo:v0.171.0
+    user: "${UID_GID:-1000:1000}"
     command: server --bind 0.0.0.0 --noBuildLock --destination /tmp/public
     ports:
       - "127.0.0.1:1313:1313"
@@ -13,6 +14,35 @@ services:
     configs:
       - source: gitconfig
         target: /etc/gitconfig
+
+  # Keep the image tag in step with the playwright version in pyproject.toml.
+  e2e:
+    image: mcr.microsoft.com/playwright/python:v1.65.2-noble
+    profiles: [e2e]
+    user: "${UID_GID:-1000:1000}"
+    ipc: host
+    working_dir: /project
+    volumes:
+      - .:/project
+    environment:
+      HOME: /tmp
+      UV_PROJECT_ENVIRONMENT: /tmp/venv
+      PYTHONDONTWRITEBYTECODE: "1"
+    entrypoint:
+      - sh
+      - -c
+      - |
+        pip install --quiet --user uv==0.9.9 || exit 1
+        rc=0
+        for run in "chromium|Pixel 7" "webkit|iPhone 13"; do
+          browser=$${run%%|*}
+          /tmp/.local/bin/uv run --locked pytest -p no:cacheprovider \
+            --browser "$$browser" --device "$${run#*|}" \
+            --tracing retain-on-failure --screenshot only-on-failure \
+            --output "test-results/$$browser" "$$@" || rc=1
+        done
+        exit $$rc
+      - e2e
 
 configs:
   # Lets Git read the mounted repo when its owner differs from the container user (needed for "Last Updated").
