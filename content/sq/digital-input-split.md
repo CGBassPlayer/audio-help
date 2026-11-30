@@ -2,13 +2,10 @@
 title: Digital Input Splits
 ---
 
-# {{ $frontmatter.title }}
-
 ## With a Stagebox
 
-::: warning
-Doing a digital split with a stagebox requires that the monitor console has a second SLink port be installed using the SLink I/O Card
-:::
+> [!WARNING]
+> Doing a digital split with a stagebox requires that the monitor console has a second SLink port be installed using the SLink I/O Card
 
 **On the monitor Console:**
 
@@ -30,9 +27,8 @@ Doing a digital split with a stagebox requires that the monitor console has a se
 4. Select `SLink` on the top menu
 5. Setup your patching for your input channels
 
-::: info
-FOH will only have trim for gain control while Monitors will need to make sure to set gain correctly.
-:::
+> [!NOTE]
+> FOH will only have trim for gain control while Monitors will need to make sure to set gain correctly.
 
 ## Without a Stagebox
 

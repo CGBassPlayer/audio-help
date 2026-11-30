@@ -2,15 +2,6 @@
 title: Adding a Press Feed
 ---
 
-<!-- <script setup>
-  import { ref } from 'vue';
-  import { matrixOptions } from "./constants";
-
-  const matrixSelection = ref({name: "your desired matrix", findText: "your desired matrix"});
-</script> -->
-
-# {{ $frontmatter.title }}
-
 If the camera man is walking up to you 5 minutes before a show and asking "Can I get a line out?" you should probably tell them no. But incase you have to, here is how.
 
 > [!WARNING]
@@ -30,16 +21,6 @@ If the camera man is walking up to you 5 minutes before a show and asking "Can I
 
 > [!TIP]
 > Recommended if you are already using Matrices for your other outputs
-
-<!-- <p>
-  What Matrix?
-  <select v-model="matrixSelection">
-    <option disabled value="">Matrix Selection</option>
-    <option v-for="option in matrixOptions" :value="option">
-      {{ option.name }}
-    </option>
-  </select>
-</p> -->
 
 1. Press the Routing Button next to the screen.
 2. Press the right arrow to change the currently viewed tab to `OUTPUT`.

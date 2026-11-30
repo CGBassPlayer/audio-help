@@ -2,8 +2,6 @@
 title: Locking the Console
 ---
 
-# {{ $frontmatter.title }}
-
 You would want to lock the console if you are going to step away from it and you do not want anyone else messing with it.
 
 > [!NOTE]

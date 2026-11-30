@@ -1,4 +1,6 @@
-# About this site
+---
+title: "About this site"
+---
 
 ## Why does this exist?
 

@@ -2,8 +2,6 @@
 title: Sending a Channel to a Monitor Mix
 ---
 
-# {{ $frontmatter.title }}
-
 ## All Inputs to a Single Mix
 
 This option is for occansions where you need to build an Aux mix 1 at a time. Similar to a "Sends on Faders" Button on an X32/M32.

@@ -1,4 +1,6 @@
-# Consoles
+---
+title: "Consoles"
+---
 
 This is the of consoles we have guides for currently.
 

@@ -1,0 +1,10 @@
+{{ define "body" }}
+<main class="hero">
+  <h1>{{ .Title }}</h1>
+  <p>{{ .Params.tagline }}</p>
+  <p class="actions">
+    <a class="button" href="{{ (site.GetPage "/consoles").RelPermalink }}">Consoles</a>
+    <a class="button alt" href="{{ site.Params.repo }}">Add Guides</a>
+  </p>
+</main>
+{{ end }}
