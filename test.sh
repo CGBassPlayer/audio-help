@@ -5,6 +5,8 @@ out=$(mktemp -d)
 trap 'rm -rf "$out"' EXIT
 "${HUGO:-hugo}" --gc --minify --panicOnWarning --quiet -d "$out"
 fail() { echo "FAIL: $1" >&2; exit 1; }
+pages=$(find content -name '*.md' | wc -l)
+[ "$(find "$out" -name index.html | wc -l)" -ge "$pages" ] || fail "expected at least $pages pages"
 [ -z "$(find "$out" -name '*.html' -empty)" ] || fail "empty HTML page"
 ! grep -rqE '<script|frontmatter|\[!|:::' "$out" --include='*.html' || fail "script tag or unconverted VitePress/alert syntax"
 guides=$(find content/*/ -name '*.md' ! -name _index.md | wc -l)
