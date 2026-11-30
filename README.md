@@ -8,12 +8,21 @@ theme.
 
 ## Development
 
-Requires Hugo 0.171.0 or newer (the version pinned in `.github/workflows/deploy.yml`).
+With Docker, nothing else needs installing:
+
+```sh
+docker compose up                                      # preview at http://localhost:1313
+docker compose run --rm --entrypoint sh hugo test.sh   # build and check the output
+```
+
+Without Docker, install Hugo 0.171.0 or newer, then:
 
 ```sh
 hugo server
 ./test.sh    # build and check the output
 ```
+
+The Hugo version is pinned in both `compose.yaml` and `.github/workflows/deploy.yml`; change them together.
 
 Guides live in `content/<console>/`. Each needs a `title` in its front matter and shows up in the sidebar
 automatically.

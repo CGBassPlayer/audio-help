@@ -8,7 +8,9 @@ fail() { echo "FAIL: $1" >&2; exit 1; }
 pages=$(find content -name '*.md' | wc -l)
 [ "$(find "$out" -name index.html | wc -l)" -ge "$pages" ] || fail "expected at least $pages pages"
 [ -z "$(find "$out" -name '*.html' -empty)" ] || fail "empty HTML page"
-! grep -rqE '<script|frontmatter|\[!|:::' "$out" --include='*.html' || fail "script tag or unconverted VitePress/alert syntax"
+# find, not grep --include: BusyBox grep (in the Docker image) rejects it, which made this check pass silently.
+bad=$(find "$out" -name '*.html' -exec grep -lE '<script|frontmatter|\[!|:::' {} +) || true
+[ -z "$bad" ] || fail "script tag or unconverted VitePress/alert syntax: $bad"
 guides=$(find content/*/ -name '*.md' ! -name _index.md | wc -l)
 for page in $(find "$out" -name index.html ! -path "$out/index.html"); do
   links=$(grep -oE 'href=/(x32|sq)/[a-z0-9-]+/' "$page" | sort -u | wc -l)
