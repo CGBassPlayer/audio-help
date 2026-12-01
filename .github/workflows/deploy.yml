@@ -50,18 +50,8 @@ jobs:
       - name: Build with Hugo
         run: hugo --gc --minify --panicOnWarning
 
-      - name: Hand the built site to the e2e job
-        uses: actions/upload-artifact@v7
-        with:
-          name: public
-          path: public/
-          if-no-files-found: error
-          retention-days: 1
-          overwrite: true
-
-      # Deployed only if the e2e job also passes.
-      - name: Upload artifact
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+      # One artifact for both e2e and deploy. Pages needs this format: a single artifact.tar.
+      - name: Upload the built site
         uses: actions/upload-pages-artifact@v5
         with:
           name: site
@@ -70,20 +60,35 @@ jobs:
   # Its own job so pull requests show it, and branch protection requires it, separately from build.
   e2e:
     needs: build
+    # The only required check. GitHub counts a skipped job as passing, so this must run and fail when build does.
+    if: always()
     runs-on: ubuntu-latest
     steps:
+      - name: Require a successful build
+        if: needs.build.result != 'success'
+        run: |
+          echo "::error::build did not succeed"
+          exit 1
+
       - name: Checkout
         uses: actions/checkout@v7
 
       - name: Download the built site
         uses: actions/download-artifact@v8
         with:
-          name: public
-          path: public/
+          name: site
+          path: ${{ runner.temp }}/site
+
+      - name: Unpack the built site
+        run: mkdir -p public && tar -xf "$RUNNER_TEMP/site/artifact.tar" -C public
 
       # Not e2e.sh: this tests the files from the build job instead of rebuilding.
       - name: End-to-end tests
         run: UID_GID="$(id -u):$(id -g)" docker compose run --rm e2e
+
+      - name: Test report
+        if: ${{ !cancelled() && needs.build.result == 'success' }}
+        run: python3 tests/e2e/junit_summary.py test-results/chromium.xml test-results/webkit.xml >> "$GITHUB_STEP_SUMMARY"
 
       - name: Keep traces from failed tests
         if: failure()

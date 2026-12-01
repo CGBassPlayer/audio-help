@@ -61,7 +61,7 @@ services:
           /tmp/.local/bin/uv run --locked pytest -n auto -p no:cacheprovider \
             --browser "$$browser" --device "$${run#*|}" \
             --tracing retain-on-failure --screenshot only-on-failure \
-            --output "test-results/$$browser" "$$@" || rc=1
+            --output "test-results/$$browser" --junit-xml "test-results/$$browser.xml" "$$@" || rc=1
         done
         exit $$rc
       - e2e
