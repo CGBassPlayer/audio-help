@@ -1,6 +1,7 @@
 import re
 
 import pytest
+from playwright.sync_api import expect
 from site_data import CONTENT, DRAFTS, GUIDES, PAGES, SECTIONS
 
 
@@ -19,6 +20,7 @@ def test_every_page_has_markdown_it_advertises(page, path):
     page.goto(path)
     href = page.locator('link[rel="alternate"][type="text/markdown"]').get_attribute("href")
     assert href.endswith(md_url(path))
+    expect(page.locator("footer").get_by_role("link", name="Markdown")).to_have_attribute("href", href)
     text = fetch(page, md_url(path))
     assert text.startswith("# ")
     assert "<" not in text.splitlines()[0]
