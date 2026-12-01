@@ -12,7 +12,7 @@ the phone's setting until the button is tapped.
 With Docker, nothing else needs installing:
 
 ```sh
-docker compose up                                      # preview at http://localhost:1313
+docker compose up                                      # preview at http://localhost:1313, drafts included
 ./e2e.sh                                               # rebuild, then run the browser tests
 ```
 
