@@ -2,8 +2,8 @@
 title: Assign Mix to Aux Sends
 ---
 
-> [!WARNING]
-> This guide assumes the v4 firmware is being used. If you are the v3 firmware, check out the manual.
+> [!NOTE]
+> This guide assumes the v4 firmware is being used. If you are on the v3 firmware, check out the manual.
 
 1. Press the Routing Button next to the screen
 2. Press the right arrow to change the currently viewed tab to `AUX OUT`. It is not on the screen by default, keep pressing right until it appears.

@@ -4,31 +4,31 @@ title: Adding a Press Feed
 
 If the camera man is walking up to you 5 minutes before a show and asking "Can I get a line out?" you should probably tell them no. But incase you have to, here is how.
 
+> [!NOTE]
+> This guide assumes the v4 firmware is being used. If you are on the v3 firmware, check out the manual.
+
+## Giving a Copy of Main LR
+
+This is the recommended way to do it if you are on a time crunch and don't have time to build a dedicated mix.
+
+See [Adding Another Output Controlled by Main LR](/x32/add-another-output)
+
+## Dedicated Mix
+
+This requires you to have a MixBus that you can set to Post Fader. The press feed will follow your channel faders and mutes, but you can balance it separately from Main LR.
+
 > [!WARNING]
-> This guide assumes the v4 firmware is being used. If you are the v3 firmware, check out the manual.
+> The Post Fader setting is shared by each pair of MixBuses (1/2, 3/4, etc.). Pick a pair where neither bus is being used for something that needs Pre Fader, like a monitor wedge.
 
-## The Simple Way
-
-> [!TIP]
-> Use this method if you don't know what a Matrix is.
-
-1. Press the Routing Button next to the screen.
-2. Press the right arrow to change the currently viewed tab to `OUTPUT`.
-3. Use the left most encoder to change to an output you are you not already using.
-4. Using the third encoder from the left, select the MAIN L/R and click the encoder to select it.
-
-## The (Slightly) Complicated Way
-
-> [!TIP]
-> Recommended if you are already using Matrices for your other outputs
-
-1. Press the Routing Button next to the screen.
-2. Press the right arrow to change the currently viewed tab to `OUTPUT`.
-3. Use the left most encoder to change to an output you are you not already using.
-4. Using the third encoder from the left, select your desired matrix and click the encoder to select it.
-5. Press the `MATRIX 1-6 MAIN C` button (bottom button in the column between the 2 banks of faders).
-6. With that bank of faders selected, Select the Main LR and then press `SENDS ON FADERS` so it is flashing at you.
-7. Turn up the your desired matrix in the routing to -6db
-8. Press `SENDS ON FADERS` again to exit.
-9. Turn up your desired matrix to 0db.
-10. Verify with the person connected that they are getting a signal from you.
+1. Select any input channel, then press the `VIEW` button in the `BUS SENDS` section.
+2. Set the tap point for your MixBus pair to `Post Fader`.
+3. Repeat steps 1 and 2 for every channel you want in the press feed.
+4. Select your MixBus and press `SENDS ON FADERS` so it is flashing at you.
+5. Turn up every channel you want in the press feed to 0db, then adjust any that sound off in the feed.
+6. Press `SENDS ON FADERS` again to exit.
+7. Press the Routing Button next to the screen.
+8. Press the right arrow to change the currently viewed tab to `OUTPUT`.
+9. Use the left most encoder to change to an output you are not already using.
+10. Using the third encoder from the left, select your MixBus and click the encoder to select it.
+11. Turn up your MixBus fader to 0db.
+12. Verify with the person connected that they are getting a signal from you.
