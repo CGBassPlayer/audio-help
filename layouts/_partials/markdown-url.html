@@ -1,0 +1,12 @@
+{{/* URL of a page's Markdown copy, or nothing. */}}
+{{ $url := "" }}
+{{ if .IsSection }}
+  {{/* Hugo's ugly URLs give sections <name>/index.md, so these are published by hand. */}}
+  {{ $lines := slice (printf "# %s\n" .Title) }}
+  {{ range .Pages.ByTitle }}{{ $lines = $lines | append (printf "- [%s](%s)" .Title (.OutputFormats.Get "markdown").RelPermalink) }}{{ else }}{{ $lines = $lines | append "No guides yet." }}{{ end }}
+  {{ $lines = $lines | append "\n## Manuals & console photos\n" (printf "%s\n" (trim .RawContent "\n")) }}
+  {{ $url = (resources.FromString (printf "%s.md" .Section) (delimit $lines "\n")).RelPermalink }}
+{{ else }}
+  {{ with .OutputFormats.Get "markdown" }}{{ $url = .RelPermalink }}{{ end }}
+{{ end }}
+{{ return $url }}

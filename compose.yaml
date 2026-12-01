@@ -1,0 +1,75 @@
+services:
+  # Tailwind needs Node packages built for this image's Alpine libc. Skips when the install is current, so a
+  # running preview keeps its packages. The musl check matters: a host install still loads through a WASM
+  # fallback here, then fails inside Hugo.
+  deps:
+    image: ghcr.io/gohugoio/hugo:v0.171.0
+    user: "${UID_GID:-1000:1000}"
+    volumes:
+      - .:/project
+    environment:
+      HOME: /tmp
+    entrypoint:
+      - sh
+      - -c
+      - |
+        [ node_modules/.package-lock.json -nt package-lock.json ] \
+          && ls -d node_modules/@tailwindcss/oxide-linux-*-musl >/dev/null 2>&1 && exit 0
+        npm ci
+
+  hugo:
+    # Keep this tag (also on deps) in step with HUGO_VERSION in .github/workflows/deploy.yml,
+    # and node-version there with the image's Node major.
+    image: ghcr.io/gohugoio/hugo:v0.171.0
+    user: "${UID_GID:-1000:1000}"
+    depends_on:
+      deps:
+        condition: service_completed_successfully
+    command: server --bind 0.0.0.0 --noBuildLock --destination /tmp/public
+    ports:
+      - "127.0.0.1:1313:1313"
+    volumes:
+      - .:/project
+    environment:
+      # The image's default /cache is only writable by its own user.
+      HUGO_CACHEDIR: /tmp/hugo_cache
+    configs:
+      - source: gitconfig
+        target: /etc/gitconfig
+
+  # Keep the image tag in step with the playwright version in pyproject.toml.
+  e2e:
+    image: mcr.microsoft.com/playwright/python:v1.65.2-noble
+    profiles: [e2e]
+    user: "${UID_GID:-1000:1000}"
+    ipc: host
+    working_dir: /project
+    volumes:
+      - .:/project
+    environment:
+      HOME: /tmp
+      UV_PROJECT_ENVIRONMENT: /tmp/venv
+      PYTHONDONTWRITEBYTECODE: "1"
+    entrypoint:
+      - sh
+      - -c
+      - |
+        pip install --quiet --user uv==0.9.9 || exit 1
+        rc=0
+        for run in "chromium|Pixel 7" "webkit|iPhone 13"; do
+          browser=$${run%%|*}
+          /tmp/.local/bin/uv run --locked pytest -n auto -p no:cacheprovider \
+            --browser "$$browser" --device "$${run#*|}" \
+            --tracing retain-on-failure --screenshot only-on-failure \
+            --output "test-results/$$browser" "$$@" || rc=1
+        done
+        exit $$rc
+      - e2e
+
+configs:
+  # Lets Git read the mounted repo when its owner differs from the container user (needed for "Last Updated").
+  # A file because Hugo does not pass GIT_CONFIG_* variables through to Git.
+  gitconfig:
+    content: |
+      [safe]
+        directory = /project

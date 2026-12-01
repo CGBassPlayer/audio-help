@@ -1,0 +1,16 @@
+{{ define "main" }}
+  <h1 class="mb-4 text-3xl font-bold text-balance">{{ .Title }}</h1>
+  {{ with .Pages.ByTitle }}
+  <ul data-guides class="grid gap-2">
+    {{ range . }}
+    <li><a class="flex min-h-14 items-center justify-between gap-3 rounded bg-card px-4 py-3 font-semibold text-fg no-underline hover:ring-2 hover:ring-accent active:ring-2 active:ring-accent" href="{{ .RelPermalink }}"><span>{{ .Title }}</span>{{ partial "chevron.html" "" }}</a></li>
+    {{ end }}
+  </ul>
+  {{ else }}
+  <p>No guides yet.</p>
+  {{ end }}
+  <details class="mt-6">
+    <summary class="flex min-h-11 cursor-pointer items-center font-semibold">Manuals &amp; console photos</summary>
+    <div class="prose">{{ .Content }}</div>
+  </details>
+{{ end }}
