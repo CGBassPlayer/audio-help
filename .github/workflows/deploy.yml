@@ -1,30 +1,39 @@
 name: Deploy Hugo site to Pages
 
+# A pull request builds and tests the site. Merging it deploys those same files, with no rebuild.
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
+  # Redeploys the tested build of the commit at the tip of main.
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
+# A group holds only one pending run and a newer one replaces it, so pull requests must stay out of "pages".
 concurrency:
-  group: pages
-  cancel-in-progress: false
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || 'pages' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
   HUGO_VERSION: 0.171.0
 
 jobs:
   build:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v7
         with:
           fetch-depth: 0
+
+      # The tree, not the commit: the merge commit on main has a new SHA but must have this same tree.
+      - name: Record source tree
+        id: source
+        run: echo "tree=$(git rev-parse 'HEAD^{tree}')" >> "$GITHUB_OUTPUT"
 
       - name: Install Hugo
         run: |
@@ -47,14 +56,11 @@ jobs:
       - name: Check rendered site
         run: ./test.sh
 
-      - name: Setup Pages
-        id: pages
-        uses: actions/configure-pages@v6
-
+      # These files get deployed, so the baseURL in hugo.toml must be the production one.
       - name: Build with Hugo
-        run: hugo --gc --minify --panicOnWarning --baseURL "${{ steps.pages.outputs.base_url }}/"
+        run: hugo --gc --minify --panicOnWarning
 
-      # Tests the exact files about to be deployed. Not e2e.sh: that rebuilds in Alpine with these Ubuntu packages.
+      # Not e2e.sh: that rebuilds in Alpine with these Ubuntu packages.
       - name: End-to-end tests
         run: UID_GID="$(id -u):$(id -g)" docker compose run --rm e2e
 
@@ -66,6 +72,79 @@ jobs:
           path: test-results/
           if-no-files-found: ignore
 
+      # Only reached when the tests pass.
+      - name: Keep the tested site
+        uses: actions/upload-artifact@v7
+        with:
+          name: site-${{ steps.source.outputs.tree }}
+          path: public/
+          if-no-files-found: error
+          retention-days: 90
+          overwrite: true
+
+  # Never checks out or runs anything: it only moves the tested files into this run for Pages.
+  promote:
+    name: Fetch tested build
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+      pull-requests: read
+    steps:
+      # The pull request and its run come from the API by commit SHA, never from artifact contents.
+      - name: Find the tested build
+        id: find
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          die() {
+            echo "::error::$* Nothing was deployed."
+            exit 1
+          }
+          api="repos/$GITHUB_REPOSITORY"
+
+          [ "$GITHUB_REF" = refs/heads/main ] || die "Only main can be deployed, not $GITHUB_REF."
+
+          pr=$(gh api "$api/commits/$GITHUB_SHA/pulls" | jq -c --arg sha "$GITHUB_SHA" \
+            'map(select(.merged_at != null and .base.ref == "main" and .merge_commit_sha == $sha)) | first // empty')
+          [ -n "$pr" ] || die "No merged pull request produced commit $GITHUB_SHA (direct push?). Open a pull request to build and test it."
+          number=$(jq -r .number <<<"$pr")
+          head=$(jq -r .head.sha <<<"$pr")
+
+          # The newest run for the final head of that pull request, from this workflow file.
+          run=$(gh api "$api/actions/workflows/deploy.yml/runs?event=pull_request&head_sha=$head&per_page=100" |
+            jq -c --arg branch "$(jq -r .head.ref <<<"$pr")" --arg repo "$(jq -r '.head.repo.full_name // ""' <<<"$pr")" \
+              '.workflow_runs | map(select(.head_branch == $branch and .head_repository.full_name == $repo)) | max_by(.run_number) // empty')
+          [ -n "$run" ] || die "Pull request #$number has no test run for its final commit $head."
+          run_id=$(jq -r .id <<<"$run")
+          url=$(jq -r .html_url <<<"$run")
+          result=$(jq -r '.conclusion // .status' <<<"$run")
+          [ "$result" = success ] || die "The test run for pull request #$number is '$result', not 'success': $url. If it is still running, wait for it to pass, then re-run this job."
+
+          tree=$(gh api "$api/git/commits/$GITHUB_SHA" --jq .tree.sha)
+          artifacts=$(gh api "$api/actions/runs/$run_id/artifacts?per_page=100" |
+            jq -c '.artifacts | map(select(.name | startswith("site-")))')
+          match=$(jq -c --arg name "site-$tree" 'map(select(.name == $name)) | first // empty' <<<"$artifacts")
+          if [ -z "$match" ]; then
+            [ "$artifacts" = "[]" ] && die "$url has no site artifact (deleted or expired). A new pull request is needed to build one."
+            die "$url did not test the source now on main (tree $tree). main changed between that run and the merge. A new, up-to-date pull request is needed."
+          fi
+          [ "$(jq -r .expired <<<"$match")" = false ] || die "The tested build in $url has expired. A new pull request is needed to build one."
+
+          echo "Deploying the build of tree $tree from pull request #$number: $url"
+          echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
+          echo "artifact=site-$tree" >> "$GITHUB_OUTPUT"
+
+      - name: Download the tested site
+        uses: actions/download-artifact@v8
+        with:
+          name: ${{ steps.find.outputs.artifact }}
+          run-id: ${{ steps.find.outputs.run_id }}
+          github-token: ${{ github.token }}
+          path: public
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
@@ -76,7 +155,11 @@ jobs:
     environment:
       name: production
       url: ${{ steps.deployment.outputs.page_url }}
-    needs: build
+    needs: promote
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     runs-on: ubuntu-latest
     name: Deploy
     steps:
