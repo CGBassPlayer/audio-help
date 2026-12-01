@@ -1,6 +1,7 @@
 ---
-title: Setting Up a DCA Group
+title: Linking a Stereo Pair
 draft: true
+aliases: ["/x32/linking-a-stereo-pair/"]
 ---
 
 > [!NOTE]

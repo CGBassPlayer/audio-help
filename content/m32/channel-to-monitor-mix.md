@@ -1,5 +1,6 @@
 ---
 title: Sending a Channel to a Monitor Mix
+aliases: ["/x32/channel-to-monitor-mix/"]
 ---
 
 > [!WARNING]

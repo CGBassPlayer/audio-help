@@ -1,5 +1,6 @@
 ---
 title: Locking the Console
+aliases: ["/x32/locking-the-console/"]
 ---
 
 You would want to lock the console if you are going to step away from it and you do not want anyone else messing with it.

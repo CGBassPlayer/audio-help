@@ -1,6 +1,7 @@
 ---
 title: Setting Up Talkback
 draft: true
+aliases: ["/x32/setting-up-talkback/"]
 ---
 
 > [!NOTE]

@@ -84,19 +84,19 @@ def test_tap_target_spacing(page, path):
 
 
 def test_body_text_at_least_17px(page):
-    page.goto("/x32/locking-the-console/")
+    page.goto("/m32/locking-the-console/")
     assert page.locator(".prose p").first.evaluate("e => parseFloat(getComputedStyle(e).fontSize)") >= 17
 
 
 def test_inline_code_is_a_key_cap(page):
-    page.goto("/x32/locking-the-console/")
+    page.goto("/m32/locking-the-console/")
     code = page.locator(".prose code").first
     assert code.evaluate("e => getComputedStyle(e, '::before').content") in ("none", '""', "normal")
     expect(code).to_have_css("background-color", "rgb(42, 47, 54)" if page.evaluate("!matchMedia('(prefers-color-scheme: dark)').matches") else "rgb(58, 66, 76)")
 
 
 def test_keyboard_focus_visible(page, browser_name):
-    page.goto("/x32/")
+    page.goto("/m32/")
     link = page.locator("[data-guides] a").first
     # WebKit skips links on plain Tab, as Safari does by default.
     tab = "Alt+Tab" if browser_name == "webkit" else "Tab"
@@ -138,7 +138,7 @@ def test_alert_contrast_and_labels(page, scheme):
 
 def test_reduced_motion(page):
     page.emulate_media(reduced_motion="reduce")
-    page.goto("/x32/")
+    page.goto("/m32/")
     moving = page.evaluate("""() => [...document.querySelectorAll('*')].filter(e => {
       const s = getComputedStyle(e);
       return [...s.transitionDuration.split(','), ...s.animationDuration.split(',')].some(d => parseFloat(d) > 0.01);
