@@ -9,8 +9,12 @@ pages=$(find content -name '*.md' -exec grep -L '^draft: true' {} + | wc -l)
 [ "$(find "$out" -name index.html | wc -l)" -ge "$pages" ] || fail "expected at least $pages pages"
 [ -z "$(find "$out" -name '*.html' -empty)" ] || fail "empty HTML page"
 # find, not grep --include: BusyBox grep (in the Docker image) rejects it, which made this check pass silently.
-bad=$(find "$out" -name '*.html' -exec grep -lE '<script|frontmatter|\[!|:::' {} +) || true
-[ -z "$bad" ] || fail "script tag or unconverted VitePress/alert syntax: $bad"
+bad=$(find "$out" -name '*.html' -exec grep -lE 'frontmatter|\[!|:::' {} +) || true
+[ -z "$bad" ] || fail "unconverted VitePress/alert syntax: $bad"
+# The theme button's inline script is the only JavaScript allowed.
+for page in $(find "$out" -name '*.html'); do
+  { [ "$(grep -o '<script' "$page" | wc -l)" -eq 1 ] && grep -q '<script id=theme>' "$page"; } || fail "unexpected or missing script: $page"
+done
 css=$(find "$out" -name '*.css')
 for rule in -c-bg .prose; do
   { [ -n "$css" ] && grep -q -e "$rule" $css; } || fail "Tailwind output lacks $rule"
