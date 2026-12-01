@@ -3,7 +3,7 @@
   <p class="mt-1">{{ .Params.tagline }}</p>
   <ul class="mt-5 grid gap-3">
     {{ range site.Sections.ByWeight }}
-    <li><a class="flex min-h-24 items-center justify-center rounded border-2 border-accent bg-card px-4 text-center text-2xl font-bold text-fg no-underline" href="{{ .RelPermalink }}">{{ .Params.menutitle | default .Title }}</a></li>
+    <li><a class="flex min-h-24 items-center justify-center rounded border-2 border-accent bg-card px-4 text-center text-2xl font-bold text-fg no-underline hover:ring-2 hover:ring-accent active:ring-2 active:ring-accent" href="{{ .RelPermalink }}">{{ .Params.menutitle | default .Title }}</a></li>
     {{ end }}
   </ul>
 {{ end }}

@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ site.Title }}</title>
+  <link rel="icon" href="data:,">
   <meta name="description" content="{{ site.Params.description }}">
   {{ partial "theme.html" . }}
   {{ with (templates.Defer (dict "key" "global")) }}{{ partial "css.html" . }}{{ end }}
