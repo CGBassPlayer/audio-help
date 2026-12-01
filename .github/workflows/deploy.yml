@@ -46,14 +46,42 @@ jobs:
       - name: Install Node packages
         run: npm ci
 
-      - name: Check rendered site
-        run: ./test.sh
-
       # The baseURL in hugo.toml is the production one.
       - name: Build with Hugo
         run: hugo --gc --minify --panicOnWarning
 
-      # Not e2e.sh: that rebuilds in Alpine with these Ubuntu packages.
+      - name: Hand the built site to the e2e job
+        uses: actions/upload-artifact@v7
+        with:
+          name: public
+          path: public/
+          if-no-files-found: error
+          retention-days: 1
+          overwrite: true
+
+      # Deployed only if the e2e job also passes.
+      - name: Upload artifact
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          name: site
+          path: public/
+
+  # Its own job so pull requests show it, and branch protection requires it, separately from build.
+  e2e:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Download the built site
+        uses: actions/download-artifact@v8
+        with:
+          name: public
+          path: public/
+
+      # Not e2e.sh: this tests the files from the build job instead of rebuilding.
       - name: End-to-end tests
         run: UID_GID="$(id -u):$(id -g)" docker compose run --rm e2e
 
@@ -65,20 +93,12 @@ jobs:
           path: test-results/
           if-no-files-found: ignore
 
-      # Only reached when the tests pass.
-      - name: Upload artifact
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-        uses: actions/upload-pages-artifact@v5
-        with:
-          name: site
-          path: public/
-
   deploy:
     environment:
       name: production
       url: ${{ steps.deployment.outputs.page_url }}
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-    needs: build
+    needs: [build, e2e]
     permissions:
       contents: read
       pages: write

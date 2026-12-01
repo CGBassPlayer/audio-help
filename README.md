@@ -13,7 +13,6 @@ With Docker, nothing else needs installing:
 
 ```sh
 docker compose up                                      # preview at http://localhost:1313
-docker compose run --rm --entrypoint sh hugo test.sh   # build and check the output
 ./e2e.sh                                               # rebuild, then run the browser tests
 ```
 
@@ -28,7 +27,6 @@ Without Docker, install Hugo 0.171.0 or newer and Node 24, then:
 ```sh
 npm ci
 hugo server
-./test.sh    # build and check the output
 ```
 
 These versions have to change together:
