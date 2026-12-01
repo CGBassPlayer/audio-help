@@ -20,8 +20,8 @@ docker compose run --rm --entrypoint sh hugo test.sh   # build and check the out
 Node packages have to be installed inside the Alpine container; the `deps` service does this automatically.
 
 The browser tests are pytest + Playwright in `tests/e2e`, run in Chromium as a Pixel 7 and WebKit as an iPhone 13. Extra
-arguments to `./e2e.sh` go to pytest. It needs Docker. Pull requests to `main` run the same tests against the built
-`public/`, and merging deploys that tested build without rebuilding, so a direct push to `main` does not deploy.
+arguments to `./e2e.sh` go to pytest. It needs Docker. CI runs the same tests against the built
+`public/` on pull requests, and again on `main` before deploying.
 
 Without Docker, install Hugo 0.171.0 or newer and Node 24, then:
 
