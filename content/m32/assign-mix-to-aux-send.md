@@ -1,5 +1,6 @@
 ---
 title: Assign Mix to Aux Sends
+aliases: ["/x32/assign-mix-to-aux-send/"]
 ---
 
 > [!NOTE]

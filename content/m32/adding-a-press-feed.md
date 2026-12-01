@@ -1,5 +1,6 @@
 ---
 title: Adding a Press Feed
+aliases: ["/x32/adding-a-press-feed/"]
 ---
 
 If the camera man is walking up to you 5 minutes before a show and asking "Can I get a line out?" you should probably tell them no. But in case you have to, here is how.
@@ -11,7 +12,7 @@ If the camera man is walking up to you 5 minutes before a show and asking "Can I
 
 This is the recommended way to do it if you are on a time crunch and don't have time to build a dedicated mix.
 
-See [Adding Another Output Controlled by Main LR](/x32/add-another-output/)
+See [Adding Another Output Controlled by Main LR](/m32/add-another-output/)
 
 ## Dedicated Mix
 

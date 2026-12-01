@@ -1,6 +1,7 @@
 ---
-title: Connecting X32-Edit Wirelessly
+title: Renaming and Color-Coding a Channel
 draft: true
+aliases: ["/x32/renaming-a-channel/"]
 ---
 
 > [!NOTE]

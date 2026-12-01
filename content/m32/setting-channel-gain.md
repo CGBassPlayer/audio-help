@@ -1,6 +1,7 @@
 ---
-title: Setting Up a Mute Group
+title: Setting Channel Gain
 draft: true
+aliases: ["/x32/setting-channel-gain/"]
 ---
 
 > [!NOTE]

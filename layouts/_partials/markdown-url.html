@@ -5,8 +5,17 @@
   {{ $lines := slice (printf "# %s\n" .Title) }}
   {{ range .Pages.ByTitle }}{{ $lines = $lines | append (printf "- [%s](%s)" .Title (.OutputFormats.Get "markdown").RelPermalink) }}{{ else }}{{ $lines = $lines | append "No guides yet." }}{{ end }}
   {{ $lines = $lines | append "\n## Manuals & console photos\n" (printf "%s\n" (trim .RawContent "\n")) }}
-  {{ $url = (resources.FromString (printf "%s.md" .Section) (delimit $lines "\n")).RelPermalink }}
+  {{ $text := delimit $lines "\n" }}
+  {{ $url = (resources.FromString (printf "%s.md" .Section) $text).RelPermalink }}
+  {{ range .Aliases }}{{ $_ := (resources.FromString (printf "%s.md" (strings.Trim . "/")) $text).RelPermalink }}{{ end }}
 {{ else }}
-  {{ with .OutputFormats.Get "markdown" }}{{ $url = .RelPermalink }}{{ end }}
+  {{ with .OutputFormats.Get "markdown" }}
+    {{ $url = .RelPermalink }}
+    {{/* Hugo aliases only redirect HTML, so old Markdown addresses get a copy. Matches all.markdown.md. */}}
+    {{ range $.Aliases }}
+      {{ $text := printf "# %s\n\n%s\n" $.Title (trim $.RawContent "\n") }}
+      {{ $_ := (resources.FromString (printf "%s.md" (strings.Trim . "/")) $text).RelPermalink }}
+    {{ end }}
+  {{ end }}
 {{ end }}
 {{ return $url }}

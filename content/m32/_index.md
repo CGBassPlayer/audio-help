@@ -2,6 +2,7 @@
 title: "Behringer X32 / Midas M32"
 menuTitle: "X32 / M32"
 weight: 1
+aliases: ["/x32/"]
 ---
 
 - [Offical Quick Start Guide](https://mediadl.musictribe.com/media/PLM/data/docs/P0ASF/QSG_BE_0603-ACE_X32_WW.pdf)

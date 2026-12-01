@@ -1,6 +1,7 @@
 ---
-title: Setting Channel Gain
+title: Recording Multitrack Audio to USB
 draft: true
+aliases: ["/x32/recording-to-usb/"]
 ---
 
 > [!NOTE]

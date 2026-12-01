@@ -1,5 +1,6 @@
 ---
 title: Adding Another Output Controlled by Main LR
+aliases: ["/x32/add-another-output/"]
 ---
 
 If the camera man is walking up to you 5 minutes before a show and asking "Can I get a line out?" you should probably tell them no. But in case you have to, here is how.
