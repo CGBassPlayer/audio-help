@@ -58,7 +58,7 @@ services:
         rc=0
         for run in "chromium|Pixel 7" "webkit|iPhone 13"; do
           browser=$${run%%|*}
-          /tmp/.local/bin/uv run --locked pytest -p no:cacheprovider \
+          /tmp/.local/bin/uv run --locked pytest -n auto -p no:cacheprovider \
             --browser "$$browser" --device "$${run#*|}" \
             --tracing retain-on-failure --screenshot only-on-failure \
             --output "test-results/$$browser" "$$@" || rc=1
