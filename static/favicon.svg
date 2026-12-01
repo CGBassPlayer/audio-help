@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<style>.edge{stroke:#00605a}@media (prefers-color-scheme:dark){.edge{stroke:#4fd1c5}}</style>
+<rect class="edge" x="2" y="2" width="60" height="60" rx="13" fill="#2a2f36" stroke-width="4"/>
+<rect x="15" y="12" width="6" height="36" rx="3" fill="#fff" opacity=".45"/><rect x="10" y="30" width="16" height="11" rx="2" fill="#fff"/>
+<path d="M35 21Q35 13 43.5 13T52 21Q52 26 47 29Q43.5 31 43.5 36" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><rect x="36" y="42" width="15" height="11" rx="2" fill="#4fd1c5"/>
+</svg>

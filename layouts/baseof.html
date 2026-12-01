@@ -4,8 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ site.Title }}</title>
-  <link rel="icon" href="data:,">
-  {{ with partial "markdown-url.html" . }}<link rel="alternate" type="text/markdown" href="{{ . }}">{{ end }}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  {{ $markdown := partial "markdown-url.html" . }}
+  {{ with $markdown }}<link rel="alternate" type="text/markdown" href="{{ . }}">{{ end }}
   <meta name="description" content="{{ site.Params.description }}">
   {{ partial "theme.html" . }}
   {{ with (templates.Defer (dict "key" "global")) }}{{ partial "css.html" . }}{{ end }}
@@ -13,7 +15,7 @@
 <body class="mx-auto max-w-2xl">
   <header class="flex items-center justify-between gap-2 border-b-2 border-accent px-4 py-1">
     {{ if .IsHome }}
-      <span class="flex min-h-11 items-center font-bold">{{ site.Title }}</span>
+      <span class="flex min-h-11 items-center gap-2 font-bold">{{ partial "logo.html" . }}{{ site.Title }}</span>
     {{ else }}
       {{/* Guides go back to their console; everything else goes home. */}}
       {{ $back := site.Home }}
@@ -32,9 +34,10 @@
   <main class="px-4 py-5">
     {{ block "main" . }}{{ end }}
   </main>
-  <footer class="flex gap-6 border-t border-accent/40 px-4 py-2">
+  <footer class="flex flex-wrap gap-x-6 border-t border-accent/40 px-4 py-2">
     <a class="flex min-h-11 items-center" href="{{ (site.GetPage "/about").RelPermalink }}">About</a>
     <a class="flex min-h-11 items-center" href="{{ site.Params.repo }}">GitHub</a>
+    {{ with $markdown }}<a class="flex min-h-11 items-center" href="{{ . }}">Markdown</a>{{ end }}
   </footer>
 </body>
 </html>
