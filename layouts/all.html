@@ -1,10 +1,6 @@
-{{ define "body" }}
-  <div class="layout">
-    {{ partial "sidebar.html" . }}
-    <main>
-      <h1>{{ .Title }}</h1>
-      <div class="prose">{{ .Content }}</div>
-      {{ if not .Lastmod.IsZero }}<p class="updated">Last Updated: <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "1/2/2006" }}</time></p>{{ end }}
-    </main>
-  </div>
+{{ define "main" }}
+  {{ if and .IsPage .Section }}<p class="font-semibold text-accent">{{ .Parent.Params.menutitle | default .Parent.Title }}</p>{{ end }}
+  <h1 class="mb-4 text-3xl font-bold text-balance">{{ .Title }}</h1>
+  <div class="prose">{{ .Content }}</div>
+  {{ if not .Lastmod.IsZero }}<p class="mt-10 text-sm">Last Updated: <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "1/2/2006" }}</time></p>{{ end }}
 {{ end }}

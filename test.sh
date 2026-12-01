@@ -15,10 +15,13 @@ css=$(find "$out" -name '*.css')
 for rule in -c-bg .prose; do
   { [ -n "$css" ] && grep -q -e "$rule" $css; } || fail "Tailwind output lacks $rule"
 done
-guides=$(find content/*/ -name '*.md' ! -name _index.md -exec grep -L '^draft: true' {} + | wc -l)
-for page in $(find "$out" -name index.html ! -path "$out/index.html"); do
-  links=$(grep -oE 'href=/(x32|sq)/[a-z0-9-]+/' "$page" | sort -u | wc -l)
-  [ "$links" -ge "$guides" ] || fail "sidebar incomplete: $page"
+for index in content/*/_index.md; do
+  section=$(basename "$(dirname "$index")")
+  for guide in $(find "content/$section" -name '*.md' ! -name _index.md -exec grep -L '^draft: true' {} +); do
+    slug=$(basename "$guide" .md)
+    grep -qE "href=/$section/$slug/[ >]" "$out/$section/index.html" || fail "/$section/ does not list $slug"
+    grep -qE "href=/$section/[ >]" "$out/$section/$slug/index.html" || fail "no link back to /$section/ from $slug"
+  done
 done
 for src in $(grep -rhoE '<img src=[^ >]+' "$out" | sed 's/.*src=//; s/"//g'); do
   [ -f "$out$src" ] || fail "missing image: $src"

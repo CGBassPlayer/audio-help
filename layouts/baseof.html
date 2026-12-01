@@ -7,14 +7,28 @@
   <meta name="description" content="{{ site.Params.description }}">
   {{ with (templates.Defer (dict "key" "global")) }}{{ partial "css.html" . }}{{ end }}
 </head>
-<body>
-  <header>
-    <a class="brand" href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
-    <nav aria-label="Main">
-      {{ range site.Menus.main }}<a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>{{ end }}
-      <a href="{{ site.Params.repo }}">GitHub</a>
-    </nav>
+<body class="mx-auto max-w-2xl">
+  <header class="flex items-center justify-between gap-2 border-b-2 border-accent px-4 py-1">
+    {{ if .IsHome }}
+      <span class="flex min-h-11 items-center font-bold">{{ site.Title }}</span>
+    {{ else }}
+      {{/* Guides go back to their console; everything else goes home. */}}
+      {{ $back := site.Home }}
+      {{ if and .IsPage .Section }}{{ $back = .Parent }}{{ end }}
+      <nav aria-label="Back">
+        <a class="flex min-h-11 items-center gap-1 font-semibold no-underline" href="{{ $back.RelPermalink }}">
+          {{- partial "chevron.html" "rotate-180" -}}
+          <span>{{ if $back.IsHome }}Home{{ else }}{{ $back.Params.menutitle | default $back.Title }}{{ end }}</span>
+        </a>
+      </nav>
+    {{ end }}
   </header>
-  {{ block "body" . }}{{ end }}
+  <main class="px-4 py-5">
+    {{ block "main" . }}{{ end }}
+  </main>
+  <footer class="flex gap-6 border-t border-accent/40 px-4 py-2">
+    <a class="flex min-h-11 items-center" href="{{ (site.GetPage "/about").RelPermalink }}">About</a>
+    <a class="flex min-h-11 items-center" href="{{ site.Params.repo }}">GitHub</a>
+  </footer>
 </body>
 </html>

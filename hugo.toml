@@ -8,21 +8,6 @@ disableKinds = ["taxonomy", "term", "rss"]
 description = "Step by steps to do things on your audio console"
 repo = "https://github.com/CGBassPlayer/audio-help"
 
-[[menus.main]]
-name = "Home"
-pageRef = "/"
-weight = 1
-
-[[menus.main]]
-name = "Consoles"
-pageRef = "/consoles"
-weight = 2
-
-[[menus.main]]
-name = "About"
-pageRef = "/about"
-weight = 3
-
 # Tailwind: https://gohugo.io/functions/css/tailwindcss/
 [build.buildStats]
 enable = true
