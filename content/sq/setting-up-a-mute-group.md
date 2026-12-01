@@ -3,5 +3,24 @@ title: Setting Up a Mute Group
 draft: true
 ---
 
+A mute group mutes several channels at once with a single soft key.
+
+## Assigning Channels to a Mute Group
+
+1. Press the `Sel` Button on the first channel you want in the mute group
+2. Press the `Routing` Button
+3. Tap the DCA/Mute Assign block on the touch screen
+4. In the `Mute Groups` section, tap the `Assign` Button under the mute group you want to use
+5. Press the `Sel` Button on the next channel and repeat step 4
+
 > [!NOTE]
-> Work in progress - this guide has not been written yet.
+> Tap the `View` Button under a mute group to see all the channels assigned to it.
+
+## Setting Up the Soft Key
+
+Follow [Assigning a Soft Key](/sq/assigning-a-soft-key/), choose `Mute Group` as the function and pick your mute group.
+
+## Using the Mute Group
+
+1. Press the soft key to mute the group. The `Mute` Buttons of the assigned channels will flash.
+2. Press the soft key again to unmute the group

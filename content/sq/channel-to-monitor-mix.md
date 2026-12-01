@@ -15,6 +15,6 @@ This option is for occansions where you need to build an Aux mix 1 at a time. Si
 This option shows all the send levels of the selected input. This options is useful during soundcheck when you are going through 1 channel at a time and need to send that channel to multiple mixes at the same time.
 
 1. Press the `Select` Button on the channel you want to send to the aux mixes.
-2. Press and hold the Blue `CH to All Mix` Button on the left side neat the LCD stribble strips.
+2. Press and hold the Blue `CH to All Mix` Button on the left side near the LCD stribble strips.
 3. While holding that button, adjust the level of the selected channel to each mix.
 4. Release the button when done to return the channels.

@@ -3,5 +3,23 @@ title: Setting Up Talkback
 draft: true
 ---
 
+Talkback lets you speak to people through the console's outputs, such as the performers through their monitors.
+
+## Setting Up the Microphone and Mixes
+
+1. Plug your talkback microphone into the `Talk` XLR input on the console
+2. Press the `Setup` Button
+3. Tap the `Audio` Tab on the left hand side
+4. Tap the `Talkback` Tab on the top
+5. Check that the source is set to the `Talk` socket
+6. If your microphone needs phantom power, touch and hold the `48V` Button
+7. Set the `Gain` with the *Touch and Turn* knob
+8. Tap the button for each mix that should hear the talkback so it changes to `On`
+
+## Using Talkback
+
+1. Press and hold the `Talk` Button while you speak
+2. Release it when you are done
+
 > [!NOTE]
-> Work in progress - this guide has not been written yet.
+> To switch talkback on and off with a single press, turn on the `Momentary + Latch` option on the `Talkback` screen. You can still hold the button to talk.
