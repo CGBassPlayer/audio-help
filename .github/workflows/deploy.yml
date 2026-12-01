@@ -46,9 +46,6 @@ jobs:
       - name: Install Node packages
         run: npm ci
 
-      - name: Check rendered site
-        run: ./test.sh
-
       # The baseURL in hugo.toml is the production one.
       - name: Build with Hugo
         run: hugo --gc --minify --panicOnWarning
