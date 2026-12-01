@@ -1,0 +1,3 @@
+# {{ .Title }}
+
+{{ trim .RawContent "\n" }}

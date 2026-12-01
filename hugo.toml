@@ -28,3 +28,12 @@ disableWatch = true
 [security.exec]
 # Replaces Hugo's defaults; git is needed for "Last Updated".
 allow = ['^(dart-)?sass$', '^go$', '^git$', '^node$', '^postcss$', '^tailwindcss$']
+
+# A Markdown copy of every page at <slug>.md.
+[outputFormats.markdown]
+ugly = true
+
+[outputs]
+home = ['html', 'markdown']
+section = ['html']
+page = ['html', 'markdown']
