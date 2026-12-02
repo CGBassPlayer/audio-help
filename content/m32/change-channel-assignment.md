@@ -3,11 +3,10 @@ title: Changing a Channel Assignment
 aliases: ["/x32/change-channel-assignment/"]
 ---
 
-Let's say you are using Channels 1 and 2 through a stagebox and then your Aux 5 and 6 for some music and you want that all on 1 layer for easy access. The easiest thing to do would be to update the channel source for a pair of channels you are not using.
+Say you are using channels 1 and 2 through a stagebox and Aux 5 and 6 for music, and you want all of them on one layer for easy access. The easiest way is to change the channel source of a pair of channels you are not using.
 
-
-1. Select the channel you want your channel to be on.
-2. On the screen, navigate to the `CONFIG` tab
-3. On the bottom right, there is a `SOURCE` option
-4. Turn the rotary encoder such that the source matches the input you want on that channel (so in the example above you would set that to Aux 5)
-5. Repeat steps 1-4 on the next channel
+1. Select the channel you want the input to be on.
+2. On the screen, go to the `CONFIG` tab.
+3. In the bottom right, find the `SOURCE` option.
+4. Turn the rotary encoder until the source matches the input you want on that channel (in the example above, Aux 5).
+5. Repeat steps 1-4 on the next channel.

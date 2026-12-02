@@ -4,17 +4,17 @@ title: Sending a Channel to a Monitor Mix
 
 ## All Inputs to a Single Mix
 
-This option is for occansions where you need to build an Aux mix 1 at a time. Similar to a "Sends on Faders" Button on an X32/M32.
+This option is for occasions when you need to build an Aux mix one channel at a time. It is similar to the `Sends on Faders` Button on an X32/M32.
 
-1. Press the button on the right side for the monitor mix you want to send the channel to, Once this button is pressed your board is displaying the mix for that monitor mix.
-2. Adjust the fader to the desired level for that monitor mix.
-3. Press the same button on the right side OR press the `LR` button above the `MainLR` Mute Button to return the regular mix.
+1. Press the button on the right side for the monitor mix you want to send the channel to. The faders now show the levels for that monitor mix.
+2. Adjust each fader to the level you want in that monitor mix.
+3. Press the same button on the right side, or press the `LR` Button above the `MainLR` Mute Button, to return to the main mix.
 
-## A Single Input to all Mixes
+## A Single Input to All Mixes
 
-This option shows all the send levels of the selected input. This options is useful during soundcheck when you are going through 1 channel at a time and need to send that channel to multiple mixes at the same time.
+This option shows all the send levels of the selected input. It is useful during soundcheck, when you are going through one channel at a time and need to send that channel to several mixes.
 
-1. Press the `Select` Button on the channel you want to send to the aux mixes.
-2. Press and hold the Blue `CH to All Mix` Button on the left side near the LCD stribble strips.
-3. While holding that button, adjust the level of the selected channel to each mix.
-4. Release the button when done to return the channels.
+1. Press the `Sel` Button on the channel you want to send to the Aux mixes.
+2. Press and hold the blue `CH to All Mix` Button on the left side, near the LCD strips.
+3. While holding the button, adjust the level of the selected channel for each mix.
+4. Release the button when you are done to return the faders to the channels.
