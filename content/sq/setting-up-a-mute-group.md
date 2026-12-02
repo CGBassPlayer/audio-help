@@ -9,7 +9,7 @@ A mute group mutes several channels at once with a single soft key.
 
 1. Press the `Sel` Button on the first channel you want in the mute group
 2. Press the `Routing` Button
-3. Tap the DCA/Mute Assign block on the touch screen
+3. Tap the `DCA/Mute Assign` block on the touch screen
 4. In the `Mute Groups` section, tap the `Assign` Button under the mute group you want to use
 5. Press the `Sel` Button on the next channel and repeat step 4
 

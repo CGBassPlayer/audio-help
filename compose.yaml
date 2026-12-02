@@ -25,9 +25,9 @@ services:
     depends_on:
       deps:
         condition: service_completed_successfully
-    command: server --buildDrafts --bind 0.0.0.0 --noBuildLock --destination /tmp/public
+    command: server --port 13131 --buildDrafts --bind 0.0.0.0 --noBuildLock --destination /tmp/public
     ports:
-      - "127.0.0.1:1313:1313"
+      - "127.0.0.1:13131:13131"
     volumes:
       - .:/project
     environment:

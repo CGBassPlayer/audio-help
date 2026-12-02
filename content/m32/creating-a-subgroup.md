@@ -4,5 +4,27 @@ draft: true
 aliases: ["/x32/creating-a-subgroup/"]
 ---
 
-> [!NOTE]
-> Work in progress - this guide has not been written yet.
+Subgroups are useful when you want to process several inputs the same way. They also help when you need someone to watch the console while you step away, because it is easier to monitor 5-6 group faders than 32 input faders. The X32 uses MixBuses as subgroups.
+
+> [!WARNING]
+> Every MixBus you use as a subgroup is no longer available for a monitor mix, so balance the two.
+
+## Assigning Inputs to a Subgroup
+
+1. Select your MixBus and press `SENDS ON FADERS` so it flashes.
+2. Turn up every channel you want in the subgroup to 0dB.
+3. Press `SENDS ON FADERS` again to exit.
+
+## Sending the Subgroup to Main LR
+
+1. Press the `SELECT` button on your MixBus.
+2. Press the `HOME` button next to the screen.
+3. Tap the `LR` button on the screen so it lights up.
+
+> [!TIP]
+> To avoid a channel being heard twice, press the `SELECT` button on each channel you added to the subgroup, press the `HOME` button, and tap the `LR` button so it is off.
+
+## Controlling the Subgroup
+
+1. Make sure the MixBus is displayed on the faders on the right side of the board.
+2. Use the MixBus fader to change the level of the whole subgroup.

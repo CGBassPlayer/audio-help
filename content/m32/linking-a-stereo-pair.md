@@ -5,4 +5,11 @@ aliases: ["/x32/linking-a-stereo-pair/"]
 ---
 
 > [!NOTE]
-> Work in progress - this guide has not been written yet.
+> Only odd/even pairs of channels can be linked, such as 1 and 2. You cannot link 2 and 3.
+
+1. Press and hold the `SELECT` button on the odd channel of the pair.
+2. While holding it, press the `SELECT` button on the even channel next to it.
+3. On the screen, choose what to link (for example the channel config, EQ and dynamics) and confirm.
+
+> [!NOTE]
+> To unlink the pair, hold the `SELECT` button on one channel and press the `SELECT` button on the other again.

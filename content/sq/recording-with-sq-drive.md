@@ -6,7 +6,7 @@ draft: true
 SQ-Drive records up to 16 channels at 96kHz or up to 32 channels at 48kHz.
 
 > [!TIP]
-> Use a high speed external hard drive. Not every USB drive is fast enough for multitrack recording.
+> Use a high-speed external hard drive. Not every USB drive is fast enough for multitrack recording.
 
 > [!WARNING]
 > SQ-Drive and `USB-B` cannot be used at the same time. Switching to SQ-Drive stops you from using the console as a computer audio interface.
@@ -14,7 +14,7 @@ SQ-Drive records up to 16 channels at 96kHz or up to 32 channels at 48kHz.
 ## Setting the USB Mode
 
 1. Press the `Setup` Button
-2. Tap the `Audio` Tab on the left hand side
+2. Tap the `Audio` Tab on the left-hand side
 3. Tap the `USB` Tab on the top
 4. Tap the `USB Mode` value and select `SQ-Drive`
 5. Tap the `USB Sample Rate` value and select `96kHz` or `48kHz`
@@ -27,7 +27,7 @@ SQ-Drive records up to 16 channels at 96kHz or up to 32 channels at 48kHz.
 
 1. Plug the drive into the `SQ-Drive` port
 2. Press the `Utility` Button
-3. Tap `USB Utility`, then the `Status/Format` Tab
+3. Tap `USB Utility`, then tap the `Status/Format` Tab
 4. Tap `Format` and follow the instructions on the screen
 
 ## Choosing What to Record

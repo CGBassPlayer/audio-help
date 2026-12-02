@@ -9,7 +9,7 @@ A DCA controls the level and mute of several channels with one fader and one mut
 
 1. Press the `Sel` Button on the first channel you want in the DCA
 2. Press the `Routing` Button
-3. Tap the DCA/Mute Assign block on the touch screen
+3. Tap the `DCA/Mute Assign` block on the touch screen
 4. Tap the `Assign` Button under the DCA you want to use
 5. Press the `Sel` Button on the next channel and repeat step 4
 

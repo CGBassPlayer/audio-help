@@ -4,5 +4,28 @@ draft: true
 aliases: ["/x32/connecting-x32-edit-wirelessly/"]
 ---
 
+## Connecting the Router
+
+1. Connect the `ETHERNET` port on the back of the X32 to an open `LAN` port on your wireless router or access point.
+2. Check that the light on the `ETHERNET` port lights up to show network activity.
+
+## Checking the Network Settings
+
+1. Press the `SETUP` button next to the screen.
+2. On the screen, navigate to the `NETWORK` tab.
+3. Check that DHCP is on. If it is off, turn it on.
+
 > [!NOTE]
-> Work in progress - this guide has not been written yet.
+> If you do not use DHCP, set an IP address on the same network as your router and your computer.
+
+## Connecting the App
+
+> [!IMPORTANT]
+> The computer needs to be connected to the same Wi-Fi network as the mixer.
+
+1. Open X32-Edit.
+2. Select your console from the list.
+3. Click `Connect`.
+
+> [!NOTE]
+> To use a phone or tablet instead, use the X32-Mix app and select your console from the list the same way.
