@@ -1162,6 +1162,279 @@ groups:
     - models:
       - X32 Core
       where: Right end of the front.
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - M32
+      - M32R
+      where: Switch on the back, above the power inlet.
+- title: Rear panel and connectors
+  controls:
+  - id: mic-inputs
+    name: Mic / line inputs (XLR)
+    at:
+    - models:
+      - X32
+      - M32
+      where: 'IN 1-32: two rows on the right half, as you face the back.'
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: 16 sockets on the back.
+    - models:
+      - X32 Rack
+      - M32R
+      where: 'IN 1-16: two rows on the right, as you face the back.'
+    - models:
+      - X32 Core
+      - M32C
+      where: None. Inputs come from a stage box on AES50.
+  - id: xlr-outputs
+    name: XLR outputs
+    at:
+    - models:
+      - X32
+      - M32
+      where: 'OUT 1-16: left of the inputs on the back. 15 and 16 are Main L/R by default.'
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: 'OUT 1-8: on the back. 7 and 8 are Main L/R by default.'
+    - models:
+      - X32 Rack
+      - M32R
+      where: 'OUT 1-8: on the left side of the back.'
+    - models:
+      - X32 Core
+      - M32C
+      where: None on this model.
+  - id: aux-in-out
+    name: AUX IN and AUX OUT
+    at:
+    - models:
+      - X32
+      - M32
+      where: Lower right of the back.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: Upper row on the back.
+    - models:
+      - X32 Rack
+      - M32R
+      where: Upper row on the back.
+    - models:
+      - X32 Core
+      - M32C
+      where: None on this model.
+  - id: monitor-out
+    name: Monitor outputs
+    at:
+    - models:
+      - X32
+      - M32
+      where: MONITOR / CONTROL ROOM OUT, upper left of the back.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: MON OUT, upper left of the back.
+    - models:
+      - X32 Rack
+      - M32R
+      where: MONITOR, upper left of the back.
+    - models:
+      - X32 Core
+      - M32C
+      where: MONITORING OUTPUT jacks, right end of the back.
+  - id: headphones
+    name: Headphone jacks
+    at:
+    - models:
+      - X32
+      where: Two jacks, one in each side end cap.
+    - models:
+      - X32 Compact
+      where: One on each side of the console.
+    - models:
+      - X32 Producer
+      where: In the front armrest.
+    - models:
+      - X32 Rack
+      where: Top right of the front, under MONITOR LEVEL.
+    - models:
+      - X32 Core
+      where: Right side of the front, beside PHONES LEVEL.
+    - models:
+      - M32
+      where: There are two. Position not checked.
+    - models:
+      - M32R
+      where: There is one. Position not checked.
+    - models:
+      - M32C
+      where: None on this model.
+  - id: aes50
+    name: AES50 A and B ports
+    at:
+    - models:
+      - X32
+      - M32
+      where: Bottom middle of the back.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: On the back of the console.
+    - models:
+      - X32 Rack
+      where: Bottom of the back, right of ULTRANET.
+    - models:
+      - M32R
+      where: Bottom right of the back.
+    - models:
+      - X32 Core
+      - M32C
+      where: Middle of the back.
+  - id: ultranet
+    name: ULTRANET (P16) port
+    at:
+    - models:
+      - X32
+      - M32
+      where: Bottom middle of the back, beside the AES50 ports.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: On the back of the console.
+    - models:
+      - X32 Rack
+      - M32R
+      - X32 Core
+      - M32C
+      where: On the back, beside the AES50 ports.
+  - id: midi
+    name: MIDI IN and OUT
+    at:
+    - models:
+      - X32
+      - M32
+      where: Bottom middle of the back.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: On the back of the console.
+    - models:
+      - X32 Rack
+      - M32R
+      - X32 Core
+      - M32C
+      where: On the back, beside the ETHERNET port.
+  - id: aes-ebu
+    name: AES/EBU output
+    at:
+    - models:
+      - X32
+      - M32
+      where: Bottom middle of the back, between MIDI and ULTRANET.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: On the back of the console.
+    - models:
+      - X32 Rack
+      - X32 Core
+      - M32R
+      - M32C
+      where: None on this model.
+  - id: ethernet
+    name: ETHERNET port
+    at:
+    - models:
+      - X32
+      where: REMOTE CONTROL, bottom middle of the back.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: REMOTE CONTROL, on the back.
+    - models:
+      - M32
+      - M32R
+      where: Bottom middle of the back.
+    - models:
+      - X32 Rack
+      where: Lower left of the back, right of the card slot.
+    - models:
+      - X32 Core
+      - M32C
+      where: Middle of the back.
+  - id: usb-b-remote
+    name: Remote control USB port (USB-B)
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      where: REMOTE CONTROL, left of the ETHERNET port.
+    - models:
+      - X32 Rack
+      - X32 Core
+      - M32
+      - M32R
+      - M32C
+      where: None for remote control. The expansion card has its own USB port.
+  - id: expansion-card
+    name: Expansion card (USB audio)
+    at:
+    - models:
+      - X32
+      where: SLOT, lower left of the back.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      - M32
+      - M32R
+      where: Bottom of the back.
+    - models:
+      - X32 Rack
+      where: Lower left of the back.
+    - models:
+      - X32 Core
+      - M32C
+      where: Left half of the back.
+  - id: lamp
+    name: Lamp socket (12 V)
+    at:
+    - models:
+      - X32
+      where: On top of the console, above the talkback socket.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      - M32
+      where: Upper left of the back.
+    - models:
+      - M32R
+      where: Not checked.
+    - models:
+      - X32 Rack
+      - X32 Core
+      - M32C
+      where: None on this model.
+  - id: mains
+    name: Power inlet
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - M32
+      - M32R
+      where: Lower left of the back, under the power switch.
+    - models:
+      - X32 Rack
+      - X32 Core
+      - M32C
+      where: Left end of the back. The power switch is on the front.
 fallback:
   X32: No dedicated button or knob for this.
   X32 Compact: No dedicated button or knob for this.

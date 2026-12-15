@@ -1,6 +1,6 @@
 # Drafted from the manuals, not checked on hardware. SQ7 panel diagram not seen.
 # Optional photo on any `at` entry: photo: /img/controls/<file>.jpg (file goes in static/img/controls/).
-models:
+models: &id001
 - SQ5
 - SQ6
 - SQ7
@@ -369,6 +369,77 @@ groups:
       - SQ6
       - SQ7
       where: The fader on its own, beside the Mix keys.
+- title: Rear panel and connectors
+  controls:
+  - id: mic-inputs
+    name: Mic / line inputs (XLR)
+    at:
+    - models:
+      - SQ5
+      where: 'IN 1-16: top row of the back.'
+    - models:
+      - SQ6
+      where: 'IN 1-24: on the back of the console.'
+    - models:
+      - SQ7
+      where: 'IN 1-32: on the back of the console.'
+  - id: xlr-outputs
+    name: XLR outputs
+    at:
+    - models:
+      - SQ5
+      where: '1-12: second row of the back. 11 and 12 are marked L and R.'
+    - models:
+      - SQ6
+      where: 14 sockets on the back.
+    - models:
+      - SQ7
+      where: 16 sockets on the back.
+  - id: trs-outputs
+    name: A out and B out (TRS)
+    at:
+    - models: *id001
+      where: Left of the XLR outputs on the back.
+  - id: stereo-inputs
+    name: ST1 and ST2 inputs
+    at:
+    - models: *id001
+      where: Left end of the back.
+  - id: aes-out
+    name: AES out
+    at:
+    - models: *id001
+      where: Left of the XLR outputs on the back.
+  - id: footswitch
+    name: Footswitch jack
+    at:
+    - models: *id001
+      where: Left of AES out on the back.
+  - id: usb-b
+    name: USB-B port
+    at:
+    - models: *id001
+      where: Bottom right of the back, left of Network.
+  - id: network
+    name: Network port
+    at:
+    - models: *id001
+      where: Bottom right of the back, between USB-B and SLink.
+  - id: slink
+    name: SLink port
+    at:
+    - models: *id001
+      where: Bottom right corner of the back.
+  - id: io-port
+    name: I/O Port (option card)
+    at:
+    - models: *id001
+      where: Bottom middle of the back.
+  - id: mains
+    name: Power inlet and switch
+    at:
+    - models: *id001
+      where: Bottom left of the back.
 fallback:
   SQ5: No dedicated key or knob for this.
   SQ6: No dedicated key or knob for this.
