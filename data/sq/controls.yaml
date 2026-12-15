@@ -1,0 +1,375 @@
+# Drafted from the manuals, not checked on hardware. SQ7 panel diagram not seen.
+# Optional photo on any `at` entry: photo: /img/controls/<file>.jpg (file goes in static/img/controls/).
+models:
+- SQ5
+- SQ6
+- SQ7
+groups:
+- title: Soft keys and knobs
+  controls:
+  - id: soft-keys-1-6
+    name: Soft keys 1-6
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Upper left corner.
+  - id: soft-keys-7-8
+    name: Soft keys 7 and 8
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Right of the screen area, below the EQ controls.
+  - id: soft-keys-9-16
+    name: Soft keys 9-16
+    at:
+    - models:
+      - SQ6
+      - SQ7
+      where: A column on the right, beside the EQ section.
+  - id: soft-rotaries
+    name: Soft rotaries
+    at:
+    - models:
+      - SQ6
+      - SQ7
+      where: Lower left of the top panel, under soft keys 1-6.
+- title: Preamp, gate and compressor
+  controls:
+  - id: preamp
+    name: Preamp gain knob
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Top knob of the curved row left of the screen.
+  - id: hpf
+    name: HPF knob and In key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Second knob down, left of the screen.
+  - id: gate
+    name: Gate knob and In key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Third knob down, left of the screen.
+  - id: comp
+    name: Compressor knob and In key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Bottom knob of the curved row, left of the screen.
+  - id: pan
+    name: Pan knob
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Below the compressor knob, left of the screen keys.
+  - id: library
+    name: Library key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Between the preamp knob and the screen.
+- title: Screen
+  controls:
+  - id: processing
+    name: Processing screen key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Key 1 from the left in the row under the touchscreen.
+  - id: routing
+    name: Routing screen key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Key 2 from the left in the row under the touchscreen.
+  - id: meters
+    name: Meters screen key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Key 3 from the left in the row under the touchscreen.
+  - id: fx-screen
+    name: FX screen key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Key 4 from the left in the row under the touchscreen.
+  - id: scenes
+    name: Scenes screen key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Key 5 from the left in the row under the touchscreen.
+  - id: setup
+    name: Setup screen key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Key 6 from the left in the row under the touchscreen.
+  - id: utility
+    name: Utility screen key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Key 7 from the left in the row under the touchscreen.
+  - id: io
+    name: I/O screen key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Key 8 from the left in the row under the touchscreen.
+  - id: screen-encoder
+    name: Screen encoder
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: The knob at the lower right of the touchscreen.
+- title: EQ
+  controls:
+  - id: eq-width
+    name: EQ width knob and In key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Top knob right of the screen.
+  - id: eq-frequency
+    name: EQ frequency knob
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Middle knob right of the screen.
+  - id: eq-gain
+    name: EQ gain knob
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Bottom knob right of the screen.
+  - id: eq-bands
+    name: EQ band keys HF, HM, LM, LF
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Column of four keys right of the EQ knobs.
+  - id: fader-flip
+    name: GEQ Fader Flip key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Below the EQ band keys. It puts the graphic EQ on the faders.
+- title: Talk, monitor and USB
+  controls:
+  - id: talk
+    name: Talk key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Just right of the touchscreen, below the level meter.
+  - id: talkback-input
+    name: Talkback mic input
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: XLR socket on the back of the console, labelled Talkback.
+  - id: headphone-level
+    name: Headphone level knob
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Upper right corner, with the headphone jack.
+  - id: sq-drive
+    name: SQ-Drive USB port
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Upper right corner, above the headphone knob.
+  - id: st3
+    name: ST3 input
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: 3.5mm jack in the upper right corner.
+- title: Mix keys
+  controls:
+  - id: fx-sends
+    name: FX send keys 1-4
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Right edge, below the headphone knob.
+  - id: lr-mix
+    name: LR mix key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Right edge, next to the fader name displays.
+  - id: mix-keys
+    name: Mix keys 1-12
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Down the right edge, beside the master fader.
+  - id: sends-on-faders
+    name: Sends on faders
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: No separate button. Press a blue Mix key on the right side and the faders show the sends to that mix. Press LR to go back.
+- title: Fader section
+  controls:
+  - id: view
+    name: View key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Left end of the row of name displays.
+  - id: pre-fade
+    name: Pre Fade key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Left side, above Assign. Hold it and press a Sel key.
+  - id: assign
+    name: Assign key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Left side, under Pre Fade. Hold it and press a Sel key.
+  - id: ch-to-all-mix
+    name: CH to All Mix key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Left side, under Assign.
+  - id: copy-paste-reset
+    name: Copy, Paste and Reset keys
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Left edge, above the layer keys.
+  - id: layers
+    name: Layer keys A-F
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Lower left edge.
+  - id: mute
+    name: Mute key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Top key on each fader strip.
+  - id: sel
+    name: Sel key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Under Mute on each fader strip.
+  - id: pafl
+    name: PAFL key
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Under Sel on each fader strip.
+  - id: faders
+    name: Channel faders
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: Along the bottom of the console.
+  - id: master-fader
+    name: Master fader
+    at:
+    - models:
+      - SQ5
+      - SQ6
+      - SQ7
+      where: The fader on its own, beside the Mix keys.
+fallback:
+  SQ5: No dedicated key or knob for this.
+  SQ6: No dedicated key or knob for this.
+  SQ7: No dedicated key or knob for this.

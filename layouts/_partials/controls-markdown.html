@@ -1,0 +1,14 @@
+{{/* Shared by controls.markdown.md and the alias copies in markdown-url.html. */}}
+{{ $data := (index hugo.Data .Section).controls }}
+{{ $text := printf "# %s\n\nDrafted from the manuals and not yet checked on a real console.\n" .Title }}
+{{ range $data.groups }}
+  {{ $text = printf "%s\n## %s\n" $text .title }}
+  {{ range .controls }}
+    {{ $name := .name }}
+    {{ $text = printf "%s\n### %s\n\n" $text .name }}
+    {{ range partial "control-rows.html" (dict "data" $data "control" .) }}{{ $text = printf "%s- %s: %s\n" $text .label .where }}
+      {{ if .photo }}{{ $text = printf "%s\n  ![%s on %s](%s)\n\n" $text $name .label .photo }}{{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ return $text }}

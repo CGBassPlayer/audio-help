@@ -4,7 +4,7 @@ title: Sending a Channel to a Monitor Mix
 
 ## All Inputs to a Single Mix
 
-This option is for occasions when you need to build an Aux mix one channel at a time. It is similar to the `Sends on Faders` Button on an X32/M32.
+This option is for occasions when you need to build an Aux mix one channel at a time. It is similar to the [`Sends on Faders`](/m32/controls/#sends-on-faders) Button on an X32/M32.
 
 1. Press the button on the right side for the monitor mix you want to send the channel to. The faders now show the levels for that monitor mix.
 2. Adjust each fader to the level you want in that monitor mix.

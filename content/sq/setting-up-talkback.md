@@ -18,7 +18,7 @@ Talkback lets you speak to people through the console's outputs, such as the per
 
 ## Using Talkback
 
-1. Press and hold the `Talk` Button while you speak
+1. Press and hold the [`Talk`](/sq/controls/#talk) Button while you speak
 2. Release it when you are done
 
 > [!NOTE]

@@ -26,7 +26,7 @@ def test_every_page_has_markdown_it_advertises(page, path):
     assert "<" not in text.splitlines()[0]
 
 
-@pytest.mark.parametrize("guide", GUIDES, ids=lambda g: g.url)
+@pytest.mark.parametrize("guide", [g for g in GUIDES if g.slug != "controls"], ids=lambda g: g.url)
 def test_guide_markdown_is_the_source_under_its_title(page, guide):
     source = (CONTENT / guide.section / f"{guide.slug}.md").read_text().split("---", 2)[2].strip()
     assert fetch(page, md_url(guide.url)).strip() == f"# {guide.title}\n\n{source}"
@@ -49,3 +49,7 @@ def test_home_markdown_links_each_console(page):
 @pytest.mark.parametrize("draft", DRAFTS, ids=lambda g: g.url)
 def test_drafts_have_no_markdown(page, draft):
     assert page.request.get(md_url(draft.url)).status == 404
+
+
+def test_controls_markdown_lists_the_locations(page):
+    assert "### Talk buttons\n\n- X32: " in fetch(page, "/m32/controls.md")

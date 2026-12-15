@@ -1,0 +1,1173 @@
+# Drafted from the manuals, not checked on hardware.
+# Optional photo on any `at` entry: photo: /img/controls/<file>.jpg (file goes in static/img/controls/).
+models:
+- X32
+- X32 Compact
+- X32 Producer
+- X32 Rack
+- X32 Core
+- M32
+- M32R
+- M32C
+groups:
+- title: Screen knobs
+  controls:
+  - id: encoder-1
+    name: Encoder 1
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - X32 Rack
+      - M32
+      - M32R
+      where: Leftmost of the six knobs under the screen.
+  - id: encoder-2
+    name: Encoder 2
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - X32 Rack
+      - M32
+      - M32R
+      where: Second from the left of the six knobs under the screen.
+  - id: encoder-3
+    name: Encoder 3
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - X32 Rack
+      - M32
+      - M32R
+      where: Third from the left of the six knobs under the screen.
+  - id: encoder-4
+    name: Encoder 4
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - X32 Rack
+      - M32
+      - M32R
+      where: Fourth from the left of the six knobs under the screen.
+  - id: encoder-5
+    name: Encoder 5
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - X32 Rack
+      - M32
+      - M32R
+      where: Fifth from the left of the six knobs under the screen.
+  - id: encoder-6
+    name: Encoder 6
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - X32 Rack
+      - M32
+      - M32R
+      where: Rightmost of the six knobs under the screen.
+- title: Buttons next to the screen
+  controls:
+  - id: home
+    name: HOME
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - M32
+      where: Button 1 from the top in the column right of the screen.
+    - models:
+      - X32 Producer
+      - X32 Rack
+      - M32R
+      where: Button 1 from the top, left of the screen.
+  - id: meters
+    name: METERS
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - M32
+      where: Button 2 from the top in the column right of the screen.
+    - models:
+      - X32 Producer
+      - X32 Rack
+      - M32R
+      where: Button 2 from the top, left of the screen.
+  - id: routing
+    name: ROUTING
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - M32
+      where: Button 3 from the top in the column right of the screen.
+    - models:
+      - X32 Producer
+      - X32 Rack
+      - M32R
+      where: Button 3 from the top, left of the screen.
+  - id: setup
+    name: SETUP
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - M32
+      where: Button 4 from the top in the column right of the screen.
+    - models:
+      - X32 Producer
+      - X32 Rack
+      - M32R
+      where: Button 1 from the top, right of the screen.
+    - models:
+      - X32 Core
+      where: Hold the SCENE/SETUP button, upper left.
+  - id: library
+    name: LIBRARY
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - M32
+      where: Button 5 from the top in the column right of the screen.
+    - models:
+      - X32 Producer
+      - X32 Rack
+      - M32R
+      where: Button 4 from the top, left of the screen.
+  - id: effects
+    name: EFFECTS
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - M32
+      where: Button 6 from the top in the column right of the screen.
+    - models:
+      - X32 Producer
+      - X32 Rack
+      - M32R
+      where: Button 5 from the top, left of the screen.
+  - id: mute-grp
+    name: MUTE GRP
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - M32
+      where: Button 7 from the top in the column right of the screen.
+    - models:
+      - X32 Producer
+      - X32 Rack
+      - M32R
+      where: Button 4 from the top, right of the screen.
+  - id: utility
+    name: UTILITY
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - M32
+      where: Button 8 from the top in the column right of the screen.
+    - models:
+      - X32 Producer
+      - X32 Rack
+      - M32R
+      where: Button 5 from the top, right of the screen.
+  - id: monitor-screen
+    name: MONITOR screen button
+    at:
+    - models:
+      - X32 Producer
+      - X32 Rack
+      - M32R
+      where: Button 2 from the top, right of the screen.
+    - models:
+      - X32
+      - X32 Compact
+      - M32
+      where: Press VIEW in the monitor section.
+  - id: scenes-screen
+    name: SCENES screen button
+    at:
+    - models:
+      - X32 Producer
+      - X32 Rack
+      - M32R
+      where: Button 3 from the top, right of the screen.
+    - models:
+      - X32
+      - X32 Compact
+      - M32
+      where: Press VIEW in the SCENES or SHOW CONTROL section.
+    - models:
+      - X32 Core
+      where: Press the SCENE/SETUP button, upper left, until it lights green.
+  - id: layer-arrows
+    name: Layer up and down arrows
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      where: Up and down arrows below the screen, right of the six knobs.
+    - models:
+      - X32 Producer
+      - X32 Rack
+      - M32
+      - M32R
+      where: Top and bottom of the arrow pad, right of the six knobs.
+  - id: page-arrows
+    name: Page left and right arrows
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      where: Left and right arrows below the screen, right of the six knobs.
+    - models:
+      - X32 Producer
+      - X32 Rack
+      - M32
+      - M32R
+      where: Left and right sides of the arrow pad, right of the six knobs.
+- title: Preamp (selected channel)
+  controls:
+  - id: gain
+    name: Gain knob
+    at:
+    - models:
+      - X32
+      where: 'CONFIG/PREAMP section, top left: left knob.'
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: 'CONFIG/PREAMP section, left side under the talkback row: left knob.'
+    - models:
+      - M32
+      where: 'CONFIG/PREAMP section, top left: left knob.'
+    - models:
+      - M32R
+      where: 'CONFIG/PREAMP section, left side under the talkback row: left knob.'
+  - id: 48v
+    name: 48V button
+    at:
+    - models:
+      - X32
+      where: 'CONFIG/PREAMP section, top left: left button.'
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: 'CONFIG/PREAMP section, left side under the talkback row: left button.'
+    - models:
+      - M32
+      where: 'CONFIG/PREAMP section, top left: left button.'
+    - models:
+      - M32R
+      where: 'CONFIG/PREAMP section, left side under the talkback row: left button.'
+  - id: phase
+    name: Phase (Ø) button
+    at:
+    - models:
+      - X32
+      where: 'CONFIG/PREAMP section, top left: middle button.'
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: 'CONFIG/PREAMP section, left side under the talkback row: middle button.'
+    - models:
+      - M32
+      where: 'CONFIG/PREAMP section, top left: middle button.'
+    - models:
+      - M32R
+      where: 'CONFIG/PREAMP section, left side under the talkback row: middle button.'
+  - id: low-cut-frequency
+    name: Low cut frequency knob
+    at:
+    - models:
+      - X32
+      where: 'CONFIG/PREAMP section, top left: right knob.'
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: 'CONFIG/PREAMP section, left side under the talkback row: right knob.'
+    - models:
+      - M32
+      where: 'CONFIG/PREAMP section, top left: right knob.'
+    - models:
+      - M32R
+      where: 'CONFIG/PREAMP section, left side under the talkback row: right knob.'
+  - id: low-cut
+    name: LOW CUT button
+    at:
+    - models:
+      - X32
+      where: 'CONFIG/PREAMP section, top left: right button.'
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: 'CONFIG/PREAMP section, left side under the talkback row: right button.'
+    - models:
+      - M32
+      where: 'CONFIG/PREAMP section, top left: right button.'
+    - models:
+      - M32R
+      where: 'CONFIG/PREAMP section, left side under the talkback row: right button.'
+- title: Gate and compressor
+  controls:
+  - id: gate-threshold
+    name: Gate threshold knob
+    at:
+    - models:
+      - X32
+      where: 'Below the preamp section: GATE half, the knob.'
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: 'Below the preamp section: GATE half, the knob.'
+    - models:
+      - M32
+      where: 'Below the preamp section: GATE half, the knob.'
+    - models:
+      - M32R
+      where: 'Below the preamp section: GATE half, the knob.'
+  - id: gate
+    name: GATE button
+    at:
+    - models:
+      - X32
+      where: 'Below the preamp section: GATE half, the button under the knob.'
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: 'Below the preamp section: GATE half, the button under the knob.'
+    - models:
+      - M32
+      where: 'Below the preamp section: GATE half, the button under the knob.'
+    - models:
+      - M32R
+      where: 'Below the preamp section: GATE half, the button under the knob.'
+  - id: comp-threshold
+    name: Compressor threshold knob
+    at:
+    - models:
+      - X32
+      where: 'Below the preamp section: DYNAMICS half, the knob.'
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: 'Below the preamp section: DYNAMICS half, the knob.'
+    - models:
+      - M32
+      where: 'Below the preamp section: DYNAMICS half, the knob.'
+    - models:
+      - M32R
+      where: 'Below the preamp section: DYNAMICS half, the knob.'
+  - id: comp
+    name: Compressor button
+    at:
+    - models:
+      - X32
+      where: 'Below the preamp section: DYNAMICS half, the button under the knob.'
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: 'Below the preamp section: DYNAMICS half, the button under the knob.'
+    - models:
+      - M32
+      where: 'Below the preamp section: DYNAMICS half, the button under the knob.'
+    - models:
+      - M32R
+      where: 'Below the preamp section: DYNAMICS half, the button under the knob.'
+- title: EQ
+  controls:
+  - id: eq-q
+    name: EQ Q (width) knob
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      where: EQUALIZER section, next to the preamp section. Top knob, labelled Q.
+    - models:
+      - M32
+      - M32R
+      where: EQUALISER section, next to the preamp section. Top knob, labelled WIDTH.
+  - id: eq-frequency
+    name: EQ frequency knob
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      where: EQUALIZER section, next to the preamp section. Middle knob.
+    - models:
+      - M32
+      - M32R
+      where: EQUALISER section, next to the preamp section. Middle knob.
+  - id: eq-gain
+    name: EQ gain knob
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      where: EQUALIZER section, next to the preamp section. Bottom knob.
+    - models:
+      - M32
+      - M32R
+      where: EQUALISER section, next to the preamp section. Bottom knob.
+  - id: eq-mode
+    name: EQ MODE button
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      where: EQUALIZER section, next to the preamp section. MODE button.
+    - models:
+      - M32
+      - M32R
+      where: EQUALISER section, next to the preamp section. MODE button.
+  - id: eq-high
+    name: HIGH band button
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      where: EQUALIZER section, next to the preamp section. Top of the four band buttons.
+    - models:
+      - M32
+      - M32R
+      where: EQUALISER section, next to the preamp section. Top of the four band buttons.
+  - id: eq-high-mid
+    name: HIGH MID band button
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      where: EQUALIZER section, next to the preamp section. Second of the four band buttons.
+    - models:
+      - M32
+      - M32R
+      where: EQUALISER section, next to the preamp section. Second of the four band buttons.
+  - id: eq-low-mid
+    name: LOW MID band button
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      where: EQUALIZER section, next to the preamp section. Third of the four band buttons.
+    - models:
+      - M32
+      - M32R
+      where: EQUALISER section, next to the preamp section. Third of the four band buttons.
+  - id: eq-low
+    name: LOW band button
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      where: EQUALIZER section, next to the preamp section. Bottom of the four band buttons.
+    - models:
+      - M32
+      - M32R
+      where: EQUALISER section, next to the preamp section. Bottom of the four band buttons.
+  - id: eq
+    name: EQ on/off button
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      where: EQUALIZER section, next to the preamp section. Button at the bottom of the section.
+    - models:
+      - M32
+      - M32R
+      where: EQUALISER section, next to the preamp section. Button at the bottom of the section.
+- title: Bus sends and main bus
+  controls:
+  - id: bus-send-knobs
+    name: Bus send knobs
+    at:
+    - models:
+      - X32
+      - M32
+      where: Four knobs in the BUS SENDS section, left of the screen.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      - M32R
+      where: No dedicated knobs. Press the bus sends VIEW button, then use the knobs under the screen.
+  - id: bus-send-banks
+    name: Bus send bank buttons
+    at:
+    - models:
+      - X32
+      where: 1-4, 5-8, 9-12 and 13-16, beside the four bus send knobs.
+    - models:
+      - M32
+      where: BUS 1-4 to BUS 13-16, beside the four bus send knobs.
+  - id: bus-send-view
+    name: Bus sends VIEW button
+    at:
+    - models:
+      - X32
+      - M32
+      where: Bottom of the BUS SENDS section.
+    - models:
+      - X32 Compact
+      where: In the BUS MIXES section, right of the EQ.
+    - models:
+      - X32 Producer
+      - M32R
+      where: BUS SEND button just left of the screen.
+  - id: main-level
+    name: Mono / M/C level knob
+    at:
+    - models:
+      - X32
+      where: LEVEL, the top knob in the MAIN BUS section.
+    - models:
+      - X32 Compact
+      where: LEVEL, upper knob in the BUS MIXES section.
+    - models:
+      - X32 Producer
+      where: MONO LEVEL, under the screen on the left.
+    - models:
+      - M32
+      where: M/C LEVEL, the top knob in the MAIN BUS section.
+    - models:
+      - M32R
+      where: M/C LEVEL, in the MAIN BUS section under the screen.
+  - id: pan
+    name: PAN/BAL knob
+    at:
+    - models:
+      - X32
+      where: Lower knob in the MAIN BUS section.
+    - models:
+      - X32 Compact
+      where: Lower knob in the BUS MIXES section.
+    - models:
+      - X32 Producer
+      where: In the main bus section under the screen.
+    - models:
+      - M32
+      where: Lower knob in the MAIN BUS section.
+    - models:
+      - M32R
+      where: In the MAIN BUS section under the screen.
+  - id: mono-bus
+    name: Mono bus button
+    at:
+    - models:
+      - X32
+      where: MONO BUS, in the MAIN BUS section.
+    - models:
+      - X32 Compact
+      where: MONO BUS, in the BUS MIXES section.
+    - models:
+      - X32 Producer
+      where: Main bus section under the screen, left button.
+    - models:
+      - M32
+      where: MONO CENTER, in the MAIN BUS section.
+    - models:
+      - M32R
+      where: MONO CENTRE, in the MAIN BUS section.
+  - id: stereo-bus
+    name: Stereo bus button
+    at:
+    - models:
+      - X32
+      where: STEREO BUS, bottom of the MAIN BUS section.
+    - models:
+      - X32 Compact
+      where: MAIN LR BUS, bottom of the BUS MIXES section.
+    - models:
+      - X32 Producer
+      where: Main bus section under the screen, right button.
+    - models:
+      - M32
+      where: MAIN STEREO, in the MAIN BUS section.
+    - models:
+      - M32R
+      where: MAIN STEREO, in the MAIN BUS section.
+  - id: view
+    name: VIEW buttons
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - M32
+      - M32R
+      where: A small button in each section of the top panel. It opens that section on the screen.
+- title: Talkback and monitor
+  controls:
+  - id: talk
+    name: Talk buttons
+    at:
+    - models:
+      - X32
+      where: 'TALK A and TALK B: top right corner, right of the screen, under the TALK LEVEL knob.'
+    - models:
+      - X32 Compact
+      - X32 Producer
+      - M32R
+      where: 'TALK A and TALK B: top left corner.'
+    - models:
+      - X32 Rack
+      where: 'One TALK button: right of the screen, under the TALK LEVEL knob.'
+    - models:
+      - M32
+      where: 'TALK A and TALK B: top right corner, under the TALK LEVEL knob.'
+    - models:
+      - M32C
+      where: No talk button. The talkback mic plugs in on the back.
+    - models:
+      - X32 Core
+      where: One TALKBACK button on the front, left of the two large knobs.
+  - id: talk-level
+    name: TALK LEVEL knob
+    at:
+    - models:
+      - X32
+      - M32
+      where: Top right corner, above TALK A and TALK B.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      - M32R
+      where: Top left, beside TALK A and TALK B.
+    - models:
+      - X32 Rack
+      where: Right of the screen, above the TALK button.
+  - id: talkback-input
+    name: Talkback mic input
+    at:
+    - models:
+      - X32
+      - M32
+      where: XLR socket on the top panel, top right corner, labelled EXT MIC.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      - X32 Rack
+      - M32R
+      - M32C
+      - X32 Core
+      where: On the back of the console.
+  - id: monitor-level
+    name: MONITOR LEVEL knob
+    at:
+    - models:
+      - X32
+      - M32
+      where: MONITOR column just right of the screen, top knob.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      - M32R
+      where: MONITOR area on the top row, left knob.
+    - models:
+      - X32 Rack
+      where: Top right, above the headphone jack.
+  - id: phones-level
+    name: PHONES LEVEL knob
+    at:
+    - models:
+      - X32
+      - M32
+      where: MONITOR column just right of the screen, second knob.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      - M32R
+      where: MONITOR area on the top row, right knob.
+    - models:
+      - X32 Rack
+      where: Use MONITOR LEVEL, top right. It sets the headphones too.
+    - models:
+      - X32 Core
+      where: PHONES LEVEL, right side of the front, beside the headphone jack.
+  - id: mono
+    name: Monitor MONO button
+    at:
+    - models:
+      - X32
+      - M32
+      where: MONITOR column just right of the screen.
+  - id: dim
+    name: Monitor DIM button
+    at:
+    - models:
+      - X32
+      - M32
+      where: MONITOR column just right of the screen, under MONO.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      - M32R
+      where: MONITOR area on the top row, between the two knobs.
+- title: USB
+  controls:
+  - id: usb-port
+    name: USB port
+    at:
+    - models:
+      - X32
+      - M32
+      where: Top of the console, just left of the screen.
+    - models:
+      - X32 Compact
+      where: Top row, left of the screen.
+    - models:
+      - X32 Producer
+      - M32R
+      where: Just left of the screen.
+    - models:
+      - X32 Rack
+      where: DATA / AUDIO, lower left of the front.
+    - models:
+      - M32C
+      where: On the front, left of the display.
+    - models:
+      - X32 Core
+      where: DATA / AUDIO, lower left of the front.
+  - id: usb-view
+    name: USB recorder button
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - M32
+      - M32R
+      where: VIEW button by the USB port.
+    - models:
+      - X32 Rack
+      where: USB button above the port.
+- title: Channel strips
+  controls:
+  - id: select
+    name: Select button
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      where: SELECT, at the top of each fader strip.
+    - models:
+      - M32
+      - M32R
+      where: SEL, at the top of each fader strip.
+    - models:
+      - X32 Rack
+      where: No SELECT button. Turn the channel select knob, under the two-digit channel number.
+  - id: solo
+    name: SOLO button
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - M32
+      - M32R
+      where: On each fader strip, above the name display or mute button.
+    - models:
+      - X32 Rack
+      where: Left of the screen, under the channel select knob.
+    - models:
+      - X32 Core
+      where: Push the SELECT knob while in channel select mode.
+  - id: mute
+    name: MUTE button
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - M32
+      - M32R
+      where: On each fader strip, just above the fader.
+    - models:
+      - X32 Rack
+      where: Left of the screen, under the channel select knob.
+  - id: fader
+    name: Channel faders
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - M32
+      - M32R
+      where: One on each strip along the bottom of the console.
+    - models:
+      - X32 Rack
+      where: No faders. Pick the channel, then turn CHANNEL LEVEL, lower left of the screen.
+  - id: main-fader
+    name: Main fader
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - M32
+      - M32R
+      where: The fader on its own at the right end of the fader section, labelled MAIN.
+    - models:
+      - X32 Rack
+      where: No fader. Use the MAIN LR LEVEL knob, lower right of the screen.
+  - id: clear-solo
+    name: Clear solo button
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      where: CLEAR SOLO, on the main fader strip.
+    - models:
+      - M32
+      - M32R
+      where: CLR SOLO, on the main fader strip.
+    - models:
+      - X32 Rack
+      where: Right of the screen, above the MAIN LR LEVEL knob.
+- title: Fader bank buttons
+  controls:
+  - id: inputs
+    name: Input channel banks
+    at:
+    - models:
+      - X32
+      where: CH 1-16 and CH 17-32, far left edge.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: CH 1-8, 9-16, 17-24 and 25-32, far left edge.
+    - models:
+      - M32
+      where: INPUTS 1-16 and INPUTS 17-32, far left edge.
+    - models:
+      - M32R
+      where: INPUTS 1-8 to 25-32, FADER LAYER block on the upper right.
+  - id: aux-usb
+    name: Aux in / USB bank
+    at:
+    - models:
+      - X32
+      where: AUX IN/USB FX RETURNS, far left edge.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: AUX IN USB REC, far left edge.
+    - models:
+      - M32
+      where: AUX IN USB, far left edge.
+    - models:
+      - M32R
+      where: AUX IN USB, FADER LAYER block on the upper right.
+  - id: fx-returns
+    name: Effects return bank
+    at:
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: EFFECTS RETURNS, far left edge.
+    - models:
+      - M32R
+      where: FX RET, FADER LAYER block on the upper right.
+    - models:
+      - X32
+      where: Shares the AUX IN/USB FX RETURNS button on the far left edge.
+    - models:
+      - M32
+      where: Shares the AUX IN USB button on the far left edge.
+  - id: bus-masters
+    name: Bus master banks (input side)
+    at:
+    - models:
+      - X32
+      where: BUS MASTER, far left edge.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: BUS 1-8 MASTER and BUS 9-16 MASTER, far left edge.
+    - models:
+      - M32
+      where: BUS MAST, far left edge.
+    - models:
+      - M32R
+      where: BUS 1-8 and BUS 9-16, bottom of the FADER LAYER block.
+  - id: group-dca
+    name: DCA group bank
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - M32
+      where: GROUP DCA 1-8, in the narrow strip left of the group faders.
+    - models:
+      - M32R
+      where: GROUP DCA 1-8, right column of the FADER LAYER block.
+  - id: bus-1-8
+    name: Bus 1-8 bank
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - M32
+      where: BUS 1-8, in the narrow strip left of the group faders.
+    - models:
+      - M32R
+      where: BUS 1-8, right column of the FADER LAYER block.
+  - id: bus-9-16
+    name: Bus 9-16 bank
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - M32
+      where: BUS 9-16, in the narrow strip left of the group faders.
+    - models:
+      - M32R
+      where: BUS 9-16, right column of the FADER LAYER block.
+  - id: matrix
+    name: Matrix / Main C bank
+    at:
+    - models:
+      - X32
+      - X32 Compact
+      - X32 Producer
+      - M32
+      where: MATRIX 1-6 MAIN C, in the narrow strip left of the group faders.
+    - models:
+      - M32R
+      where: MATRIX MAIN C, right column of the FADER LAYER block.
+  - id: sends-on-faders
+    name: Sends on Faders
+    at:
+    - models:
+      - X32
+      where: In the narrow strip between the two fader banks, at the top.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: In the narrow strip between the two fader banks.
+    - models:
+      - X32 Rack
+      where: No button, because there are no faders. Select the channel, press HOME, and set its levels on the sends tab.
+    - models:
+      - M32
+      where: Labelled FADER FLIP, in the narrow strip between the two fader banks, at the top.
+    - models:
+      - M32R
+      where: Labelled FADER FLIP, in the FADER LAYER block on the upper right.
+    - models:
+      - M32C
+      where: No button or faders. Use the M32 EDIT or M32 MIX app.
+  - id: daw-remote
+    name: DAW remote button
+    at:
+    - models:
+      - X32
+      where: REMOTE, top of the far left edge.
+    - models:
+      - X32 Compact
+      - X32 Producer
+      where: DAW REMOTE, top of the narrow strip left of the group faders.
+    - models:
+      - M32
+      where: REM, top of the far left edge.
+    - models:
+      - M32R
+      where: REM, in the FADER LAYER block.
+- title: Scenes, assign and mute groups
+  controls:
+  - id: scene-prev
+    name: Previous scene button
+    at:
+    - models:
+      - X32
+      where: PREV, SCENES section right of the main fader.
+    - models:
+      - X32 Compact
+      where: PREV, SCENES section at the upper right.
+    - models:
+      - M32
+      where: LAST, SHOW CONTROL section right of the main fader.
+    - models:
+      - X32 Producer
+      - X32 Rack
+      - M32R
+      where: No dedicated button. Press SCENES next to the screen.
+  - id: scene-next
+    name: Next scene button
+    at:
+    - models:
+      - X32
+      where: NEXT, SCENES section right of the main fader.
+    - models:
+      - X32 Compact
+      where: NEXT, SCENES section at the upper right.
+    - models:
+      - M32
+      where: NEXT, SHOW CONTROL section right of the main fader.
+    - models:
+      - X32 Producer
+      - X32 Rack
+      - M32R
+      where: No dedicated button. Press SCENES next to the screen.
+  - id: scene-undo
+    name: Scene UNDO button
+    at:
+    - models:
+      - X32
+      where: SCENES section right of the main fader.
+    - models:
+      - X32 Compact
+      where: SCENES section at the upper right.
+    - models:
+      - M32
+      where: SHOW CONTROL section right of the main fader.
+    - models:
+      - X32 Producer
+      - X32 Rack
+      - M32R
+      where: No dedicated button. Press SCENES next to the screen.
+  - id: scene-go
+    name: Scene GO button
+    at:
+    - models:
+      - X32
+      where: GO, the large button in the SCENES section.
+    - models:
+      - X32 Compact
+      where: GO, in the SCENES section at the upper right.
+    - models:
+      - M32
+      where: NOW, in the SHOW CONTROL section.
+    - models:
+      - X32 Producer
+      - X32 Rack
+      - M32R
+      where: No dedicated button. Press SCENES next to the screen.
+  - id: assign-knobs
+    name: Assign knobs
+    at:
+    - models:
+      - X32
+      - M32
+      where: Four knobs in the ASSIGN section, right of the main fader.
+    - models:
+      - X32 Core
+      where: Two knobs numbered 1 and 2, in the middle of the front.
+  - id: assign-buttons
+    name: Assign buttons
+    at:
+    - models:
+      - X32
+      - M32
+      where: Buttons 5-12 under the assign knobs.
+    - models:
+      - X32 Compact
+      where: Buttons 1-8 in the ASSIGN section, far right.
+    - models:
+      - X32 Producer
+      where: Buttons 5-12 under the screen, on the right.
+    - models:
+      - M32R
+      where: Buttons 1-8 in the ASSIGN block under the screen.
+    - models:
+      - X32 Core
+      where: Buttons 3-6, right of the two knobs.
+  - id: assign-set
+    name: Assign SET A, B and C
+    at:
+    - models:
+      - X32
+      - M32
+      where: Below assign buttons 5-12.
+  - id: mute-groups
+    name: Mute group buttons 1-6
+    at:
+    - models:
+      - X32
+      - M32
+      where: MUTE GROUPS, bottom right corner.
+    - models:
+      - X32 Compact
+      where: MUTE GROUPS, bottom of the right edge.
+    - models:
+      - X32 Producer
+      - X32 Rack
+      - M32R
+      where: No dedicated buttons. Press MUTE GRP next to the screen.
+- title: Rack units
+  controls:
+  - id: channel-select
+    name: Channel select knob
+    at:
+    - models:
+      - X32 Rack
+      where: Left of the screen, under the two-digit channel number.
+    - models:
+      - M32C
+      where: SELECT knob beside the small display.
+    - models:
+      - X32 Core
+      where: SELECT knob, right of the small display.
+  - id: channel-level
+    name: Channel level knob
+    at:
+    - models:
+      - X32 Rack
+      where: CHANNEL LEVEL, lower left of the screen.
+  - id: main-lr-level
+    name: Main LR level knob
+    at:
+    - models:
+      - X32 Rack
+      where: MAIN LR LEVEL, lower right of the screen.
+  - id: power
+    name: Power button
+    at:
+    - models:
+      - X32 Rack
+      where: Right end of the front.
+    - models:
+      - M32C
+      where: On the front, right of the SELECT knob.
+    - models:
+      - X32 Core
+      where: Right end of the front.
+fallback:
+  X32: No dedicated button or knob for this.
+  X32 Compact: No dedicated button or knob for this.
+  X32 Producer: No dedicated button or knob for this.
+  X32 Rack: Not on the front. Pick the channel with the select knob, then use the screen and the six knobs under it.
+  M32: No dedicated button or knob for this.
+  M32R: No dedicated button or knob for this.
+  M32C: Not on the front. Use the M32 EDIT or M32 MIX app.
+  X32 Core: Not on the front. Use the X32 Edit or X32 Mix app.

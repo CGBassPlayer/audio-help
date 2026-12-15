@@ -32,8 +32,8 @@ If the camera operator walks up to you 5 minutes before a show and asks "Can I g
 3. Use the leftmost encoder to change to an output you are not already using.
 4. Use the third encoder from the left to select your matrix, then press the encoder to confirm.
 5. Press the `MATRIX 1-6 MAIN C` button (the bottom button in the column between the two banks of faders).
-6. With that bank of faders selected, select `MAIN LR`, then press `SENDS ON FADERS` so it flashes.
+6. With that bank of faders selected, select `MAIN LR`, then press [`SENDS ON FADERS`](/m32/controls/#sends-on-faders) so it flashes.
 7. Turn up your matrix in the routing to -6dB.
-8. Press `SENDS ON FADERS` again to exit.
+8. Press [`SENDS ON FADERS`](/m32/controls/#sends-on-faders) again to exit.
 9. Turn up your matrix fader to 0dB.
 10. Verify with the person connected that they are getting a signal from you.

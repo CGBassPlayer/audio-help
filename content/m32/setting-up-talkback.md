@@ -18,5 +18,5 @@ Talkback lets you speak to people through the console's outputs, such as the per
 
 ## Using Talkback
 
-1. Press and hold the `TALK A` or `TALK B` button while you speak.
+1. Press and hold the [`TALK A`](/m32/controls/#talk) or [`TALK B`](/m32/controls/#talk) button while you speak.
 2. Release it when you are done.
