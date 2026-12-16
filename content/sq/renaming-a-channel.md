@@ -1,6 +1,9 @@
 ---
 title: Renaming and Color-Coding a Channel
 draft: true
+complexity: beginner
+tags: [customization]
+keywords: [label, lcd strip, color, name]
 ---
 
 1. Press the [`Sel`](/sq/controls/#sel) Button on the channel you want to rename

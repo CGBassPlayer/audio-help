@@ -1,6 +1,9 @@
 ---
 title: Connecting the SQ-MixPad App Wirelessly
 draft: true
+complexity: intermediate
+tags: [setup]
+keywords: [wifi, ipad, remote, app, network, mixpad, ip address]
 ---
 
 ## Connecting the Router

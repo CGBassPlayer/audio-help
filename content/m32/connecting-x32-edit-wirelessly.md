@@ -2,6 +2,9 @@
 title: Connecting X32-Edit Wirelessly
 draft: true
 aliases: ["/x32/connecting-x32-edit-wirelessly/"]
+complexity: intermediate
+tags: [setup]
+keywords: [wifi, laptop, remote, app, network, x32 mix]
 ---
 
 ## Connecting the Router

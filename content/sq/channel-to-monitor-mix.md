@@ -1,5 +1,8 @@
 ---
 title: Sending a Channel to a Monitor Mix
+complexity: beginner
+tags: [monitors, routing]
+keywords: [cant hear myself, wedge, in ears, iem, aux send]
 ---
 
 ## All Inputs to a Single Mix

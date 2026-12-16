@@ -2,6 +2,9 @@
 title: Recording Multitrack Audio to USB
 draft: true
 aliases: ["/x32/recording-to-usb/"]
+complexity: intermediate
+tags: [recording]
+keywords: [record show, flash drive, x-live, capture]
 ---
 
 > [!WARNING]

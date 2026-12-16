@@ -2,6 +2,9 @@
 title: Setting Channel Gain
 draft: true
 aliases: ["/x32/setting-channel-gain/"]
+complexity: beginner
+tags: [input]
+keywords: [too quiet, too loud, clipping, distortion, phantom power, 48v, preamp, no sound]
 ---
 
 1. Press the [`SELECT`](/m32/controls/#select) button on the channel you want to set.

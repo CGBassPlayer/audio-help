@@ -2,6 +2,9 @@
 title: Setting Up Talkback
 draft: true
 aliases: ["/x32/setting-up-talkback/"]
+complexity: intermediate
+tags: [monitors, setup]
+keywords: [talk to band, talk to stage, god mic, intercom]
 ---
 
 Talkback lets you speak to people through the console's outputs, such as the performers through their monitors.

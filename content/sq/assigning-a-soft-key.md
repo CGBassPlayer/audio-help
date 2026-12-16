@@ -1,6 +1,9 @@
 ---
 title: Assigning a Soft Key
 draft: true
+complexity: intermediate
+tags: [customization]
+keywords: [shortcut, custom button, soft rotary, macro]
 ---
 
 ## Soft Key

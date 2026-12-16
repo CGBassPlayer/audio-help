@@ -2,6 +2,9 @@
 title: Renaming and Color-Coding a Channel
 draft: true
 aliases: ["/x32/renaming-a-channel/"]
+complexity: beginner
+tags: [customization]
+keywords: [label, scribble strip, color, name, icon]
 ---
 
 1. Press the [`SELECT`](/m32/controls/#select) button on the channel you want to rename.

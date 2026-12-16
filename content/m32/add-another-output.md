@@ -1,6 +1,9 @@
 ---
 title: Adding Another Output Controlled by Main LR
 aliases: ["/x32/add-another-output/"]
+complexity: intermediate
+tags: [output, routing]
+keywords: [line out, camera feed, extra output, video]
 ---
 
 If the camera operator walks up to you 5 minutes before a show and asks "Can I get a line out?", you should probably tell them no. If you have to, here is how.

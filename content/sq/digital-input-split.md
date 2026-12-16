@@ -1,5 +1,8 @@
 ---
 title: Digital Input Splits
+complexity: advanced
+tags: [input, routing]
+keywords: [monitor console, foh, share inputs, slink, tie lines]
 ---
 
 ## With a Stagebox

@@ -2,6 +2,9 @@
 title: Using a Group
 draft: true
 # TODO: verify the "Several Channels at Once" steps against the SQ manual or console (how to assign multiple channels with the Sel buttons)
+complexity: advanced
+tags: [groups, routing]
+keywords: [subgroup, submix, bus, drum bus, group fader]
 ---
 
 Groups are useful when you want to process several inputs the same way. They also help when you need someone to watch the console while you step away, because it is easier to monitor 5-6 group faders than 32 input faders.

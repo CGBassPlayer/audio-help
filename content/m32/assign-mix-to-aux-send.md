@@ -1,6 +1,9 @@
 ---
 title: Assign Mix to Aux Sends
 aliases: ["/x32/assign-mix-to-aux-send/"]
+complexity: intermediate
+tags: [output, routing]
+keywords: [aux out, patch output, bus to output]
 ---
 
 > [!NOTE]
