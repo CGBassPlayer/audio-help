@@ -35,8 +35,10 @@ groups:
     at:
     - models:
       - SQ6
-      - SQ7
       where: Lower left of the top panel, under soft keys 1-6.
+    - models:
+      - SQ7
+      where: Just to the left of soft keys 9-16.
 - title: Preamp, gate and compressor
   controls:
   - id: preamp

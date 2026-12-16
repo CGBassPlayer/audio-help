@@ -12,11 +12,11 @@ Lock the console if you are going to step away from it and do not want anyone el
 
 ### Locking
 
-1. Press and hold the `HOME` button for 3-4 seconds. The screen goes blank, and the buttons and faders stop responding.
+1. Press and hold the [`HOME`](/m32/controls/#home) button for 3-4 seconds. The screen goes blank, and the buttons and faders stop responding.
 
 ### Unlocking
 
-1. Press and hold the `HOME` button for 3-4 seconds. The screen returns to the page you were last on, and the faders return to the positions they were in before the console was locked.
+1. Press and hold the [`HOME`](/m32/controls/#home) button for 3-4 seconds. The screen returns to the page you were last on, and the faders return to the positions they were in before the console was locked.
 
 ## The More Secure Way
 
@@ -24,8 +24,8 @@ This method is called the Combination Lock because you choose the button combina
 
 ### Locking
 
-1. Press and hold the `HOME` button and any combination of other buttons on the console for 3-4 seconds. The screen goes blank, and the buttons and faders stop responding.
+1. Press and hold the [`HOME`](/m32/controls/#home) button and any combination of other buttons on the console for 3-4 seconds. The screen goes blank, and the buttons and faders stop responding.
 
 ### Unlocking
 
-1. Press and hold the `HOME` button and all the other buttons in your combination for 3-4 seconds. The screen returns to the page you were last on, and the faders return to the positions they were in before the console was locked.
+1. Press and hold the [`HOME`](/m32/controls/#home) button and all the other buttons in your combination for 3-4 seconds. The screen returns to the page you were last on, and the faders return to the positions they were in before the console was locked.

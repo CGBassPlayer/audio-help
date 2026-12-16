@@ -7,8 +7,8 @@ Talkback lets you speak to people through the console's outputs, such as the per
 
 ## Setting Up the Microphone and Mixes
 
-1. Plug your talkback microphone into the `Talk` XLR input on the console
-2. Press the `Setup` Button
+1. Plug your talkback microphone into the [`Talk`](/sq/controls/#talkback-input) XLR input on the console
+2. Press the [`Setup`](/sq/controls/#setup) Button
 3. Tap the `Audio` Tab on the left-hand side
 4. Tap the `Talkback` Tab on the top
 5. Check that the source is set to the `Talk` input

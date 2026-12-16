@@ -20,4 +20,4 @@ def test_tapping_a_control_shows_its_locations(page, scheme):
         expect(popups.nth(index)).to_be_hidden()
     keys.first.tap()
     popups.first.get_by_role("link", name="All controls").click()
-    expect(page.locator("#sends-on-faders")).to_be_in_viewport()
+    expect(page.locator("#routing")).to_be_in_viewport()

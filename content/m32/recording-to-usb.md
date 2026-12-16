@@ -5,7 +5,7 @@ aliases: ["/x32/recording-to-usb/"]
 ---
 
 > [!WARNING]
-> The `USB` port on the front of the X32 records 2 tracks (a stereo mix) only. Multitrack recording needs the X-LIVE or X-USB expansion card.
+> The [`USB`](/m32/controls/#usb-port) port on the front of the X32 records 2 tracks (a stereo mix) only. Multitrack recording needs the X-LIVE or X-USB expansion card.
 
 > [!TIP]
 > Use a high-speed USB drive. Not every USB drive is fast enough for recording.
@@ -15,8 +15,8 @@ aliases: ["/x32/recording-to-usb/"]
 > [!CAUTION]
 > Formatting erases everything on the drive. Skip formatting if the drive is already set up.
 
-1. Plug the USB drive into the `USB` port on the front of the console.
-2. Press the `UTILITY` button next to the screen.
+1. Plug the USB drive into the [`USB`](/m32/controls/#usb-port) port on the front of the console.
+2. Press the [`UTILITY`](/m32/controls/#utility) button next to the screen.
 3. On the screen, navigate to the `REC` tab.
 4. Choose what to record, such as `MAIN L/R`.
 5. Press the record button to start recording.

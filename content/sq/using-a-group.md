@@ -16,7 +16,7 @@ These steps make groups available to use.
 > [!CAUTION]
 > Applying this change restarts the console's core and interrupts audio. Do not do this during a show.
 
-1. Press the `Setup` Button
+1. Press the [`Setup`](/sq/controls/#setup) Button
 2. Tap the `Mixer Config` Tab on the left-hand side
 3. Tap the `Bus Config` Tab at the top
 4. Tap the `Number of Groups` value and use the *Touch and Turn* knob to increase or decrease the number of groups as needed
@@ -29,18 +29,18 @@ These steps make groups available to use.
 
 ### One Channel at a Time
 
-1. Press the `Sel` Button on the first channel you want to send to the group
-2. Press the `Routing` Button
+1. Press the [`Sel`](/sq/controls/#sel) Button on the first channel you want to send to the group
+2. Press the [`Routing`](/sq/controls/#routing) Button
 3. Tap the `Mix Sends` block on the touch screen for the selected channel
 4. Tap the `On/Off` Button for your group to assign the channel to it
-5. Press the `Sel` Button on the next channel and repeat step 4
+5. Press the [`Sel`](/sq/controls/#sel) Button on the next channel and repeat step 4
 
 ### Several Channels at Once
 
-1. Press the `Sel` Button on your group's master channel
-2. Press the `Routing` Button
+1. Press the [`Sel`](/sq/controls/#sel) Button on your group's master channel
+2. Press the [`Routing`](/sq/controls/#routing) Button
 3. Tap the `Assign` block on the touch screen
-4. Press the `Sel` Button on each channel you want in the group. Press it again to remove the channel.
+4. Press the [`Sel`](/sq/controls/#sel) Button on each channel you want in the group. Press it again to remove the channel.
 5. Tap `Done`
 
 ## Controlling the Group

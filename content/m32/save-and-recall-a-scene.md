@@ -27,4 +27,4 @@ To get to your scenes, press the `VIEW` button in the `SCENES` section.
 > Recalling a scene changes the current settings, which can be heard if audio is running. Safes and recall filters can stop some settings from changing.
 
 1. Select the scene you want to recall.
-2. Press the `GO` button.
+2. Press the [`GO`](/m32/controls/#scene-go) button.

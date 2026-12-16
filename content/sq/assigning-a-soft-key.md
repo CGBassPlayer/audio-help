@@ -5,7 +5,7 @@ draft: true
 
 ## Soft Key
 
-1. Press the `Setup` Button
+1. Press the [`Setup`](/sq/controls/#setup) Button
 2. Tap the `Surface` Tab on the left-hand side
 3. Tap the `Soft Controls` Tab at the top
 4. Tap the `Soft Keys` Button on the left-hand side
@@ -22,7 +22,7 @@ draft: true
 > [!NOTE]
 > The soft rotary controls have a button underneath. The button is tied to the rotary, so if a rotary controls the fader, the button can only mute or PAFL that channel.
 
-1. Press the `Setup` Button
+1. Press the [`Setup`](/sq/controls/#setup) Button
 2. Tap the `Surface` Tab on the left-hand side
 3. Tap the `Soft Controls` Tab at the top
 4. Tap the `Soft Rotaries` Button on the left-hand side
