@@ -8,8 +8,8 @@ Talkback lets you speak to people through the console's outputs, such as the per
 
 ## Setting Up the Microphone and Mixes
 
-1. Plug your talkback microphone into the `TALKBACK` XLR input on the back of the console.
-2. Press the `SETUP` button next to the screen.
+1. Plug your talkback microphone into the [`TALKBACK`](/m32/controls/#talkback-input) XLR input on the back of the console.
+2. Press the [`SETUP`](/m32/controls/#setup) button next to the screen.
 3. On the screen, navigate to the `CONFIG` tab.
 4. Check that the talkback source is set to the `TALKBACK` input.
 5. If your microphone needs phantom power, turn on `48V`.
@@ -18,5 +18,5 @@ Talkback lets you speak to people through the console's outputs, such as the per
 
 ## Using Talkback
 
-1. Press and hold the `TALK A` or `TALK B` button while you speak.
+1. Press and hold the [`TALK A`](/m32/controls/#talk) or [`TALK B`](/m32/controls/#talk) button while you speak.
 2. Release it when you are done.

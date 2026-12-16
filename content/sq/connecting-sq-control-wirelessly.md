@@ -5,15 +5,15 @@ draft: true
 
 ## Connecting the Router
 
-1. Connect the `Network` port on the SQ to an open `LAN` port on your wireless router or access point
-2. Check that the `Lnk` light on the `Network` port lights up to show network activity
+1. Connect the [`Network`](/sq/controls/#network) port on the SQ to an open `LAN` port on your wireless router or access point
+2. Check that the `Lnk` light on the [`Network`](/sq/controls/#network) port lights up to show network activity
 
 ## Checking the Network Settings
 
 > [!NOTE]
 > By default, the SQ will automatically connect to any network that uses DHCP to assign IP addresses.
 
-1. Press the `Setup` Button
+1. Press the [`Setup`](/sq/controls/#setup) Button
 2. Tap the `Network Setup` Tab
 3. Check that DHCP is on. If it is off, tap the `DHCP On/Off` Button, then tap `Apply`
 
@@ -22,7 +22,7 @@ draft: true
 
 ## Finding the Console's IP Address
 
-1. Press the `Utility` Button
+1. Press the [`Utility`](/sq/controls/#utility) Button
 2. Tap the `General` Tab. The current IP address of the SQ is displayed on this screen.
 
 ## Connecting the App

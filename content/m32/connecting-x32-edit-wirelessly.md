@@ -6,12 +6,12 @@ aliases: ["/x32/connecting-x32-edit-wirelessly/"]
 
 ## Connecting the Router
 
-1. Connect the `ETHERNET` port on the back of the X32 to an open `LAN` port on your wireless router or access point.
-2. Check that the light on the `ETHERNET` port lights up to show network activity.
+1. Connect the [`ETHERNET`](/m32/controls/#ethernet) port on the back of the X32 to an open `LAN` port on your wireless router or access point.
+2. Check that the light on the [`ETHERNET`](/m32/controls/#ethernet) port lights up to show network activity.
 
 ## Checking the Network Settings
 
-1. Press the `SETUP` button next to the screen.
+1. Press the [`SETUP`](/m32/controls/#setup) button next to the screen.
 2. On the screen, navigate to the `NETWORK` tab.
 3. Check that DHCP is on. If it is off, turn it on.
 

@@ -1,0 +1,21 @@
+{{- $m := findRESubmatch `^/(m32|sq)/controls/#(.+)$` .Destination -}}
+{{- if $m -}}
+  {{- $section := index $m 0 1 -}}
+  {{- $id := index $m 0 2 -}}
+  {{- $data := (index hugo.Data $section).controls -}}
+  {{- $control := false -}}
+  {{- range $data.groups }}{{ range where .controls "id" $id }}{{ $control = . }}{{ end }}{{ end -}}
+  {{- if not $control }}{{ errorf "%s: unknown control %q" .Page.File.Path .Destination }}{{ end -}}
+  {{- $pop := printf "control-%s-%d" $id .Ordinal -}}
+  <button type="button" class="control-key" popovertarget="{{ $pop }}">{{ .Text }}</button>
+  {{- /* Spans only: this sits inside a paragraph or list item. */ -}}
+  <span id="{{ $pop }}" popover class="control-pop">
+    <button type="button" class="float-right ml-3 min-h-11 cursor-pointer rounded border-2 border-accent px-3 font-semibold" popovertarget="{{ $pop }}" popovertargetaction="hide">Close</button>
+    <b class="block">{{ $control.name }}</b>
+    {{- partial "control-locations.html" (dict "data" $data "control" $control) -}}
+    <span class="block">Not yet checked on a real console.</span>
+    <a class="block" href="{{ .Destination }}">All controls</a>
+  </span>
+{{- else -}}
+  <a href="{{ .Destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text }}</a>
+{{- end -}}

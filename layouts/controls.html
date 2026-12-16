@@ -1,0 +1,20 @@
+{{ define "main" }}
+  {{ $data := (index hugo.Data .Section).controls }}
+  {{ $ids := slice }}
+  <h1 class="mb-4 text-3xl font-bold text-balance">{{ .Title }}</h1>
+  <div class="prose">
+    <p>Drafted from the manuals and not yet checked on a real console.</p>
+    <ul>
+      {{ range $data.groups }}<li><a class="inline-block min-h-11" href="#{{ anchorize .title }}-section">{{ .title }}</a></li>{{ end }}
+    </ul>
+    {{ range $data.groups }}
+      <h2 id="{{ anchorize .title }}-section">{{ .title }}</h2>
+      {{ range .controls }}
+        {{ if in $ids .id }}{{ errorf "%s controls: repeated id %q" $.Section .id }}{{ end }}
+        {{ $ids = $ids | append .id }}
+        <h3 id="{{ .id }}">{{ .name }}</h3>
+        <p>{{ partial "control-locations.html" (dict "data" $data "control" .) }}</p>
+      {{ end }}
+    {{ end }}
+  </div>
+{{ end }}

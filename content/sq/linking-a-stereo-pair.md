@@ -9,7 +9,7 @@ draft: true
 > [!NOTE]
 > Only odd/even pairs of channels can be linked, such as 1 and 2. You cannot link 2 and 3.
 
-1. Press the `Setup` Button
+1. Press the [`Setup`](/sq/controls/#setup) Button
 2. Tap the `Mixer Config` Tab on the left hand side
 3. Tap the `Input Stereo` Tab on the top
 4. Tap the `Mono` Button under the pair you want to link so it changes to `Stereo`

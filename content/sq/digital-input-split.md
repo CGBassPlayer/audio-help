@@ -9,7 +9,7 @@ title: Digital Input Splits
 
 **On the monitor console:**
 
-1. Press the `I/O` Button
+1. Press the [`I/O`](/sq/controls/#io) Button
 2. Select `Inputs` on the left side
 3. Select the `Input Channels` submenu on the left side
 4. Select `SLink` on the top menu
@@ -21,7 +21,7 @@ title: Digital Input Splits
 
 **On the FOH console:**
 
-1. Press the `I/O` Button
+1. Press the [`I/O`](/sq/controls/#io) Button
 2. Select `Inputs` on the left side
 3. Select the `Input Channels` submenu on the left side
 4. Select `SLink` on the top menu
@@ -34,7 +34,7 @@ title: Digital Input Splits
 
 **On the monitor console:**
 
-1. Press the `I/O` Button
+1. Press the [`I/O`](/sq/controls/#io) Button
 2. Select `Inputs` on the left side
 3. Select the `Input Channels` submenu on the left side
 4. Select `Local` on the top menu
@@ -46,7 +46,7 @@ title: Digital Input Splits
 
 **On the FOH console:**
 
-1. Press the `I/O` Button
+1. Press the [`I/O`](/sq/controls/#io) Button
 2. Select `Inputs` on the left side
 3. Select the `Input Channels` submenu on the left side
 4. Select `SLink` on the top menu

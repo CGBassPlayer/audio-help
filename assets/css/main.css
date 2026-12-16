@@ -80,6 +80,10 @@
 }
 .prose :where(code)::before, .prose :where(code)::after { content: none; }
 
+.control-key { cursor: pointer; }
+.control-key::after { content: " ⓘ"; }
+.control-pop { margin: auto; line-height: 1.45; max-width: min(24rem, calc(100vw - 2rem)); max-height: 80vh; overflow: auto; padding: 0.875rem; border: 2px solid var(--c-accent); border-radius: 8px; background: var(--c-card); color: var(--c-fg); }
+
 .alert { margin: 1.25rem 0; padding: 0.5rem 0.875rem; border-left: 5px solid var(--tone, var(--c-accent)); border-radius: 4px; background: var(--c-card); }
 .alert-warning { --tone: var(--c-warn); background: var(--c-warn-bg); }
 .alert-caution { --tone: var(--c-caution); background: var(--c-warn-bg); }

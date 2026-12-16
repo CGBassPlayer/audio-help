@@ -1,0 +1,23 @@
+{{/* Takes the console's data and a control; returns label/where pairs, filling in models without a row. */}}
+{{ $data := .data }}
+{{ $rows := slice }}
+{{ $listed := slice }}
+{{ range .control.at }}
+  {{ range complement $data.models .models }}{{ errorf "control %q: unknown model %q" $.control.id . }}{{ end }}
+  {{ with .photo }}{{ if not (fileExists (printf "static%s" .)) }}{{ errorf "control %q: missing photo %q" $.control.id . }}{{ end }}{{ end }}
+  {{ $rows = $rows | append (dict "label" (delimit .models ", ") "where" .where "photo" .photo) }}
+  {{ $listed = $listed | append .models }}
+{{ end }}
+{{/* One row per distinct fallback text. */}}
+{{ $missing := complement $listed $data.models }}
+{{ $done := slice }}
+{{ range $missing }}
+  {{ $text := index $data.fallback . }}
+  {{ if not (in $done $text) }}
+    {{ $same := slice }}
+    {{ range $missing }}{{ if eq (index $data.fallback .) $text }}{{ $same = $same | append . }}{{ end }}{{ end }}
+    {{ $rows = $rows | append (dict "label" (delimit $same ", ") "where" $text) }}
+    {{ $done = $done | append $text }}
+  {{ end }}
+{{ end }}
+{{ return $rows }}

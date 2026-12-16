@@ -3,8 +3,8 @@ title: Setting Channel Gain
 draft: true
 ---
 
-1. Press the `Sel` Button on the channel you want to set
-2. Press the `Processing` Button
+1. Press the [`Sel`](/sq/controls/#sel) Button on the channel you want to set
+2. Press the [`Processing`](/sq/controls/#processing) Button
 3. Tap the preamp block on the touch screen
 4. Check that the source is correct. To change it, tap the source type and select a source from the list.
 5. If your microphone or DI needs phantom power, touch and hold the `48V` Button

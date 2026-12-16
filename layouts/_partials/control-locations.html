@@ -1,0 +1,2 @@
+{{ $name := .control.name }}
+{{ range partial "control-rows.html" . }}<span class="block"><b>{{ .label }}:</b> {{ .where }}{{ $label := .label }}{{ with .photo }}<img src="{{ . }}" alt="{{ $name }} on {{ $label }}" loading="lazy">{{ end }}</span>{{ end }}

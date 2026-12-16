@@ -16,20 +16,25 @@ See [Adding Another Output Controlled by Main LR](/m32/add-another-output/)
 
 ## Dedicated Mix
 
-This requires a MixBus that you can set to Post Fader. The press feed will follow your channel faders and mutes, but you can balance it separately from Main LR.
+> [!TIP]
+> It is recommended to set up the MixBus to be post fader.
 
-> [!WARNING]
-> The Post Fader setting is shared by each pair of MixBuses (1/2, 3/4, etc.). Pick a pair where neither bus is being used for something that needs Pre Fader, like a monitor wedge.
+### XLR Output
 
-1. Select any input channel, then press the `VIEW` button in the `BUS SENDS` section.
-2. Set the tap point for your MixBus pair to `Post Fader`.
-3. Repeat steps 1 and 2 for every channel you want in the press feed.
-4. Select your MixBus and press `SENDS ON FADERS` so it flashes.
-5. Turn up every channel you want in the press feed to 0dB, then adjust any that sound off in the feed.
-6. Press `SENDS ON FADERS` again to exit.
-7. Press the `ROUTING` button next to the screen.
-8. Press the right arrow until the `OUTPUT` tab is displayed.
-9. Use the leftmost encoder to change to an output you are not already using.
-10. Use the third encoder from the left to select your MixBus, then press the encoder to confirm.
-11. Turn up your MixBus fader to 0dB.
-12. Verify with the person connected that they are getting a signal from you.
+1. Press the [right arrow](/m32/controls/#page-arrows) until the `OUTPUT` tab is displayed.
+2. Use [encoder 1](/m32/controls/#encoder-1) to change to an output you are not already using.
+3. Use the [third encoder](/m32/controls/#encoder-3) from the left to select your MixBus, then press the encoder to confirm. 
+4. Turn up your MixBus fader to 0dB.
+5. Verify with the person connected that they are getting a signal from you.
+
+### 1/4" Aux Outputs
+
+1. Press the [`ROUTING`](/m32/controls/#routing) Button
+2. Press the [right arrow](/m32/controls/#page-arrows) button until you are on `AUX OUT`. It will be on the second set of tabs
+3. Use [encoder 1](/m32/controls/#encoder-1) to select your Aux output
+4. Move the [second encoder](/m32/controls/#encoder-2) to Mixbus
+5. Move the [third encoder](/m32/controls/#encoder-3) to your monitor mix for the Press Feed.
+6. Click the encoder to select it.
+7. *If your press feed is stereo*, repeat steps 3-6 for your right channel.
+8. Turn up your MixBus fader to 0dB. 
+9. Verify with the person connected that they are getting a signal from you.
