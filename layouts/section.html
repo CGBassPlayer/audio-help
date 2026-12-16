@@ -1,11 +1,18 @@
 {{ define "main" }}
   <h1 class="mb-4 text-3xl font-bold text-balance">{{ .Title }}</h1>
   {{ with .Pages.ByTitle }}
+  <form data-search role="search" class="mb-4" hidden>
+    <input type="search" aria-label="Search guides" placeholder="What do you need?" autocomplete="off" class="min-h-14 w-full rounded border-2 border-accent bg-card px-4 text-fg placeholder:text-fg">
+    <p data-search-empty role="status" class="mt-3" hidden>No guides match. Try a different word.</p>
+  </form>
   <ul data-guides class="grid gap-2">
     {{ range . }}
-    <li><a class="flex min-h-14 items-center justify-between gap-3 rounded bg-card px-4 py-3 font-semibold text-fg no-underline hover:ring-2 hover:ring-accent active:ring-2 active:ring-accent" href="{{ .RelPermalink }}"><span>{{ .Title }}</span>{{ partial "chevron.html" "" }}</a></li>
+    <li data-keywords="{{ .Params.keywords | default slice | jsonify }}" data-tags="{{ .Params.tags | default slice | jsonify }}"><a class="flex min-h-14 items-center justify-between gap-3 rounded bg-card px-4 py-3 font-semibold text-fg no-underline hover:ring-2 hover:ring-accent active:ring-2 active:ring-accent" href="{{ .RelPermalink }}" aria-labelledby="guide-{{ .File.ContentBaseName }}"><span><span data-title id="guide-{{ .File.ContentBaseName }}">{{ .Title }}</span>{{ partial "badges.html" . }}</span>{{ partial "chevron.html" "" }}</a></li>
     {{ end }}
   </ul>
+  {{ with resources.Get "js/search.ts" | js.Build (dict "minify" true "format" "esm") | fingerprint }}
+  <script type="module" src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+  {{ end }}
   {{ else }}
   <p>No guides yet.</p>
   {{ end }}

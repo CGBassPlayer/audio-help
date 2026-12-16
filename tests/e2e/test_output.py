@@ -4,7 +4,7 @@ import re
 from html.parser import HTMLParser
 
 import pytest
-from site_data import GUIDES, ROOT
+from site_data import GUIDES, ROOT, SECTIONS
 
 PUBLIC = ROOT / "public"
 
@@ -33,12 +33,19 @@ def _is_redirect(html):
     return re.search(r'http-equiv="?refresh', html) is not None
 
 
-def test_theme_script_is_the_only_javascript(html_pages):
-    bad = {
-        name: s
-        for name, html in html_pages.items()
-        if (s := _Tags(html).scripts) != ([] if _is_redirect(html) else [{"id": "theme"}])
-    }
+def _scripts(html):
+    return [re.sub(r"^/js/search\.\w+\.js$", "search", s.get("src") or s.get("id") or "inline") for s in _Tags(html).scripts]
+
+
+def test_theme_and_console_search_are_the_only_javascript(html_pages):
+    consoles = {f"{s.slug}/index.html" for s in SECTIONS}
+
+    def expected(name, html):
+        if _is_redirect(html):
+            return []
+        return ["theme", "search"] if name in consoles else ["theme"]
+
+    bad = {name: s for name, html in html_pages.items() if (s := _scripts(html)) != expected(name, html)}
     assert bad == {}
 
 

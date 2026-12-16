@@ -25,7 +25,7 @@ def test_console_lists_only_its_published_guides(page, section):
     expected = sorted((g for g in GUIDES if g.section == section.slug), key=lambda g: g.title.lower())
     links = page.locator("[data-guides] a")
     assert links.evaluate_all("els => els.map(e => e.getAttribute('href'))") == [g.url for g in expected]
-    expect(links).to_have_text([g.title for g in expected])
+    expect(page.locator("[data-guides] [data-title]")).to_have_text([g.title for g in expected])
 
 
 @pytest.mark.parametrize("draft", DRAFTS, ids=lambda g: g.url)

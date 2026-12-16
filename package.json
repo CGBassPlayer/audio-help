@@ -1,8 +1,15 @@
 {
   "private": true,
+  "scripts": {
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "fuse.js": "7.5.0"
+  },
   "devDependencies": {
     "@tailwindcss/cli": "4.3.5",
     "@tailwindcss/typography": "0.5.20",
-    "tailwindcss": "4.3.5"
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
   }
 }
