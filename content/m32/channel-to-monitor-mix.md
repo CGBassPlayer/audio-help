@@ -3,7 +3,7 @@ title: Sending a Channel to a Monitor Mix
 aliases: ["/x32/channel-to-monitor-mix/"]
 complexity: beginner
 tags: [monitors, routing]
-keywords: [cant hear myself, wedge, in ears, iem, sends on faders]
+keywords: ["can't hear myself", wedge, in ears, iem, sends on faders]
 ---
 
 > [!WARNING]

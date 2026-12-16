@@ -1,0 +1,6 @@
+{{ with .Params.complexity }}
+<span data-badges class="mt-1 flex flex-wrap gap-1.5 text-sm font-semibold capitalize">
+  <span class="rounded-full border border-accent bg-accent px-2.5 text-bg">{{ . }}</span>
+  {{ range $.Params.tags }}<span class="rounded-full border border-accent px-2.5 text-fg">{{ . }}</span>{{ end }}
+</span>
+{{ end }}
