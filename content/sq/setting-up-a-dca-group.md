@@ -1,6 +1,9 @@
 ---
 title: Setting Up a DCA Group
 draft: true
+complexity: intermediate
+tags: [groups]
+keywords: [vca, one fader, control several channels]
 ---
 
 A DCA controls the level and mute of several channels with one fader and one mute button. Audio does not pass through a DCA, so it has no processing.

@@ -1,6 +1,9 @@
 ---
 title: Locking the Console
 aliases: ["/x32/locking-the-console/"]
+complexity: beginner
+tags: [setup]
+keywords: [lock board, unlock, frozen, blank screen, faders not working]
 ---
 
 Lock the console if you are going to step away from it and do not want anyone else changing things.

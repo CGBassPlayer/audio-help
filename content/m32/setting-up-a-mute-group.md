@@ -2,6 +2,9 @@
 title: Setting Up a Mute Group
 draft: true
 aliases: ["/x32/setting-up-a-mute-group/"]
+complexity: intermediate
+tags: [groups]
+keywords: [mute all, mute several channels, mute band]
 ---
 
 A mute group mutes several channels at once with a single button.

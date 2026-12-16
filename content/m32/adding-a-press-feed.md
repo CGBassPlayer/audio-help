@@ -1,6 +1,9 @@
 ---
 title: Adding a Press Feed
 aliases: ["/x32/adding-a-press-feed/"]
+complexity: advanced
+tags: [output, routing]
+keywords: [media feed, press box, camera, line out, post fader]
 ---
 
 If the camera operator walks up to you 5 minutes before a show and asks "Can I get a line out?", you should probably tell them no. If you have to, here is how.

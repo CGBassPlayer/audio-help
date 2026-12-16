@@ -2,6 +2,9 @@
 title: Saving and Recalling a Scene
 draft: true
 aliases: ["/x32/save-and-recall-a-scene/"]
+complexity: beginner
+tags: [setup]
+keywords: [preset, snapshot, load show, save settings]
 ---
 
 To get to your scenes, press the `VIEW` button in the `SCENES` section.

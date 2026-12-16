@@ -2,6 +2,9 @@
 title: Creating a Subgroup
 draft: true
 aliases: ["/x32/creating-a-subgroup/"]
+complexity: advanced
+tags: [groups, routing]
+keywords: [submix, bus, drum bus, group fader]
 ---
 
 Subgroups are useful when you want to process several inputs the same way. They also help when you need someone to watch the console while you step away, because it is easier to monitor 5-6 group faders than 32 input faders. The X32 uses MixBuses as subgroups.

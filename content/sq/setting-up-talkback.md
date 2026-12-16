@@ -1,6 +1,9 @@
 ---
 title: Setting Up Talkback
 draft: true
+complexity: intermediate
+tags: [monitors, setup]
+keywords: [talk to band, talk to stage, god mic, intercom]
 ---
 
 Talkback lets you speak to people through the console's outputs, such as the performers through their monitors.

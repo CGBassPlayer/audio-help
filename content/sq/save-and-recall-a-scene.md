@@ -1,6 +1,9 @@
 ---
 title: Saving and Recalling a Scene
 draft: true
+complexity: beginner
+tags: [setup]
+keywords: [preset, snapshot, load show, save settings]
 ---
 
 To get to your scenes, press the [`Scenes`](/sq/controls/#scenes) Button and tap the `Scene Manager` Tab.

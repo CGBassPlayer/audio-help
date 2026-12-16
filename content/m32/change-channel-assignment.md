@@ -1,6 +1,9 @@
 ---
 title: Changing a Channel Assignment
 aliases: ["/x32/change-channel-assignment/"]
+complexity: intermediate
+tags: [input, routing]
+keywords: [wrong input, channel source, patch, move channel]
 ---
 
 Say you are using channels 1 and 2 through a stagebox and Aux 5 and 6 for music, and you want all of them on one layer for easy access. The easiest way is to change the channel source of a pair of channels you are not using.

@@ -1,6 +1,9 @@
 ---
 title: Setting Channel Gain
 draft: true
+complexity: beginner
+tags: [input]
+keywords: [too quiet, too loud, clipping, distortion, phantom power, 48v, preamp, trim, pad, no sound]
 ---
 
 1. Press the [`Sel`](/sq/controls/#sel) Button on the channel you want to set
