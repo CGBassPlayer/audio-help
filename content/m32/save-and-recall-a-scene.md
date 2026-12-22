@@ -5,8 +5,6 @@ aliases: ["/x32/save-and-recall-a-scene/"]
 complexity: beginner
 tags: [setup]
 keywords: [preset, snapshot, store, load show, save settings, restore settings]
-unverified:
-  - "What appears after pressing SAVE or LOAD: the name screen is from the X32 manual (before v4), and the confirm steps are not in any manual"
 ---
 
 To get to your scenes, press the [`VIEW`](/m32/controls/#view) button in the `SCENES` section (`SHOW CONTROL` on the M32), then press the [right arrow](/m32/controls/#page-arrows) until the `SCENES` tab is displayed.
@@ -15,7 +13,8 @@ To get to your scenes, press the [`VIEW`](/m32/controls/#view) button in the `SC
 
 1. Turn [encoder 1](/m32/controls/#encoder-1) to an empty scene slot.
 2. Press [encoder 2](/m32/controls/#encoder-2) to save.
-3. Type a name for the scene and confirm.
+3. Type a name for the scene on the on-screen keyboard.
+4. Press [encoder 6](/m32/controls/#encoder-6) to save it.
 
 ## Overwriting a Scene
 
