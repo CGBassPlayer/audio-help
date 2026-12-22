@@ -5,8 +5,6 @@ aliases: ["/x32/linking-a-stereo-pair/"]
 complexity: beginner
 tags: [input, setup]
 keywords: [stereo link, left right, link channels, unlink, keyboard, stereo input]
-unverified:
-  - "Unlinking: pressing encoder 2 again is assumed, only linking was confirmed on a console"
 ---
 
 > [!NOTE]

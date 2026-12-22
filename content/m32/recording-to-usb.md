@@ -1,12 +1,12 @@
 ---
-title: Recording Multitrack Audio to USB
+title: Recording a Stereo Mix to USB
 draft: true
 aliases: ["/x32/recording-to-usb/"]
 complexity: intermediate
 tags: [recording]
 keywords: [record show, usb stick, flash drive, thumb drive, x-live, capture, record main mix]
 unverified:
-  - "Main LR being the default source, and the FAT formats: from the M32 LIVE manual (2018) and X32 manual, both before v4"
+  - "FAT32: the manuals before v4 list FAT12, FAT16 and FAT32. Midas's 4.09 notes ask for FAT32, but only for firmware updates"
 ---
 
 > [!WARNING]
@@ -15,7 +15,7 @@ unverified:
 > [!TIP]
 > Use a high-speed USB drive. Not every USB drive is fast enough for recording.
 
-## Recording a Stereo Mix
+## Recording
 
 > [!IMPORTANT]
 > The drive must be formatted as FAT32.
