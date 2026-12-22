@@ -6,7 +6,7 @@ complexity: beginner
 tags: [monitors]
 keywords: [pfl, cue, listen, hear one channel, monitor speakers, afl]
 unverified:
-  - "Monitor source, solo options and gain (encoders 6, 2 and 1): from the M32 LIVE manual (2018) and X32 manual, both before v4"
+  - "Names of the other solo options and the LR PFL source: from the M32 LIVE manual (2018) and X32 manual, both before v4. The encoders and the Exclusive option were confirmed on a console"
   - "Solo priority note: from the X32 manual (before v4)"
 ---
 
@@ -17,7 +17,7 @@ Solo lets you listen to a single channel in your headphones without changing wha
 1. Plug headphones into a 1/4" [phones jack](/m32/controls/#headphones) in either side of the console, or plug monitors into the rear [`MONITOR` outputs](/m32/controls/#monitor-out).
 2. Press the [`VIEW`](/m32/controls/#view) button in the `MONITOR` section.
 3. Turn [encoder 6](/m32/controls/#encoder-6) to pick what you hear when nothing is soloed. `LR PFL` is the main mix before the fader. Press the encoder to confirm.
-4. Turn [encoder 1](/m32/controls/#encoder-1) to set the monitor gain.
+4. Turn [encoder 1](/m32/controls/#encoder-1) to set the monitor `Level`.
 5. Set the headphone level with the [`PHONES LEVEL`](/m32/controls/#phones-level) knob and the monitor level with the [`MONITOR LEVEL`](/m32/controls/#monitor-level) knob.
 
 ## Soloing a Channel

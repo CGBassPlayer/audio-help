@@ -6,7 +6,7 @@ complexity: intermediate
 tags: [monitors, output]
 keywords: [listen wedge, foh wedge, solo speaker, monitor out, check monitors, pfl, hear what the band hears]
 unverified:
-  - "Monitor source, solo options, gain and delay (encoders 6, 2, 1 and 3): from the M32 LIVE manual (2018) and X32 manual, both before v4"
+  - "Names of the solo options and the LR PFL source, and buses being pre fader by default: from the M32 LIVE manual (2018) and X32 manual, both before v4. The encoders and the Exclusive option were confirmed on a console"
   - "The manuals never use the term cue wedge. Using the monitor outputs for one is our reading"
 ---
 
@@ -23,7 +23,7 @@ A cue wedge is a small speaker next to the mix position that plays your solo (cu
 
 1. Press the [`VIEW`](/m32/controls/#view) button in the `MONITOR` section.
 2. Turn [encoder 6](/m32/controls/#encoder-6) to pick what you hear when nothing is soloed, such as `LR PFL`, then press the encoder.
-3. Turn [encoder 1](/m32/controls/#encoder-1) to set the monitor gain.
+3. Turn [encoder 1](/m32/controls/#encoder-1) to set the monitor `Level`.
 4. Set the speaker's volume with the [`MONITOR LEVEL`](/m32/controls/#monitor-level) knob on the top panel.
 
 ## Hearing a Monitor Mix
