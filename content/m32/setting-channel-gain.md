@@ -1,6 +1,5 @@
 ---
 title: Setting Channel Gain
-draft: true
 aliases: ["/x32/setting-channel-gain/"]
 complexity: beginner
 tags: [input]
@@ -18,4 +17,4 @@ keywords: [too quiet, too loud, clipping, distortion, phantom power, 48v, preamp
 5. Unmute the channel.
 
 > [!NOTE]
-> The `GAIN` knob also sets the gain of a channel patched to a stagebox over AES50. To check where a channel gets its signal, open the `CONFIG` tab on the screen and look at the `SOURCE` option.
+> The [`GAIN`](/m32/controls/#gain) knob also sets the gain of a channel patched to a stagebox over AES50. To check where a channel gets its signal, open the `CONFIG` tab on the screen and look at the `SOURCE` option.

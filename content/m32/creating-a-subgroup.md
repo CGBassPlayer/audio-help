@@ -4,13 +4,16 @@ draft: true
 aliases: ["/x32/creating-a-subgroup/"]
 complexity: advanced
 tags: [groups, routing]
-keywords: [submix, bus, drum bus, group fader]
+keywords: [submix, bus, drum bus, group fader, group compression, drums together]
+unverified:
+  - "Assigning Inputs: the MixBus has to be set to Sub Group first (confirmed by a user). The step is missing until we know where v4 has the setting, and whether channels are then added with Sends on Faders"
+  - "Sending the Subgroup to Main LR: from the M32 LIVE manual (2018) and X32 manual, both before v4"
 ---
 
-Subgroups are useful when you want to process several inputs the same way. They also help when you need someone to watch the console while you step away, because it is easier to monitor 5-6 group faders than 32 input faders. The X32 uses MixBuses as subgroups.
+A subgroup lets you process and control several inputs together. The X32 uses MixBuses as subgroups.
 
 > [!WARNING]
-> Every MixBus you use as a subgroup is no longer available for a monitor mix, so balance the two.
+> A MixBus used as a subgroup can't be used for a monitor mix.
 
 ## Assigning Inputs to a Subgroup
 
@@ -21,11 +24,10 @@ Subgroups are useful when you want to process several inputs the same way. They 
 ## Sending the Subgroup to Main LR
 
 1. Press the [`SELECT`](/m32/controls/#select) button on your MixBus.
-2. Press the [`HOME`](/m32/controls/#home) button next to the screen.
-3. Tap the `LR` button on the screen so it lights up.
+2. Press the [stereo bus button](/m32/controls/#stereo-bus) so it lights up.
 
 > [!TIP]
-> To avoid a channel being heard twice, press the [`SELECT`](/m32/controls/#select) button on each channel you added to the subgroup, press the [`HOME`](/m32/controls/#home) button, and tap the `LR` button so it is off.
+> To avoid a channel being heard twice, press the [`SELECT`](/m32/controls/#select) button on each channel you added to the subgroup, then press the [stereo bus button](/m32/controls/#stereo-bus) so it is off.
 
 ## Controlling the Subgroup
 

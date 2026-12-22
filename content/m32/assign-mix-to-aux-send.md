@@ -7,9 +7,10 @@ keywords: [aux out, patch output, bus to output]
 ---
 
 > [!NOTE]
-> This guide assumes the v4 firmware is being used. If you are on the v3 firmware, check the manual.
+> This guide assumes the v4 firmware.
 
 1. Press the [`ROUTING`](/m32/controls/#routing) button next to the screen.
-2. Press the right arrow until the `AUX OUT` tab is displayed. It is not shown by default, so keep pressing right until it appears.
-3. On the `AUX OUT` tab, use Encoder 1 (the leftmost encoder) to change to the aux you want.
-4. Use Encoder 3 to change the mix, or source, assigned to that aux. Press Encoder 3 to confirm the selection.
+2. Press the [right arrow](/m32/controls/#page-arrows) until the `AUX` tab is displayed. It is not shown by default, so keep pressing right until it appears.
+3. On the `AUX` tab, use [encoder 1](/m32/controls/#encoder-1) (the leftmost encoder) to change to the aux you want.
+4. Turn [encoder 3](/m32/controls/#encoder-3) to the category of the source, such as MixBus.
+5. Turn [encoder 4](/m32/controls/#encoder-4) to the mix, or source, you want on that aux. Press [encoder 4](/m32/controls/#encoder-4) to confirm the selection.

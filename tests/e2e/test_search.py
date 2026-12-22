@@ -16,7 +16,7 @@ def search(page, path, query):
         ("/m32/", "mnoitor", "Sending a Channel to a Monitor Mix"),
         ("/sq/", "mnoitor", "Sending a Channel to a Monitor Mix"),
         ("/m32/", "lokc", "Locking the Console"),
-        ("/m32/", "wedge", "Sending a Channel to a Monitor Mix"),
+        ("/m32/", "wedge", "Setting Up a Cue Wedge"),
         ("/m32/", "can't hear myself", "Sending a Channel to a Monitor Mix"),
         ("/sq/", "slpit", "Digital Input Splits"),
     ],

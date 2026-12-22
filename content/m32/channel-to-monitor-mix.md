@@ -15,4 +15,4 @@ keywords: ["can't hear myself", wedge, in ears, iem, sends on faders]
 4. Move the fader of each channel you need to the level you want.
 
 > [!IMPORTANT]
-> Make sure the monitor fader is turned up. I recommend starting at -5dB so you have room when they ask for the whole mix to be turned up during the show.
+> Make sure the monitor fader is turned up. Start at -5dB to leave room to turn the whole mix up later.

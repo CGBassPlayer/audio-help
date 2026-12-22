@@ -1,9 +1,9 @@
 ---
 title: Setting Up Talkback
-draft: true
 complexity: intermediate
 tags: [monitors, setup]
-keywords: [talk to band, talk to stage, god mic, intercom]
+keywords: [talk to band, talk to stage, god mic, intercom, comms, announce]
+validated_against: "1.6.0"
 ---
 
 Talkback lets you speak to people through the console's outputs, such as the performers through their monitors.
@@ -16,7 +16,7 @@ Talkback lets you speak to people through the console's outputs, such as the per
 4. Tap the `Talkback` Tab on the top
 5. Check that the source is set to the `Talk` input
 6. If your microphone needs phantom power, touch and hold the `48V` Button
-7. Set the `Gain` with the *Touch and Turn* knob
+7. Set the `Gain` with the [touchscreen rotary](/sq/controls/#screen-encoder)
 8. Tap the button for each mix that should hear the talkback so it changes to `On`
 
 ## Using Talkback

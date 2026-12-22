@@ -1,13 +1,10 @@
 ---
 title: Linking a Stereo Pair
-draft: true
 complexity: intermediate
 tags: [input, setup]
 keywords: [stereo link, left right, link channels]
+validated_against: "1.6.0"
 ---
-
-> [!WARNING]
-> Applying this change restarts the console's core and interrupts audio. Do not do this during a show.
 
 > [!NOTE]
 > Only odd/even pairs of channels can be linked, such as 1 and 2. You cannot link 2 and 3.
