@@ -1,6 +1,5 @@
 ---
 title: Linking a Stereo Pair
-draft: true
 complexity: intermediate
 tags: [input, setup]
 keywords: [stereo link, left right, link channels]

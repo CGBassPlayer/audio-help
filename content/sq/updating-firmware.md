@@ -1,6 +1,5 @@
 ---
 title: Updating the Firmware
-draft: true
 complexity: intermediate
 tags: [setup]
 keywords: [firmware, update, upgrade, usb]
