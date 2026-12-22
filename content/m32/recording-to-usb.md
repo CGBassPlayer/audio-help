@@ -6,8 +6,7 @@ complexity: intermediate
 tags: [recording]
 keywords: [record show, usb stick, flash drive, thumb drive, x-live, capture, record main mix]
 unverified:
-  - "Recording steps 3 to 5: tabs and encoders are from the M32 LIVE manual (2018) and X32 manual, both before v4"
-  - "Step 5: the manuals only say encoder 1 stops playback, not that it stops a recording"
+  - "Recording steps 3 and 4: the HOME and CONFIG tabs are from the M32 LIVE manual (2018) and X32 manual, both before v4"
   - "Formatting caution: no way to format the drive on the console was found in the manuals"
 ---
 

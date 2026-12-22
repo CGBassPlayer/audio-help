@@ -6,7 +6,7 @@ complexity: intermediate
 tags: [monitors, setup]
 keywords: [talk to band, talk to stage, god mic, intercom, comms, announce]
 unverified:
-  - "Setting Up steps 3 to 7 and the latching note: tab names and encoders are from the M32 LIVE manual (2018) and X32 manual, both before v4. The v4.00 notes only add a destination preview to this screen"
+  - "Setting Up steps 4 to 7 and the latching note: the encoders are from the M32 LIVE manual (2018) and X32 manual, both before v4. The tab names were confirmed on a console"
   - "Step 4: only the X32 manual gives encoder 2 a microphone switch, the M32 LIVE manual does not mention it"
 ---
 
