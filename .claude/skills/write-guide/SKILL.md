@@ -1,13 +1,13 @@
 ---
 name: write-guide
-description: Write, review or fix a console how-to guide under content/<console>/ (M32, SQ, WING). Use whenever a guide is created or edited, or the user asks to check, audit, fact-check or validate guides, add missing control tooltip links, or confirm steps against the manual. Covers linking physical controls to the tooltips, checking every step against the console's official manual and its latest major firmware, and reporting what could not be verified. Use it even if the user only says "draft an article on X" or "review this guide".
+description: Write, review or fix a console how-to guide under content/<console>/ (M32, SQ, WING). Use whenever a guide is created or edited, or the user asks to check, audit, fact-check or validate guides, add missing control tooltip links, improve search keywords, or confirm steps against the manual. Covers linking physical controls to the tooltips, checking every step against the console's official manual and its latest major firmware, and reporting what could not be verified. Use it even if the user only says "draft an article on X" or "review this guide".
 ---
 
 # Writing and reviewing console guides
 
 A guide is read on a phone, standing at a desk, usually mid-show. Two things make it trustworthy: every physical control is a tooltip link that shows the reader where it is, and every step has been checked against the manual or is openly marked as unchecked. Nothing here is verified on hardware, so say that rather than let a guess read like fact.
 
-Two modes, same steps: **new guide** (all steps) and **review** (an existing guide: step 1, then steps 3-7, fixing as you go).
+Two modes, same steps: **new guide** (all steps) and **review** (an existing guide: step 1, the search keywords in step 2, then steps 3-7, fixing as you go).
 
 ## 1. Get the latest firmware version and the manual
 
@@ -32,6 +32,19 @@ Official links are in `content/<console>/_index.md`. Download each PDF into its 
 - Frontmatter: `title`, `draft: true`, `complexity`, `tags`, `keywords`. The allowed values live in `tests/e2e/test_frontmatter.py`; read it instead of guessing. Keep `draft: true` until someone has checked it on hardware.
 - Write only what the reader needs to do the task: steps, warnings, and what must be true first. No jokes, stories, opinions, product trivia or reasons they might want the feature. Name a section after what it does (`Using a Matrix`), not how hard it is (`The Complicated Way`). When reviewing, cut these.
 - Do not invent button names, tabs or menu paths. If the manual doesn't say, either leave the step out or keep it and flag it in step 5.
+
+### Search keywords
+
+Console pages have a search box that matches a guide's title, `keywords` and tags, but not its text. Someone who doesn't know the console's name for a thing can only find the guide if `keywords` has the words they would type. Think through each of these and keep what fits, usually 5 to 10 words or short phrases:
+
+- The problem, as they would say it mid-show: `"can't hear myself"`, `no sound`, `faders not working`.
+- The goal in plain words: `talk to band`, `mute all`, `record show`.
+- Other names for the same thing: slang, abbreviations, and what other brands call it (`vca` for a DCA, `submix` for a subgroup, `snapshot` for a scene).
+- The gear or place involved: `wedge`, `flash drive`, `press box`, `ipad`.
+
+Skip words already in the title or tags, misspellings (search handles typos), and anything the guide doesn't help with, since a wrong match costs the reader time. If the same guide exists for another console, start from its keywords and change the ones that are specific to that console.
+
+Keep the list on one line, with no commas inside a phrase, and quote phrases that contain an apostrophe. Then try three or four likely searches on the console's page in the preview (`docker compose up`, which includes drafts). The guide should come up first or close to it. If another guide wins, check whether that one is really the better answer before adding words.
 
 ## 3. Link the controls
 
@@ -94,6 +107,7 @@ Finish with a short report to the user, not buried in the diff:
 - Latest major firmware and where you found it. Manual used (name, firmware version, date) and how it was obtained. Any online sources used, with links.
 - Per guide: steps verified, with the manual section or page; steps flagged unverified, and why; controls left unlinked and why.
 - `validated_against` per guide, and which guides don't have it.
+- Keywords added or removed, and the searches you tried.
 - Anything the manual contradicted that you changed.
 - Build result with drafts, and the e2e result (`./e2e.sh`).
 
