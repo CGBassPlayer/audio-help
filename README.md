@@ -37,7 +37,7 @@ These versions have to change together:
 
 Guides are written and reviewed with the `write-guide` skill in `.claude/skills/`. It checks steps against the console's manual,
 links physical controls to the tooltips, and records steps it could not confirm under `unverified:` in the guide's
-front matter. `validated_against` and `validation_date` there show which firmware a guide was checked against, and when.
+front matter. `validated_against` there shows which firmware a guide was checked against.
 
 Guides live in `content/<console>/`. Each needs a `title` in its front matter and shows up on its console's page
 automatically, unless it is a draft.
