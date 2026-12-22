@@ -1,6 +1,5 @@
 ---
 title: Locking the Console
-draft: true
 complexity: beginner
 tags: [setup]
 keywords: [lock board, unlock, frozen, blank screen, faders not working]
