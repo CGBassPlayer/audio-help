@@ -1,6 +1,5 @@
 ---
 title: Linking a Stereo Pair
-draft: true
 aliases: ["/x32/linking-a-stereo-pair/"]
 complexity: beginner
 tags: [input, setup]
