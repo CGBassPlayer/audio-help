@@ -39,17 +39,19 @@ SECTIONS = [
 _ALL = [
     (Guide(path.parent.name, path.stem, meta["title"]), meta.get("draft") == "true")
     for path in sorted(CONTENT.glob("*/*.md"))
-    if path.name != "_index.md"
+    if path.name not in {"_index.md", "controls.md"}
     for meta in [_front_matter(path)]
 ]
 GUIDES = [guide for guide, draft in _ALL if not draft]
 DRAFTS = [guide for guide, draft in _ALL if draft]
+CONTROLS = [f"/{path.parent.name}/controls/" for path in sorted(CONTENT.glob("*/controls.md"))]
 
 PAGES = [
     "/",
     *(f"/{p.stem}/" for p in sorted(CONTENT.glob("*.md")) if p.name != "_index.md"),
     *(f"/{s.slug}/" for s in SECTIONS),
     *(g.url for g in GUIDES),
+    *CONTROLS,
 ]
 
 # Page background per theme, as the browser reports it.

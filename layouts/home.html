@@ -3,7 +3,9 @@
   <p class="mt-1">{{ .Params.tagline }}</p>
   <ul class="mt-5 grid gap-3">
     {{ range site.Sections.ByWeight }}
-    <li><a class="flex min-h-24 items-center justify-center rounded border-2 border-accent bg-card px-4 text-center text-2xl font-bold text-fg no-underline hover:ring-2 hover:ring-accent active:ring-2 active:ring-accent" href="{{ .RelPermalink }}">{{ .Params.menutitle | default .Title }}</a></li>
+    <li><a class="flex min-h-24 items-center justify-center gap-4 rounded border-2 border-accent bg-card p-4 text-2xl font-bold text-fg no-underline hover:ring-2 hover:ring-accent active:ring-2 active:ring-accent" href="{{ .RelPermalink }}">
+      {{- with .Params.photo }}{{ with (resources.Get .).Resize "480x webp" }}<img class="w-1/3 max-w-48 shrink-0" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="">{{ end }}{{ end -}}
+      <span class="min-w-0">{{ .Params.menutitle | default .Title }}</span></a></li>
     {{ end }}
   </ul>
 {{ end }}

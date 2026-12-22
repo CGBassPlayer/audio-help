@@ -2,7 +2,7 @@ import re
 
 import pytest
 from playwright.sync_api import expect
-from site_data import DRAFTS, GUIDES, SECTIONS
+from site_data import CONTROLS, DRAFTS, GUIDES, SECTIONS
 
 
 @pytest.mark.parametrize("guide", GUIDES, ids=lambda g: g.url)
@@ -28,6 +28,29 @@ def test_console_lists_only_its_published_guides(page, section):
     expect(page.locator("[data-guides] [data-title]")).to_have_text([g.title for g in expected])
 
 
+@pytest.mark.parametrize("url", CONTROLS)
+def test_controls_are_linked_below_the_guides(page, url):
+    page.goto(url.removesuffix("controls/"))
+    link = page.get_by_role("main").get_by_role("link", name="Find a Control", exact=True)
+    expect(link).to_have_count(1)
+    assert link.bounding_box()["y"] > page.locator("[data-guides] li").last.bounding_box()["y"]
+    link.click()
+    expect(page).to_have_url(re.compile(re.escape(url) + "$"))
+
+
+@pytest.mark.parametrize("section", SECTIONS, ids=lambda s: s.slug)
+def test_home_shows_a_photo_beside_each_console(page, section):
+    page.goto("/")
+    link = page.get_by_role("main").get_by_role("link", name=section.menu_title, exact=True)
+    photo = link.locator("img")
+    expect(photo).to_have_js_property("complete", True)
+    assert photo.evaluate("e => e.naturalWidth") > 0
+    card, left, name = link.bounding_box(), photo.bounding_box(), link.locator("span").bounding_box()
+    assert left["x"] + left["width"] <= name["x"]
+    space_right = card["x"] + card["width"] - name["x"] - name["width"]
+    assert left["x"] - card["x"] == pytest.approx(space_right, abs=1)
+
+
 @pytest.mark.parametrize("draft", DRAFTS, ids=lambda g: g.url)
 def test_drafts_are_not_published(page, draft):
     assert page.goto(draft.url).status == 404
@@ -45,6 +68,20 @@ def test_manual_photos_load_and_fit(page, section):
         img.scroll_into_view_if_needed()
         expect(img).to_have_js_property("complete", True)
         assert img.evaluate("e => e.naturalWidth > 0 && e.getBoundingClientRect().right <= innerWidth")
+
+
+@pytest.mark.parametrize("scheme", ["light", "dark"])
+def test_manuals_dropdown_matches_the_controls_link(page, scheme):
+    page.emulate_media(color_scheme=scheme)
+    page.goto("/m32/")
+    summary = page.locator("summary")
+    color = page.get_by_role("link", name="Find a Control").evaluate("e => getComputedStyle(e).color")
+    expect(summary).to_have_css("color", color)
+    arrow = summary.locator("svg")
+    expect(arrow).to_be_visible()
+    expect(arrow).to_have_css("rotate", "90deg")
+    summary.click()
+    expect(arrow).to_have_css("rotate", "-90deg")
 
 
 def test_footer_and_about(page):

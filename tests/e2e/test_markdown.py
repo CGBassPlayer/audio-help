@@ -2,7 +2,7 @@ import re
 
 import pytest
 from playwright.sync_api import expect
-from site_data import CONTENT, DRAFTS, GUIDES, PAGES, SECTIONS
+from site_data import CONTENT, CONTROLS, DRAFTS, GUIDES, PAGES, SECTIONS
 
 
 def md_url(path):
@@ -26,7 +26,7 @@ def test_every_page_has_markdown_it_advertises(page, path):
     assert "<" not in text.splitlines()[0]
 
 
-@pytest.mark.parametrize("guide", [g for g in GUIDES if g.slug != "controls"], ids=lambda g: g.url)
+@pytest.mark.parametrize("guide", GUIDES, ids=lambda g: g.url)
 def test_guide_markdown_is_the_source_under_its_title(page, guide):
     source = (CONTENT / guide.section / f"{guide.slug}.md").read_text().split("---", 2)[2].strip()
     assert fetch(page, md_url(guide.url)).strip() == f"# {guide.title}\n\n{source}"
@@ -36,7 +36,7 @@ def test_guide_markdown_is_the_source_under_its_title(page, guide):
 def test_console_markdown_links_its_guides(page, section):
     text = fetch(page, f"/{section.slug}.md")
     links = re.findall(rf"\]\((/{section.slug}/[^)]+\.md)\)", text)
-    assert sorted(links) == sorted(md_url(g.url) for g in GUIDES if g.section == section.slug)
+    assert sorted(links) == sorted(md_url(url) for url in [*(g.url for g in GUIDES), *CONTROLS] if url.startswith(f"/{section.slug}/"))
     assert "Manual" in text
 
 

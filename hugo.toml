@@ -20,6 +20,11 @@ target = 'css'
 source = 'assets'
 target = 'assets'
 
+# Lets templates resize the console photos.
+[[module.mounts]]
+source = 'static/img'
+target = 'assets/img'
+
 [[module.mounts]]
 source = 'hugo_stats.json'
 target = 'assets/notwatching/hugo_stats.json'
