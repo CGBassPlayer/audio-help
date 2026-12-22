@@ -6,7 +6,7 @@ tags: [routing]
 keywords: [reverb, delay, fx, effects, send]
 ---
 
-The SQ has 8 effects engines. This sets up a reverb or delay that several channels share, each sending a different amount to it.
+This sets up a reverb or delay that several channels share, each with its own send level.
 
 > [!NOTE]
 > By default the first 4 slots are already loaded (reverbs, a vocal delay and an ADT) and FX buses 1 to 4 feed slots 1 to 4. You may only need the second section.
@@ -26,7 +26,7 @@ The SQ has 8 effects engines. This sets up a reverb or delay that several channe
 ## Sending Channels to the Effect
 
 1. Press the [`FX` key](/sq/controls/#fx-sends) for the effect (1 to 4) on the right side of the surface. The faders now show each channel's send to that effect.
-2. Raise each channel that should get the effect. The higher the send, the more effect you hear.
+2. Raise each channel that should get the effect.
 3. Press the [`LR`](/sq/controls/#lr-mix) key to return to the normal mix.
 
 Or, to set one channel's send to every effect at once, press its [`Sel`](/sq/controls/#sel) key and hold [`CH to All Mix`](/sq/controls/#ch-to-all-mix).

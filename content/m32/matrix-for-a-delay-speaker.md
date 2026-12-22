@@ -10,7 +10,7 @@ unverified:
   - "Setting the Delay steps 2 and 3, and EQ and Dynamics: only source is the 2016 manual (before v4), nothing readable found for v4"
 ---
 
-A matrix is a separate output you can feed from your mixes and process on its own. It is the way to run a delay tower, a fill, or a remote zone. The X32 has 6 of them.
+Use a matrix to feed a delay tower, a fill or a remote zone from your mixes, with its own level and EQ.
 
 Speakers closer to the audience need a delay so their sound lines up with the main speakers.
 
@@ -40,4 +40,4 @@ To send Main LR instead, press [`SELECT`](/m32/controls/#select) above the [main
 ## EQ and Dynamics
 
 1. Press the [`MATRIX`](/m32/controls/#matrix) button, then press [`SELECT`](/m32/controls/#select) on the matrix's fader.
-2. The screen shows that matrix's EQ and dynamics. It has the same 6 band EQ as the other buses, which helps with room resonances.
+2. The screen shows that matrix's EQ and dynamics.

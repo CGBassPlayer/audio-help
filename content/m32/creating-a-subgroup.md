@@ -7,10 +7,10 @@ tags: [groups, routing]
 keywords: [submix, bus, drum bus, group fader]
 ---
 
-Subgroups are useful when you want to process several inputs the same way. They also help when you need someone to watch the console while you step away, because it is easier to monitor 5-6 group faders than 32 input faders. The X32 uses MixBuses as subgroups.
+A subgroup lets you process and control several inputs together. The X32 uses MixBuses as subgroups.
 
 > [!WARNING]
-> Every MixBus you use as a subgroup is no longer available for a monitor mix, so balance the two.
+> A MixBus used as a subgroup can't be used for a monitor mix.
 
 ## Assigning Inputs to a Subgroup
 

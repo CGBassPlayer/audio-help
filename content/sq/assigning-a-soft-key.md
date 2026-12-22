@@ -20,7 +20,7 @@ keywords: [shortcut, custom button, soft rotary, macro]
 ## Soft Rotary
 
 > [!IMPORTANT]
-> The soft rotary controls are only available on the SQ6 and SQ7. They are NOT on the SQ5.
+> Only the SQ6 and SQ7 have soft rotary controls.
 
 > [!NOTE]
 > The soft rotary controls have a button underneath. The button is tied to the rotary, so if a rotary controls the fader, the button can only mute or PAFL that channel.

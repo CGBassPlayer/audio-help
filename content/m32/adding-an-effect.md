@@ -9,7 +9,7 @@ unverified:
   - "Sending Channels: which knob sets a channel's bus send is not stated, so the guide uses Sends on Faders"
 ---
 
-The X32 has 8 built-in effects slots. This sets up a reverb-style effect that several channels share, each sending a different amount to it. For a delay or reverb on the whole mix, this is the way to do it.
+This sets up a reverb or similar effect that several channels share, each with its own send level.
 
 ## Setting Up the Effect
 
@@ -18,7 +18,7 @@ The X32 has 8 built-in effects slots. This sets up a reverb-style effect that se
 3. Turn [encoder 1](/m32/controls/#encoder-1) and [encoder 2](/m32/controls/#encoder-2) to pick the bus that feeds the left and right inputs of the effect.
 4. Turn [encoder 5](/m32/controls/#encoder-5) to pick the effect, such as `Ambience`.
 5. Press the [`Effects Returns`](/m32/controls/#fx-returns) fader bank button on the left side of the console.
-6. Bring the `FX1L` and `FX1R` faders up to 0 dB if they are not already there.
+6. Bring the `FX1L` and `FX1R` faders up to 0 dB.
 7. Go back to the `EFFECTS` screen and press the [right arrow](/m32/controls/#page-arrows) button to open the editor for the effect. Use the encoders to adjust it.
 
 > [!NOTE]
@@ -26,8 +26,8 @@ The X32 has 8 built-in effects slots. This sets up a reverb-style effect that se
 
 ## Sending Channels to the Effect
 
-1. Select the bus you picked in step 3, then press [`SENDS ON FADERS`](/m32/controls/#sends-on-faders) so it is flashing at you.
-2. Raise each channel that should get the effect. The higher the send, the more effect you hear.
+1. Select the bus you picked in step 3, then press [`SENDS ON FADERS`](/m32/controls/#sends-on-faders) so it flashes.
+2. Raise each channel that should get the effect.
 3. Press [`SENDS ON FADERS`](/m32/controls/#sends-on-faders) again to exit.
 
 > [!WARNING]

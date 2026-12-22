@@ -8,8 +8,6 @@ unverified:
   - "Unlocking: the manual says Lock is on the home screen and the user password applies, but never describes unlocking"
 ---
 
-Lock the console if you are going to step away and don't want anyone else messing with it. The lock stops changes to the surface, so lock it after soundcheck or after doors open.
-
 ## Setting a Password
 
 The lock uses the password of the user who is logged in, so set one first.
@@ -33,4 +31,4 @@ The lock uses the password of the user who is logged in, so set one first.
 
 ## Giving Other People Less Access
 
-The `Users` tab can also give each of the 10 other users their own password and a list of things they are allowed or blocked from changing, such as scene recall or input patching. That is the way to let a guest engineer mix without touching the rest.
+To limit what a guest engineer can change, use the `Users` tab. Each of the 10 other users can have their own password and be blocked from things such as scene recall or input patching.

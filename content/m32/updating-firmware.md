@@ -9,10 +9,8 @@ unverified:
   - "Updating steps 3 to 5: the official v4.13 notes name the menu items, but not which encoder picks them"
 ---
 
-Do this at home, not in the middle of load in.
-
 > [!WARNING]
-> Don't turn the console off while it updates. Don't install a version older than the one already on the console, because newer consoles may not work with it.
+> Don't update right before or during a show. Don't turn the console off while it updates. Don't install a version older than the one already on the console, because newer consoles may not work with it.
 
 ## Before You Update
 

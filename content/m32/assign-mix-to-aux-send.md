@@ -7,7 +7,7 @@ keywords: [aux out, patch output, bus to output]
 ---
 
 > [!NOTE]
-> This guide assumes the v4 firmware is being used. If you are on the v3 firmware, check the manual.
+> This guide assumes the v4 firmware.
 
 1. Press the [`ROUTING`](/m32/controls/#routing) button next to the screen.
 2. Press the right arrow until the `AUX OUT` tab is displayed. It is not shown by default, so keep pressing right until it appears.

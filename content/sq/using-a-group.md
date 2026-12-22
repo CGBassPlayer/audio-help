@@ -7,14 +7,12 @@ tags: [groups, routing]
 keywords: [subgroup, submix, bus, drum bus, group fader]
 ---
 
-Groups are useful when you want to process several inputs the same way. They also help when you need someone to watch the console while you step away, because it is easier to monitor 5-6 group faders than 32 input faders.
+A group lets you process and control several inputs together.
 
-## Prerequisite
-
-These steps make groups available to use.
+## Making Groups Available
 
 > [!WARNING]
-> Increasing the number of groups decreases the number of Aux Sends (monitor mixes), so balance the two.
+> Adding groups reduces the number of Aux Sends (monitor mixes).
 
 > [!CAUTION]
 > Applying this change restarts the console's core and interrupts audio. Do not do this during a show.

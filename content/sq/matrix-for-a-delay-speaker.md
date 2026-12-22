@@ -9,7 +9,7 @@ unverified:
   - "Touching the Preamp block to reach the matrix delay is inferred from the mix channel preamp section"
 ---
 
-A matrix is a separate output you can feed from your mixes and process on its own. It is the way to run a delay tower, a fill, or a sub feed. The SQ has 3 of them.
+Use a matrix to feed a delay tower, a fill or a sub from your mixes, with its own level and processing.
 
 Speakers closer to the audience need a delay so their sound lines up with the main speakers.
 

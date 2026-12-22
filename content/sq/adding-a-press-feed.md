@@ -6,11 +6,9 @@ tags: [output, routing]
 keywords: [media feed, press box, camera, line out, post fader]
 ---
 
-If the camera person walks up 5 minutes before a show and asks "Can I get a line out?" you should probably tell them no. But in case you have to, here is how.
-
 ## Giving a Copy of Main LR
 
-This is the quick way if you don't have time to build a dedicated mix.
+Use this if you don't have time to build a separate mix.
 
 1. Press the [`I/O`](/sq/controls/#io) screen key.
 2. Touch `Outputs`, then `Mix Outs`.

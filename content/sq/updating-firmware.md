@@ -7,10 +7,8 @@ keywords: [firmware, update, upgrade, usb]
 validated_against: "1.6.0"
 ---
 
-Do this at home, not in the middle of load in.
-
 > [!WARNING]
-> The firmware on the SQ and the SQ MixPad and SQ4You apps must match in their first two digits (1.6.0 and 1.6.4 work together, 1.6.4 and 1.5.5 do not). Update the apps too.
+> Don't update right before or during a show. The firmware on the SQ and the SQ MixPad and SQ4You apps must match in their first two digits (1.6.0 and 1.6.4 work together, 1.6.4 and 1.5.5 do not). Update the apps too.
 
 ## Preparing the USB Drive
 

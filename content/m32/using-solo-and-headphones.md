@@ -33,6 +33,6 @@ Solo lets you listen to a single channel in your headphones without changing wha
 These are on the `MONITOR` `VIEW` screen. Turn [encoder 2](/m32/controls/#encoder-2) to move between them, then press it to turn the option on or off.
 
 - `Exclusive`: pressing a new solo button clears the old one. You can still solo several channels at once by pressing their buttons together.
-- `Solo Follows Select`: the solo moves to whichever channel you select. Handy for EQ and compression, but a channel has to be soloed first.
+- `Solo Follows Select`: the solo moves to whichever channel you select. A channel has to be soloed first.
 - `Select Follows Solo`: the channel you solo becomes the selected channel.
 - `Channel Solo AFL`: listen after the fader and pan instead of before.

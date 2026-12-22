@@ -58,6 +58,3 @@ If the P16 unit is plugged into the `P16` port of an S16 stage box on [`AES50 A`
 2. Turn [encoder 5](/m32/controls/#encoder-5) to `P16 1-8` and press it.
 3. Turn [encoder 6](/m32/controls/#encoder-6) to `P16 9-16` and press it.
 4. Set up the `P16` tab as above.
-
-> [!NOTE]
-> The P16 signals on the S16 come from `AES50` channels 33 to 48.
