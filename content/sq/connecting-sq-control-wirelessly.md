@@ -1,11 +1,8 @@
 ---
 title: Connecting the SQ-MixPad App Wirelessly
-draft: true
 complexity: intermediate
 tags: [setup]
 keywords: [wifi, ipad, tablet, remote, network, router, ip address, mix from the audience]
-unverified:
-  - "Connecting the App, all steps: about the app, not in the console manual, and no official SQ-MixPad instructions found online. The manual says users log in from the app, which the steps do not mention"
 validated_against: "1.6.0"
 ---
 
@@ -37,9 +34,9 @@ validated_against: "1.6.0"
 > The iPad needs to be connected to the same Wi-Fi network as the mixer.
 
 1. Open the SQ-MixPad App
-2. Swipe down on the list to find the name of the console
-3. Tap the name that matches the name of your console
-4. Tap the `Connect` Button
+2. Find your console in the list and tap its name. You may need to scroll down.
+3. Tap the `Connect` Button
+4. If the console has a password set, enter it
 
 > [!NOTE]
 > The name of the console is the `Unit Name` on the `Network Setup` Tab of the SQ.

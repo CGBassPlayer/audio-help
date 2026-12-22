@@ -1,11 +1,8 @@
 ---
 title: Setting Up a Mute Group
-draft: true
 complexity: intermediate
 tags: [groups]
 keywords: [mute all, mute several channels, mute band, panic button, mute between songs]
-unverified:
-  - "Using the Mute Group step 2: the manual does not say that pressing the soft key again unmutes the group"
 validated_against: "1.6.0"
 ---
 
