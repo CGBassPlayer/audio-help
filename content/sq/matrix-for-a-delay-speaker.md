@@ -12,30 +12,30 @@ Speakers closer to the audience need a delay so their sound lines up with the ma
 
 ## Feeding the Matrix
 
-1. Press the `Sel` key on the mix you want to send, such as the `LR` strip.
-2. Press the `Routing` screen key.
+1. Press the [`Sel`](/sq/controls/#sel) key on the mix you want to send, such as the `LR` strip.
+2. Press the [`Routing`](/sq/controls/#routing) screen key.
 3. Drag the send screen left or right until you find the matrix sends.
 4. Touch the `On/Off` button for the matrix so it is on.
-5. Touch the level value and set the level with the touchscreen rotary.
+5. Touch the level value and set the level with the [touchscreen rotary](/sq/controls/#screen-encoder).
 6. Touch the `Pre/Post` button to set the send before or after the fader.
 
-You can also select the mix, then hold `CH to All Mix` to see its matrix sends on the faders.
+You can also select the mix, then hold [`CH to All Mix`](/sq/controls/#ch-to-all-mix) to see its matrix sends on the faders.
 
 > [!NOTE]
 > If you can't find the matrix on a fader strip, assign it in `Setup`, then `Surface`, then `Strip Assign`. Drag the matrix from the top row onto a fader strip.
 
 ## Sending the Matrix to an Output
 
-1. Press the `I/O` screen key.
+1. Press the [`I/O`](/sq/controls/#io) screen key.
 2. Touch `Outputs`, then `Mix Outs`.
 3. Touch `Patch` at the top left of the grid.
 4. Touch the block where the matrix row meets the output socket you want to use.
 
 ## Setting the Delay
 
-1. Press the `Sel` key on the matrix strip.
-2. Press the `Processing` screen key and touch the `Preamp` block.
-3. Touch the delay value and set it with the touchscreen rotary.
+1. Press the [`Sel`](/sq/controls/#sel) key on the matrix strip.
+2. Press the [`Processing`](/sq/controls/#processing) screen key and touch the `Preamp` block.
+3. Touch the delay value and set it with the [touchscreen rotary](/sq/controls/#screen-encoder).
 4. Make sure the delay's `In` button is on.
 
 > [!NOTE]

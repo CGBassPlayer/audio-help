@@ -12,17 +12,17 @@ There are two ways to feed in-ear monitors. A wireless transmitter takes a mix f
 
 An aux mix feeds the transmitter. Most in-ears are stereo, so make the aux stereo first.
 
-1. Press the `Setup` screen key and touch the `Mixer Config` tab.
+1. Press the [`Setup`](/sq/controls/#setup) screen key and touch the `Mixer Config` tab.
 2. Touch `Mix Stereo`.
 3. Touch the `Mono/Stereo` button for the aux so it is stereo, then touch `Apply`.
 
 > [!WARNING]
 > Applying this change restarts the console's core and interrupts audio. Do not do this during a show.
 
-4. Press the `Mix` key for the aux. The faders now show each channel's send to it.
-5. Hold the `Pre Fade` key and press the `Sel` key of the aux's master strip to change all the sends to pre fade.
+4. Press the [`Mix` key](/sq/controls/#mix-keys) for the aux. The faders now show each channel's send to it.
+5. Hold the [`Pre Fade`](/sq/controls/#pre-fade) key and press the [`Sel`](/sq/controls/#sel) key of the aux's master strip to change all the sends to pre fade.
 6. Raise each channel in the mix and set the aux master to 0 dB.
-7. Press the `I/O` screen key and touch `Outputs`, then `Mix Outs`.
+7. Press the [`I/O`](/sq/controls/#io) screen key and touch `Outputs`, then `Mix Outs`.
 8. Touch `Patch`, then touch the blocks where the aux row meets the output sockets for the transmitter, one for left and one for right.
 
 > [!NOTE]
@@ -34,8 +34,8 @@ See [Sending a Channel to a Monitor Mix](/sq/channel-to-monitor-mix/) for buildi
 
 ME-1 and ME-U units take 40 channels, and ME-500 units take 16. Each performer mixes their own levels.
 
-1. Plug the ME unit into the `SLink` port, or into the monitor or expander port of an AR2412 or AB168.
-2. Press the `I/O` screen key and touch the `ME` tab.
+1. Plug the ME unit into the [`SLink` port](/sq/controls/#slink), or into the monitor or expander port of an AR2412 or AB168.
+2. Press the [`I/O`](/sq/controls/#io) screen key and touch the `ME` tab.
 3. Touch `Patch`.
 4. Touch the blocks to patch the channels or mixes you want to send.
 

@@ -13,7 +13,7 @@ Lock the console if you are going to step away and don't want anyone else messin
 The lock uses the password of the user who is logged in, so set one first.
 
 1. Log in as `Admin`. User setup is only available to the Admin.
-2. Press the `Setup` screen key and touch the `Users` tab.
+2. Press the [`Setup`](/sq/controls/#setup) screen key and touch the `Users` tab.
 3. Touch the user in the list on the left.
 4. Touch `Set Password` and enter a password.
 
@@ -22,7 +22,7 @@ The lock uses the password of the user who is logged in, so set one first.
 
 ## Locking
 
-1. Press the `Processing` or `Routing` screen key in bank view to reach the home screen.
+1. Press the [`Processing`](/sq/controls/#processing) or [`Routing`](/sq/controls/#routing) screen key in bank view to reach the home screen.
 2. Touch `Lock`.
 
 ## Unlocking

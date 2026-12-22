@@ -13,24 +13,24 @@ Solo lets you listen to a single channel in your headphones without changing wha
 
 ## Setting Up Monitoring
 
-1. Plug headphones into a 1/4" phones jack in either side of the console, or plug monitors into the rear `MONITOR` outputs.
-2. Press the `VIEW` button in the `MONITOR` section.
-3. Turn encoder 6 to pick what you hear when nothing is soloed. `LR PFL` is the main mix before the fader.
-4. Turn encoder 1 to set the monitor level.
-5. Set the headphone level with the knob on the console's top panel.
+1. Plug headphones into a 1/4" [phones jack](/m32/controls/#headphones) in either side of the console, or plug monitors into the rear [`MONITOR` outputs](/m32/controls/#monitor-out).
+2. Press the [`VIEW`](/m32/controls/#view) button in the `MONITOR` section.
+3. Turn [encoder 6](/m32/controls/#encoder-6) to pick what you hear when nothing is soloed. `LR PFL` is the main mix before the fader.
+4. Turn [encoder 1](/m32/controls/#encoder-1) to set the monitor level.
+5. Set the headphone level with the [`PHONES LEVEL`](/m32/controls/#phones-level) knob and the monitor level with the [`MONITOR LEVEL`](/m32/controls/#monitor-level) knob.
 
 ## Soloing a Channel
 
-1. Press the `SOLO` button on any channel or bus.
-2. Press the `CLEAR SOLO` button above the main fader to clear every solo, including channels on layers you are not looking at.
-3. Press the `DIM` button to turn the monitor signal down.
+1. Press the [`SOLO`](/m32/controls/#solo) button on any channel or bus.
+2. Press the [`CLEAR SOLO`](/m32/controls/#clear-solo) button above the [main fader](/m32/controls/#main-fader) to clear every solo, including channels on layers you are not looking at.
+3. Press the [`DIM`](/m32/controls/#dim) button to turn the monitor signal down.
 
 > [!NOTE]
 > Channels take priority over DCAs, DCAs over buses, and buses over Main LR.
 
 ## Solo Options
 
-These are on the `MONITOR` `VIEW` screen. Turn encoder 2 to move between them.
+These are on the `MONITOR` `VIEW` screen. Turn [encoder 2](/m32/controls/#encoder-2) to move between them.
 
 - `Exclusive`: pressing a new solo button clears the old one. You can still solo several channels at once by pressing their buttons together.
 - `Solo Follows Select`: the solo moves to whichever channel you select. Handy for EQ and compression, but a channel has to be soloed first.
