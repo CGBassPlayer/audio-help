@@ -4,22 +4,22 @@ draft: true
 aliases: ["/x32/setting-up-a-mute-group/"]
 complexity: intermediate
 tags: [groups]
-keywords: [mute all, mute several channels, mute band]
+keywords: [mute all, mute several channels, mute band, panic button, mute between songs]
+unverified:
+  - "All steps: from the M32 LIVE manual (2018) and X32 manual, both before v4. The v4.00 notes only say the mute group buttons are more visible on the screen"
 ---
 
 A mute group mutes several channels at once with a single button.
 
 ## Assigning Channels to a Mute Group
 
-1. Press the [`SELECT`](/m32/controls/#select) button on the first channel you want in the mute group.
-2. Press the [`HOME`](/m32/controls/#home) button next to the screen.
-3. In the `MUTE GROUPS` section at the bottom right of the screen, tap the number of the mute group you want to use so it lights up.
-4. Press the [`SELECT`](/m32/controls/#select) button on the next channel and repeat step 3.
-
-> [!NOTE]
-> To see which channels are in a mute group, press the [`MUTE GRP`](/m32/controls/#mute-grp) button next to the screen.
+1. Press the [`MUTE GRP`](/m32/controls/#mute-grp) button next to the screen. This stops the mute group buttons from muting anything while you assign channels.
+2. Press and hold the [`MUTE GROUP`](/m32/controls/#mute-groups) button for the group you want to use.
+3. While holding it, press the [`SELECT`](/m32/controls/#select) button on each channel you want in the group.
+4. Release the [`MUTE GROUP`](/m32/controls/#mute-groups) button.
+5. Press the [`MUTE GRP`](/m32/controls/#mute-grp) button again to go back to normal.
 
 ## Using the Mute Group
 
-1. Press the [`MUTE GROUP`](/m32/controls/#mute-groups) button for your group to mute it. The [`MUTE`](/m32/controls/#mute) buttons of the assigned channels will light up.
+1. Press the [`MUTE GROUP`](/m32/controls/#mute-groups) button for your group to mute it.
 2. Press the same button again to unmute the group.

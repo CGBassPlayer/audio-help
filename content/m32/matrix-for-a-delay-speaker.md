@@ -1,13 +1,15 @@
 ---
 title: Setting Up a Matrix for a Delay Speaker
 draft: true
+aliases: ["/x32/matrix-for-a-delay-speaker/"]
 complexity: advanced
 tags: [output, routing]
 keywords: [delay tower, fill, zone, time alignment, subwoofer]
 unverified:
-  - "Feeding the Matrix, all steps: only source is the 2016 manual (before v4), nothing readable found for v4"
-  - "Sending the Matrix to an Output: the OUTPUT tab and encoders match the v4 guides on this site (press feed, add another output), not an official source. Other sources call the tab Out 1-16"
-  - "Setting the Delay steps 2 and 3, and EQ and Dynamics: only source is the 2016 manual (before v4), nothing readable found for v4"
+  - "Feeding the Matrix, all steps: from the M32 LIVE manual (2018) and X32 manual, both before v4"
+  - "Sending the Matrix to an Output: the OUTPUT tab and encoder 3 match the live guides on this site. Before v4 the tab was out 1-16, encoder 3 picked a category and encoder 4 the source. The v4.00 notes say the routing tabs were reorganized"
+  - "Setting the Delay: encoder 6 is from the M32 LIVE manual (2018) and X32 manual, both before v4"
+  - "EQ and Dynamics: from the M32 LIVE manual (2018) and X32 manual, both before v4"
 ---
 
 Use a matrix to feed a delay tower, a fill or a remote zone from your mixes, with its own level and EQ.
@@ -31,8 +33,8 @@ To send Main LR instead, press [`SELECT`](/m32/controls/#select) above the [main
 ## Setting the Delay
 
 1. On the `OUTPUT` tab, turn [encoder 1](/m32/controls/#encoder-1) to the output the matrix is feeding.
-2. Turn the encoder under the delay setting to set it. The screen shows milliseconds, meters and feet.
-3. Press the same encoder to turn the delay on.
+2. Turn [encoder 6](/m32/controls/#encoder-6) to set the delay. The screen shows milliseconds, meters and feet.
+3. Press [encoder 6](/m32/controls/#encoder-6) to turn the delay on.
 
 > [!NOTE]
 > The delay is set on the output, not on the matrix. As a rough start, sound travels about 1 foot per millisecond. Fine tune it by ear.

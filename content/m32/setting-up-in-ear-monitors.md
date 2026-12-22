@@ -1,15 +1,16 @@
 ---
 title: Setting Up In-Ear Monitors
 draft: true
+aliases: ["/x32/setting-up-in-ear-monitors/"]
 complexity: intermediate
 tags: [monitors, output]
 keywords: [iem, in ears, in-ear, wireless pack, ultranet, p16, personal mixer, transmitter]
 unverified:
-  - "Wireless Transmitter steps 3 to 5: the OUTPUT tab and encoders match the v4 guides on this site (press feed, add another output), not an official source. Other sources call the tab Out 1-16"
-  - "Wireless Transmitter steps 6 and 7: tap point per MixBus pair, only source is the 2016 manual (before v4), nothing readable found for v4"
-  - "Linking a pair of MixBuses for a stereo mix: no v4 source found"
-  - "Personal Mixer steps 2 to 6: only source is the 2016 manual (before v4), nothing readable found for v4. The v4.00 release notes say the routing tabs were rearranged, so encoder numbers are left out where they may have moved"
-  - "From a Stage Box, all steps: only source is the 2016 manual (before v4), nothing readable found for v4"
+  - "Wireless Transmitter steps 3 to 5: the OUTPUT tab and encoder 3 match the live guides on this site. Before v4 the tab was out 1-16, encoder 3 picked a category and encoder 4 the source"
+  - "Wireless Transmitter steps 6 and 7, tap point per MixBus pair: from the M32 LIVE manual (2018) and X32 manual, both before v4"
+  - "Linking a pair of MixBuses for a stereo mix: not covered in any manual found"
+  - "Personal Mixer steps 2 to 6: from the M32 LIVE manual (2018) and X32 manual, both before v4. The v4.00 notes say the routing tabs were reorganized"
+  - "From a Stage Box, all steps: from the X32 manual (before v4)"
 ---
 
 There are two ways to feed in-ear monitors. A wireless transmitter takes a mix from a console output, and a personal mixer lets each performer build their own mix.
@@ -21,7 +22,7 @@ There are two ways to feed in-ear monitors. A wireless transmitter takes a mix f
 3. Press the [right arrow](/m32/controls/#page-arrows) until the `OUTPUT` tab is displayed.
 4. Use [encoder 1](/m32/controls/#encoder-1) to change to the output the transmitter is plugged into.
 5. Use the [third encoder](/m32/controls/#encoder-3) to select the MixBus for this performer, then press the encoder to confirm.
-6. Select any input channel, then press the [`VIEW`](/m32/controls/#bus-send-view) button in the `BUS SENDS` section.
+6. Select any input channel, press the [`VIEW`](/m32/controls/#bus-send-view) button in the `BUS SENDS` section, then press the [down arrow](/m32/controls/#layer-arrows).
 7. Set the tap point for the MixBus pair to `Pre Fader`.
 8. Repeat steps 6 and 7 for every channel that will be in the mix.
 9. Turn the MixBus fader up to 0dB.

@@ -4,7 +4,10 @@ draft: true
 aliases: ["/x32/creating-a-subgroup/"]
 complexity: advanced
 tags: [groups, routing]
-keywords: [submix, bus, drum bus, group fader]
+keywords: [submix, bus, drum bus, group fader, group compression, drums together]
+unverified:
+  - "Assigning Inputs: the manuals set a MixBus used as a group to the Sub-group tap point. This guide uses Sends on Faders at 0dB, which only follows the channel faders if the bus is post fader"
+  - "Sending the Subgroup to Main LR: from the M32 LIVE manual (2018) and X32 manual, both before v4"
 ---
 
 A subgroup lets you process and control several inputs together. The X32 uses MixBuses as subgroups.
@@ -21,11 +24,10 @@ A subgroup lets you process and control several inputs together. The X32 uses Mi
 ## Sending the Subgroup to Main LR
 
 1. Press the [`SELECT`](/m32/controls/#select) button on your MixBus.
-2. Press the [`HOME`](/m32/controls/#home) button next to the screen.
-3. Tap the `LR` button on the screen so it lights up.
+2. Press the [stereo bus button](/m32/controls/#stereo-bus) so it lights up.
 
 > [!TIP]
-> To avoid a channel being heard twice, press the [`SELECT`](/m32/controls/#select) button on each channel you added to the subgroup, press the [`HOME`](/m32/controls/#home) button, and tap the `LR` button so it is off.
+> To avoid a channel being heard twice, press the [`SELECT`](/m32/controls/#select) button on each channel you added to the subgroup, then press the [stereo bus button](/m32/controls/#stereo-bus) so it is off.
 
 ## Controlling the Subgroup
 

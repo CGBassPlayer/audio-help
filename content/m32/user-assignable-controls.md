@@ -1,11 +1,12 @@
 ---
 title: Assigning the User Controls
 draft: true
+aliases: ["/x32/user-assignable-controls/"]
 complexity: intermediate
 tags: [customization]
-keywords: [assign, custom controls, user controls]
+keywords: [custom buttons, custom knobs, shortcut, user keys, soft keys, jump to page]
 unverified:
-  - "All steps: only source is the 2016 manual (before v4), nothing readable found for v4"
+  - "All steps: from the M32 LIVE manual (2018) and X32 manual, both before v4. The v4.01 notes only add NEXT, PREV, UNDO and GO to the list of things you can assign"
 ---
 
 The assignable controls section has 3 sets of custom controls ([A, B and C](/m32/controls/#assign-set)), each with [knobs](/m32/controls/#assign-knobs) and [buttons](/m32/controls/#assign-buttons). Put the things you reach for most under a single button or knob.

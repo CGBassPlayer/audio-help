@@ -5,6 +5,9 @@ aliases: ["/x32/setting-channel-gain/"]
 complexity: beginner
 tags: [input]
 keywords: [too quiet, too loud, clipping, distortion, phantom power, 48v, preamp, no sound]
+unverified:
+  - "Step 4: -18dB is a common target, not a number from the manuals"
+  - "Phantom power button, gain knob, CLIP light and the SOURCE option: from the M32 LIVE manual (2018) and X32 manual, both before v4"
 ---
 
 1. Press the [`SELECT`](/m32/controls/#select) button on the channel you want to set.
@@ -18,4 +21,4 @@ keywords: [too quiet, too loud, clipping, distortion, phantom power, 48v, preamp
 5. Unmute the channel.
 
 > [!NOTE]
-> The `GAIN` knob also sets the gain of a channel patched to a stagebox over AES50. To check where a channel gets its signal, open the `CONFIG` tab on the screen and look at the `SOURCE` option.
+> The [`GAIN`](/m32/controls/#gain) knob also sets the gain of a channel patched to a stagebox over AES50. To check where a channel gets its signal, open the `CONFIG` tab on the screen and look at the `SOURCE` option.

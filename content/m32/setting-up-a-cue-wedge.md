@@ -1,13 +1,13 @@
 ---
 title: Setting Up a Cue Wedge
 draft: true
+aliases: ["/x32/setting-up-a-cue-wedge/"]
 complexity: intermediate
 tags: [monitors, output]
-keywords: [cue wedge, listen wedge, fob wedge, solo speaker, monitor out, check monitors, pfl]
+keywords: [listen wedge, foh wedge, solo speaker, monitor out, check monitors, pfl, hear what the band hears]
 unverified:
-  - "Monitor source and solo options (encoders 6 and 2): unofficial, Sweetwater's guide for firmware 4.0x (seen only as a search summary, the page blocks automated reading), https://www.sweetwater.com/sweetcare/articles/behringer-x32-sound-routing-and-recording/"
-  - "Monitor gain and delay: only source is the 2016 manual (before v4), nothing readable found for v4"
-  - "The manual never uses the term cue wedge. Using the monitor outputs for one is our reading"
+  - "Monitor source, solo options, gain and delay (encoders 6, 2, 1 and 3): from the M32 LIVE manual (2018) and X32 manual, both before v4"
+  - "The manuals never use the term cue wedge. Using the monitor outputs for one is our reading"
 ---
 
 A cue wedge is a small speaker next to the mix position that plays your solo (cue) signal. With it you can hear what a performer hears in their wedge or in-ears, without headphones.
@@ -23,7 +23,7 @@ A cue wedge is a small speaker next to the mix position that plays your solo (cu
 
 1. Press the [`VIEW`](/m32/controls/#view) button in the `MONITOR` section.
 2. Turn [encoder 6](/m32/controls/#encoder-6) to pick what you hear when nothing is soloed, such as `LR PFL`, then press the encoder.
-3. Turn the encoder under the monitor gain to set it.
+3. Turn [encoder 1](/m32/controls/#encoder-1) to set the monitor gain.
 4. Set the speaker's volume with the [`MONITOR LEVEL`](/m32/controls/#monitor-level) knob on the top panel.
 
 ## Hearing a Monitor Mix
@@ -36,8 +36,8 @@ A cue wedge is a small speaker next to the mix position that plays your solo (cu
 
 ## Lining It Up with the Mains
 
-1. On the same `MONITOR` `VIEW` screen, turn the encoder under the delay setting. The screen shows feet, meters and milliseconds.
-2. Press the same encoder to turn the delay on.
+1. On the same `MONITOR` `VIEW` screen, turn [encoder 3](/m32/controls/#encoder-3) to set the delay. The screen shows feet, meters and milliseconds.
+2. Press [encoder 3](/m32/controls/#encoder-3) to turn the delay on.
 
 > [!TIP]
 > The delay lines the speaker up with the sound that has to travel from the stage to you.

@@ -4,7 +4,11 @@ draft: true
 aliases: ["/x32/connecting-x32-edit-wirelessly/"]
 complexity: intermediate
 tags: [setup]
-keywords: [wifi, laptop, remote, app, network, x32 mix]
+keywords: [wifi, laptop, ipad, remote, app, network, x32 mix, router]
+unverified:
+  - "Checking the Network Settings: the DHCP setting is not named in the manuals, which describe typing in an IP address"
+  - "Connecting the App: the manuals have you type the console's IP address. Picking it from a list is not covered"
+  - "Phone or tablet note: the manuals only cover X32-Mix on an iPad"
 ---
 
 ## Connecting the Router

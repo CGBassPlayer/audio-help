@@ -1,12 +1,13 @@
 ---
 title: Using Solo and Headphones
 draft: true
+aliases: ["/x32/using-solo-and-headphones/"]
 complexity: beginner
 tags: [monitors]
-keywords: [solo, pfl, cue, headphones, listen]
+keywords: [pfl, cue, listen, hear one channel, monitor speakers, afl]
 unverified:
-  - "Monitor source and solo options (encoders 6 and 2): unofficial, Sweetwater's guide for firmware 4.0x (seen only as a search summary, the page blocks automated reading), https://www.sweetwater.com/sweetcare/articles/behringer-x32-sound-routing-and-recording/"
-  - "Monitor gain, and the solo priority note: only source is the 2016 manual (before v4), nothing readable found for v4"
+  - "Monitor source, solo options and gain (encoders 6, 2 and 1): from the M32 LIVE manual (2018) and X32 manual, both before v4"
+  - "Solo priority note: from the X32 manual (before v4)"
 ---
 
 Solo lets you listen to a single channel in your headphones without changing what the audience or the stage hears.
@@ -15,8 +16,8 @@ Solo lets you listen to a single channel in your headphones without changing wha
 
 1. Plug headphones into a 1/4" [phones jack](/m32/controls/#headphones) in either side of the console, or plug monitors into the rear [`MONITOR` outputs](/m32/controls/#monitor-out).
 2. Press the [`VIEW`](/m32/controls/#view) button in the `MONITOR` section.
-3. Turn [encoder 6](/m32/controls/#encoder-6) to pick what you hear when nothing is soloed. `LR PFL` is the main mix before the fader.
-4. Turn the encoder under the monitor gain to set it.
+3. Turn [encoder 6](/m32/controls/#encoder-6) to pick what you hear when nothing is soloed. `LR PFL` is the main mix before the fader. Press the encoder to confirm.
+4. Turn [encoder 1](/m32/controls/#encoder-1) to set the monitor gain.
 5. Set the headphone level with the [`PHONES LEVEL`](/m32/controls/#phones-level) knob and the monitor level with the [`MONITOR LEVEL`](/m32/controls/#monitor-level) knob.
 
 ## Soloing a Channel

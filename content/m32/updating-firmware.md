@@ -1,9 +1,10 @@
 ---
 title: Updating the Firmware
 draft: true
+aliases: ["/x32/updating-firmware/"]
 complexity: intermediate
 tags: [setup]
-keywords: [firmware, update, upgrade, usb]
+keywords: [upgrade, new version, usb stick, console won't boot]
 validated_against: "4.09"
 unverified:
   - "Updating steps 3 to 5: the official v4.13 notes name the menu items, but not which encoder picks them"

@@ -4,7 +4,10 @@ draft: true
 aliases: ["/x32/linking-a-stereo-pair/"]
 complexity: beginner
 tags: [input, setup]
-keywords: [stereo link, left right, link channels, unlink]
+keywords: [stereo link, left right, link channels, unlink, keyboard, stereo input]
+unverified:
+  - "Steps 1 to 3 and unlinking: holding one SELECT and pressing the other is in no manual or release note found. The manuals link a channel by pressing encoder 1 on the HOME or CONFIG tab"
+  - "Odd/even pairs only: not stated in the manuals, which say adjacent channel"
 ---
 
 > [!NOTE]
