@@ -1,13 +1,9 @@
 ---
 title: Connecting X32-Edit Wirelessly
-draft: true
 aliases: ["/x32/connecting-x32-edit-wirelessly/"]
 complexity: intermediate
 tags: [setup]
 keywords: [wifi, laptop, ipad, remote, app, network, x32 mix, router]
-unverified:
-  - "Connecting the App: the manuals have you type the console's IP address. Picking it from a list is not covered"
-  - "Phone or tablet note: the manuals only cover X32-Mix on an iPad"
 ---
 
 ## Connecting the Router
@@ -20,6 +16,7 @@ unverified:
 1. Press the [`SETUP`](/m32/controls/#setup) button next to the screen.
 2. On the screen, navigate to the `NETWORK` tab.
 3. If DHCP is off, press [encoder 1](/m32/controls/#encoder-1) to turn it on.
+4. Note the `IP ADDRESS` on this tab. You need it to connect the app.
 
 > [!NOTE]
 > If you do not use DHCP, set an IP address on the same network as your router and your computer. Turn [encoder 1](/m32/controls/#encoder-1) to pick the address, subnet mask or gateway, then turn encoders [2](/m32/controls/#encoder-2) to [5](/m32/controls/#encoder-5) to set the numbers.
@@ -30,8 +27,8 @@ unverified:
 > The computer needs to be connected to the same Wi-Fi network as the mixer.
 
 1. Open X32-Edit.
-2. Select your console from the list.
+2. Enter the console's IP address. If it is the only console on the network, the app can fill this in for you.
 3. Click `Connect`.
 
 > [!NOTE]
-> To use a phone or tablet instead, use the X32-Mix app and select your console from the list the same way.
+> To use a tablet instead, use the X32-Mix app and enter the console's IP address the same way.

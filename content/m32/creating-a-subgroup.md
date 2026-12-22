@@ -6,7 +6,7 @@ complexity: advanced
 tags: [groups, routing]
 keywords: [submix, bus, drum bus, group fader, group compression, drums together]
 unverified:
-  - "Assigning Inputs: the manuals set a MixBus used as a group to the Sub-group tap point. This guide uses Sends on Faders at 0dB, which only follows the channel faders if the bus is post fader"
+  - "Assigning Inputs: the MixBus has to be set to Sub Group first (confirmed by a user). The step is missing until we know where v4 has the setting, and whether channels are then added with Sends on Faders"
   - "Sending the Subgroup to Main LR: from the M32 LIVE manual (2018) and X32 manual, both before v4"
 ---
 

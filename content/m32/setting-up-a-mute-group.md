@@ -1,12 +1,9 @@
 ---
 title: Setting Up a Mute Group
-draft: true
 aliases: ["/x32/setting-up-a-mute-group/"]
 complexity: intermediate
 tags: [groups]
 keywords: [mute all, mute several channels, mute band, panic button, mute between songs]
-unverified:
-  - "Assigning step 5, and pressing the button again to unmute: from the M32 LIVE manual (2018) and X32 manual, both before v4"
 ---
 
 A mute group mutes several channels at once with a single button.
