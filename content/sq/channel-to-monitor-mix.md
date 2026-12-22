@@ -3,8 +3,6 @@ title: Sending a Channel to a Monitor Mix
 complexity: beginner
 tags: [monitors, routing]
 keywords: ["can't hear myself", wedge, in ears, iem, aux send]
-unverified:
-  - "All Inputs to a Single Mix step 3: the manual does not say that pressing the same mix key again returns to the main mix"
 validated_against: "1.6.0"
 ---
 

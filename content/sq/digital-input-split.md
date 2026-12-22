@@ -3,10 +3,6 @@ title: Digital Input Splits
 complexity: advanced
 tags: [input, routing]
 keywords: [monitor console, foh, share inputs, slink, tie lines]
-unverified:
-  - "Without a Stagebox step 8: sends to I/O Port, which needs an option card, but nothing uses the built-in SLink port in this setup. May need to be SLink"
-  - "Mapping only the first 64 channels: the manual gives SLink (gigaACE) and the SLink card 128 channels"
-  - "FOH only having trim: the manual says trim is local to each console, but not that gain is missing on the FOH side"
 validated_against: "1.6.0"
 ---
 
@@ -36,7 +32,7 @@ validated_against: "1.6.0"
 5. Touch `Patch` and set up the patching for your input channels
 
 > [!NOTE]
-> FOH only has trim for gain control, so the monitor console must set the gain correctly.
+> The monitor console controls the preamp gain, so it must be set correctly there. FOH only has trim for these channels, and its [gain knob](/sq/controls/#preamp) adjusts the trim.
 
 ## Without a Stagebox
 
@@ -49,7 +45,7 @@ validated_against: "1.6.0"
 5. Touch `Patch` and set up the patching for your input channels
 6. Select `Tie Lines`
 7. Select `Local` on the left side
-8. Select `I/O Port` on the top menu
+8. Select `SLink` on the top menu
 9. Map up to the first 64 channels 1-to-1
 
 **On the FOH console:**
