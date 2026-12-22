@@ -9,15 +9,10 @@ unverified:
   - "Renaming step 4: the manual does not describe the keyboard or how to confirm the name"
 ---
 
-The name, icon and color show on the channel's [scribble strip](/wing/controls/#scribble-strips) so you can find it quickly.
-
 1. Press the [`SELECT`](/wing/controls/#select) button on the channel you want to rename
 2. Press the [`HOME`](/wing/controls/#home) button
 3. Touch the `NAME` Tab
 4. Type the new name
-
-> [!NOTE]
-> After you pick an icon, the console suggests names for it on the `NAME` Tab.
 
 ## Changing the Icon and Color
 

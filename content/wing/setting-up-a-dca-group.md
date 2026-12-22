@@ -7,7 +7,7 @@ keywords: [vca, one fader, control several channels, drum fader]
 validated_against: "3.1"
 ---
 
-A DCA controls the level of several channels with one fader. Audio does not pass through a DCA. The WING has 16 DCAs, labeled D1 to D16.
+A DCA controls the level of several channels with one fader.
 
 ## Assigning Channels to a DCA
 

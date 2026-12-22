@@ -31,6 +31,3 @@ The WING does not link channels. Every input channel can process a mono, stereo 
 2. Touch the `CHANNELS` button at the top of the screen
 3. Touch the channel on the left
 4. Touch the stereo Source on the right
-
-> [!NOTE]
-> The balance control on the channel's `INPUT` screen only works on stereo Sources.

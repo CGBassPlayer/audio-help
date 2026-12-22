@@ -9,7 +9,7 @@ unverified:
   - "Using a mute group step 2: that the small screen labels each mute group button is inferred from the panel photo"
 ---
 
-A mute group mutes several channels with one button. The WING has 8 mute groups.
+A mute group mutes several channels with one button.
 
 ## Assigning Channels to a Mute Group
 
@@ -20,9 +20,6 @@ A mute group mutes several channels with one button. The WING has 8 mute groups.
 
 > [!NOTE]
 > You can also assign one channel at a time. Press its [`SELECT`](/wing/controls/#select) button, press [`HOME`](/wing/controls/#home), touch the `TAGS` Tab and touch the mute group.
-
-> [!NOTE]
-> To rename a mute group, touch the top part of it on the `MUTEGRP` screen. The `UNASSIGN` button clears the selected mute group.
 
 ## Using a Mute Group
 

@@ -11,7 +11,7 @@ unverified:
   - "Letting the performer mix step 3: the manual does not describe the screens in the WING Q app"
 ---
 
-Each performer's in-ear mix is a bus. The WING has 16 stereo buses, so each performer can have their own mix in stereo.
+Each performer's in-ear mix is a bus. Buses are stereo, so each performer can have a stereo mix.
 
 > [!WARNING]
 > Turn the bus fader and the pack volume all the way down before the performer puts on their ears. Raise them slowly.
@@ -52,6 +52,3 @@ Each performer's in-ear mix is a bus. The WING has 16 stereo buses, so each perf
 1. Connect the console to your router with an Ethernet cable in one of the [Ethernet ports](/wing/controls/#network), and the performer's phone to the same network
 2. Press the [`SETUP`](/wing/controls/#setup) button, touch the `REMOTE` Tab and set the console's network mode under `NETWORK`
 3. Open the WING Q app on the phone and connect to the console
-
-> [!NOTE]
-> WING Q is Behringer's app for personal monitor mixes. It controls buses and matrices. Up to 16 devices can control the console at once.

@@ -7,7 +7,7 @@ keywords: [effect, fx, reverb, delay, bus send, insert, vocal reverb]
 validated_against: "3.1"
 ---
 
-Reverbs and delays are usually used through a bus send. The channels send some of their signal to a bus, and the effect sits on that bus.
+This sets up a reverb or delay on a bus that several channels share, each with its own send level.
 
 ## Loading the Effect on a Bus
 
@@ -38,9 +38,3 @@ In `POST`, the amount of effect follows the channel fader, so turning a channel 
 3. Press the [`MUTE`](/wing/controls/#mute) button to unmute the channels you want. This turns on their send to the bus.
 4. Set their [faders](/wing/controls/#channel-faders) for how much effect you want
 5. Press the [`SOF FLIP`](/wing/controls/#sof-flip) button again to exit
-
-> [!NOTE]
-> Insert points add a small delay to the signal. Effects loaded directly on a channel's `GATE`, `EQ` or `COMP` do not.
-
-> [!NOTE]
-> Touch `FX SPILL` on the `INS 1` screen to put the effect's parameters on the left fader section.
