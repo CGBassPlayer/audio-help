@@ -4,11 +4,13 @@ draft: true
 complexity: beginner
 tags: [setup]
 keywords: [snapshot, preset, load show, save settings]
+unverified:
+  - "Saving step 2: the manual does not say how the new snapshot gets its name"
 ---
 
 The WING calls a saved scene a snapshot. A snapshot always stores all the console's settings, but when you recall it, only the settings in its scope are loaded.
 
-To get to your snapshots, press the `LIBRARY` button and touch the `SNAP` Tab.
+To get to your snapshots, press the [`LIBRARY`](/wing/controls/#library) button and touch the `SNAP` Tab.
 
 ## Saving a New Snapshot
 
@@ -21,7 +23,7 @@ To get to your snapshots, press the `LIBRARY` button and touch the `SNAP` Tab.
 ## Updating a Snapshot
 
 > [!WARNING]
-> This replaces the settings saved in the snapshot with the console's current settings.
+> This replaces the settings in the snapshot's scope with the console's current settings.
 
 1. Touch the snapshot you want to update
 2. Touch `UPDATE`
@@ -32,10 +34,13 @@ To get to your snapshots, press the `LIBRARY` button and touch the `SNAP` Tab.
 ## Recalling a Snapshot
 
 > [!WARNING]
-> Recalling a snapshot changes the current settings, which can be heard if audio is running. Items in the snapshot's scope and the console's global safes decide what changes.
+> Recalling a snapshot changes the current settings, which can be heard if audio is running. Only the settings in the snapshot's scope change, and anything protected with the `GLOBAL` button stays as it is.
 
 1. Touch the snapshot you want to recall
 2. Touch `LOAD`
 
 > [!NOTE]
-> `PARTIAL LOAD` loads only the settings you pick. `RESTORE` loads everything in the snapshot, including the global safes.
+> The console asks you to confirm if `CONFIRM LIBRARY LOAD` is on in [`SETUP`](/wing/controls/#setup), `GENERAL`.
+
+> [!CAUTION]
+> `RESTORE` is not the same as `LOAD`. It loads everything in the snapshot, ignoring its scope and overwriting the settings protected with `GLOBAL`. Use `PARTIAL LOAD` to load only the settings you pick.
