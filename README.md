@@ -42,4 +42,6 @@ front matter. `validated_against` there shows which firmware a guide was checked
 Guides live in `content/<console>/`. Each needs a `title` in its front matter and shows up on its console's page
 automatically, unless it is a draft.
 
+A console's `_index.md` sets `photo`, the picture beside its name on the home page (a path under `static/`).
+
 This is a VERY new work in progress so stay tuned while I work on getting the groundwork laid!
