@@ -1,17 +1,30 @@
 ---
 name: write-guide
-description: Write, review or fix a console how-to guide under content/<console>/ (M32, SQ, WING). Use whenever a guide is created or edited, or the user asks to check, audit, fact-check or validate guides, add missing control tooltip links, or confirm steps against the manual. Covers linking physical controls to the tooltips, checking every step against the console's official manual, and reporting what could not be verified. Use it even if the user only says "draft an article on X" or "review this guide".
+description: Write, review or fix a console how-to guide under content/<console>/ (M32, SQ, WING). Use whenever a guide is created or edited, or the user asks to check, audit, fact-check or validate guides, add missing control tooltip links, or confirm steps against the manual. Covers linking physical controls to the tooltips, checking every step against the console's official manual and its latest major firmware, and reporting what could not be verified. Use it even if the user only says "draft an article on X" or "review this guide".
 ---
 
 # Writing and reviewing console guides
 
 A guide is read on a phone, standing at a desk, usually mid-show. Two things make it trustworthy: every physical control is a tooltip link that shows the reader where it is, and every step has been checked against the manual or is openly marked as unchecked. Nothing here is verified on hardware, so say that rather than let a guess read like fact.
 
-Two modes, same steps: **new guide** (research, draft, then steps 3-6) and **review** (an existing guide: steps 3-6, fixing as you go).
+Two modes, same steps: **new guide** (all steps) and **review** (an existing guide: step 1, then steps 3-6, fixing as you go).
 
-## 1. Get the manual
+## 1. Get the latest firmware version and the manual
 
-Official links are in `content/<console>/_index.md`. Download each PDF into its own new directory in the scratchpad, never run anything from that directory, and extract text with `pdftotext` (add `-layout` for tables, omit it for two-column pages or the columns interleave). If a host won't resolve or returns 403, look for the same PDF on the manufacturer's site or a retailer, and say which copy you used. Record the manual's name, version/firmware and date: the guides are read on newer firmware than most manuals cover, so a version gap is itself a caveat (`/m32/adding-a-press-feed/` shows how v4 is flagged). If you cannot get the manual, do not write steps from memory as fact: mark every step unverified.
+**Write for the latest major firmware only.** Look up the current version on the manufacturer's product or download page before drafting; don't go from memory. Then compare it with the version the manual covers. Someone at a desk follows the steps in front of them, so steps from old firmware send them to screens that are no longer there.
+
+If the manual covers an older major version, or doesn't say which one:
+
+1. Look online for the current way to do it: a newer manual, the manufacturer's release notes and support pages first, then recent videos or forum posts that name the firmware version.
+2. If an official source for the current version covers the step, use it. It counts as verified against that source.
+3. If only an unofficial source covers it, use the current steps, but list them in `unverified:` with the source's URL.
+4. If nothing covers it, list the step in `unverified:` as coming from an outdated manual (step 5). If that would be most of the guide, don't write the guide. Report the topic and what you searched instead.
+
+Keep old firmware out of the guide itself: no steps for older versions, and no callouts such as "written from the older manual" or "on v3, do this instead". If the version matters to the reader, name the current one (`> This guide assumes the v4 firmware.`). When reviewing, bring an old-firmware guide up to date or flag it, and remove those callouts.
+
+### The manual
+
+Official links are in `content/<console>/_index.md`. Download each PDF into its own new directory in the scratchpad, never run anything from that directory, and extract text with `pdftotext` (add `-layout` for tables, omit it for two-column pages or the columns interleave). If a host won't resolve or returns 403, look for the same PDF on the manufacturer's site or a retailer, and say which copy you used. Record the manual's name, firmware version and date. If you cannot get the manual, do not write steps from memory as fact: mark every step unverified.
 
 ## 2. Draft (new guide only)
 
@@ -33,10 +46,11 @@ Hugo only validates control ids on pages it renders and skips drafts, so a broke
 
 ## 4. Validate every step against the manual
 
-Take each step and find the passage that supports it: the control, the screen or tab, the menu path, the option names, and any numbers (ranges, defaults, limits). Check three things separately, because guides fail on each:
+Take each step and find the passage that supports it: the control, the screen or tab, the menu path, the option names, and any numbers (ranges, defaults, limits). Check four things separately, because guides fail on each:
 
 - The control or menu named in the step exists, spelled as the manual spells it.
 - The order of steps would actually work (a mode set before it is used, confirmation presses not skipped).
+- The source covers the latest major firmware. A match in an outdated manual is not verification.
 - The claim is stated, not inferred. A path pieced together from two sections, or from what the manual shows only in a screenshot, is not verified.
 
 Fix steps the manual contradicts. Keep steps the manual simply doesn't cover, but flag them.
@@ -48,7 +62,8 @@ Record each unconfirmed step in the guide's frontmatter so the next reviewer see
 ```yaml
 unverified:
   - "Step 3: tab name not shown in the manual text, only in a screenshot"
-  - "Step 6: v4 screen flow, manual covers v3"
+  - "Step 6: manual covers v3, nothing found online for v4"
+  - "Step 7: v4 steps from an unofficial source, https://example.com/post"
 ```
 
 Frontmatter is stripped from the page, but not from the repo, so readers never see the list. Don't use HTML comments for this: the site serves each guide's raw source as Markdown, so comments would leak. When a flagged step gets confirmed (on hardware or in a newer manual), remove its line.
@@ -57,7 +72,7 @@ Frontmatter is stripped from the page, but not from the repo, so readers never s
 
 Finish with a short report to the user, not buried in the diff:
 
-- Manual used (name, version, date) and how it was obtained.
+- Latest major firmware and where you found it. Manual used (name, firmware version, date) and how it was obtained. Any online sources used, with links.
 - Per guide: steps verified, with the manual section or page; steps flagged unverified, and why; controls left unlinked and why.
 - Anything the manual contradicted that you changed.
 - Build result with drafts, and the e2e result (`./e2e.sh`).
