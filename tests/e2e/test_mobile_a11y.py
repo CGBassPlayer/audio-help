@@ -68,7 +68,7 @@ def test_large_text_stays_usable(page, path):
 def test_tap_targets(page, path):
     page.goto(path)
     open_all(page)
-    for el in page.locator("header a, header button, footer a, summary, main > ul a, [data-guides] a, details li a").all():
+    for el in page.locator("header a, header button, footer a, summary, main > ul a, main > p a, [data-guides] a, details li a").all():
         if el.is_visible():
             assert el.bounding_box()["height"] >= 44, el.inner_text()
 

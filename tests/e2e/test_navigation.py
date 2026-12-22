@@ -2,7 +2,7 @@ import re
 
 import pytest
 from playwright.sync_api import expect
-from site_data import DRAFTS, GUIDES, SECTIONS
+from site_data import CONTROLS, DRAFTS, GUIDES, SECTIONS
 
 
 @pytest.mark.parametrize("guide", GUIDES, ids=lambda g: g.url)
@@ -26,6 +26,27 @@ def test_console_lists_only_its_published_guides(page, section):
     links = page.locator("[data-guides] a")
     assert links.evaluate_all("els => els.map(e => e.getAttribute('href'))") == [g.url for g in expected]
     expect(page.locator("[data-guides] [data-title]")).to_have_text([g.title for g in expected])
+
+
+@pytest.mark.parametrize("url", CONTROLS)
+def test_controls_are_linked_below_the_guides(page, url):
+    page.goto(url.removesuffix("controls/"))
+    link = page.get_by_role("main").get_by_role("link", name="Find a Control", exact=True)
+    expect(link).to_have_count(1)
+    assert link.bounding_box()["y"] > page.locator("[data-guides] li").last.bounding_box()["y"]
+    link.click()
+    expect(page).to_have_url(re.compile(re.escape(url) + "$"))
+
+
+@pytest.mark.parametrize("section", SECTIONS, ids=lambda s: s.slug)
+def test_home_shows_a_photo_beside_each_console(page, section):
+    page.goto("/")
+    link = page.get_by_role("main").get_by_role("link", name=section.menu_title, exact=True)
+    photo = link.locator("img")
+    expect(photo).to_have_js_property("complete", True)
+    assert photo.evaluate("e => e.naturalWidth") > 0
+    left, name = photo.bounding_box(), link.locator("span").bounding_box()
+    assert left["x"] + left["width"] <= name["x"]
 
 
 @pytest.mark.parametrize("draft", DRAFTS, ids=lambda g: g.url)

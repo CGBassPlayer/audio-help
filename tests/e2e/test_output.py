@@ -4,7 +4,7 @@ import re
 from html.parser import HTMLParser
 
 import pytest
-from site_data import GUIDES, ROOT, SECTIONS
+from site_data import CONTROLS, GUIDES, ROOT, SECTIONS
 
 PUBLIC = ROOT / "public"
 
@@ -61,7 +61,7 @@ def test_every_image_exists(html_pages):
 
 
 # The M32 pages used to live under /x32/, and X32 owners still look there.
-@pytest.mark.parametrize("path", ["/m32/", *(g.url for g in GUIDES if g.section == "m32")])
+@pytest.mark.parametrize("path", ["/m32/", *(url for url in [*(g.url for g in GUIDES), *CONTROLS] if url.startswith("/m32/"))])
 def test_x32_address_redirects_to_m32(html_pages, path):
     old = path.replace("/m32/", "/x32/").strip("/")
     page = html_pages.get(f"{old}/index.html", "")
