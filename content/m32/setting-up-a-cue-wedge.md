@@ -6,13 +6,14 @@ complexity: intermediate
 tags: [monitors, output]
 keywords: [listen wedge, foh wedge, solo speaker, monitor out, check monitors, pfl, hear what the band hears]
 unverified:
-  - "Names of the solo options and the LR PFL source, and buses being pre fader by default: from the M32 LIVE manual (2018) and X32 manual, both before v4. The encoders and the Exclusive option were confirmed on a console"
-  - "The manuals never use the term cue wedge. Using the monitor outputs for one is our reading"
+  - "Solo Follows Select: needing to solo a channel first is in the X32 manual (before v4), but not in the M32 LIVE manual"
 ---
 
 A cue wedge is a small speaker next to the mix position that plays your solo (cue) signal. With it you can hear what a performer hears in their wedge or in-ears, without headphones.
 
 ## Connecting the Speaker
+
+This uses the monitor outputs, which is one way to feed a cue wedge.
 
 1. Plug a powered speaker into one of the 1/4" [`MONITOR` outputs](/m32/controls/#monitor-out) on the back of the console.
 
@@ -32,7 +33,7 @@ A cue wedge is a small speaker next to the mix position that plays your solo (cu
 2. Press [`CLEAR SOLO`](/m32/controls/#clear-solo) when you are done.
 
 > [!NOTE]
-> Buses are heard pre fader by default. Use the `Mix Bus Solo AFL` option ([encoder 2](/m32/controls/#encoder-2)) to hear it after the bus fader instead.
+> Buses are heard pre fader by default. Use the `MixBus Solo AFL` option ([encoder 2](/m32/controls/#encoder-2)) to hear it after the bus fader instead.
 
 ## Lining It Up with the Mains
 

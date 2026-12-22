@@ -6,8 +6,8 @@ complexity: beginner
 tags: [monitors]
 keywords: [pfl, cue, listen, hear one channel, monitor speakers, afl]
 unverified:
-  - "Names of the other solo options and the LR PFL source: from the M32 LIVE manual (2018) and X32 manual, both before v4. The encoders and the Exclusive option were confirmed on a console"
-  - "Solo priority note: from the X32 manual (before v4)"
+  - "Solo Follows Select: needing to solo a channel first is in the X32 manual (before v4), but not in the M32 LIVE manual"
+  - "Exclusive: soloing several channels by pressing them together is from the X32 manual (before v4)"
 ---
 
 Solo lets you listen to a single channel in your headphones without changing what the audience or the stage hears.
@@ -26,14 +26,11 @@ Solo lets you listen to a single channel in your headphones without changing wha
 2. Press the [`CLEAR SOLO`](/m32/controls/#clear-solo) button above the [main fader](/m32/controls/#main-fader) to clear every solo, including channels on layers you are not looking at.
 3. Press the [`DIM`](/m32/controls/#dim) button to turn the monitor signal down.
 
-> [!NOTE]
-> Channels take priority over DCAs, DCAs over buses, and buses over Main LR.
-
 ## Solo Options
 
 These are on the `MONITOR` `VIEW` screen. Turn [encoder 2](/m32/controls/#encoder-2) to move between them, then press it to turn the option on or off.
 
-- `Exclusive`: pressing a new solo button clears the old one. You can still solo several channels at once by pressing their buttons together.
+- `Exclusive (last)`: pressing a new solo button clears the old one. You can still solo several channels at once by pressing their buttons together.
 - `Solo Follows Select`: the solo moves to whichever channel you select. A channel has to be soloed first.
 - `Select Follows Solo`: the channel you solo becomes the selected channel.
 - `Channel Solo AFL`: listen after the fader and pan instead of before.
