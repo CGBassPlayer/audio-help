@@ -6,7 +6,7 @@ tags: [output, routing]
 keywords: [delay tower, fill, zone, time alignment, subwoofer]
 unverified:
   - "Which fader layer or Mix key holds the matrix strips is not stated; the guide points to Strip Assign instead"
-  - "Touching the Preamp block to reach the matrix delay is inferred from the mix channel preamp section"
+validated_against: "1.6.0"
 ---
 
 Use a matrix to feed a delay tower, a fill or a sub from your mixes, with its own level and processing.
