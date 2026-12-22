@@ -7,7 +7,6 @@ keywords: [iem, in ears, in-ear, wireless pack, me-1, me-500, personal mixer, tr
 unverified:
   - "Pre Fade key toggling all sends from the mix strip is from the sends section; the resulting state is not shown"
   - "Restart warning after Apply: not in the 1.6.0 manual"
-  - "Tie line tip: the ME tab was confirmed under Outputs, not checked under Tie Lines"
 validated_against: "1.6.0"
 ---
 
@@ -42,11 +41,11 @@ ME-1 and ME-U units take 40 channels, and ME-500 units take 16. Each performer m
 1. Plug the ME unit into the [`SLink` port](/sq/controls/#slink), or into the monitor or expander port of an AR2412 or AB168.
 2. Press the [`I/O`](/sq/controls/#io) screen key and touch `Outputs`.
 3. Touch `Direct Outs` to send channels, or `Mix Outs` to send mixes.
-4. Touch the `ME` tab. It only shows up for outputs.
+4. Touch the `ME` tab.
 5. Touch `Patch`, then touch the blocks to patch what you want to send.
 
 > [!NOTE]
 > An ME-500 automatically assigns the first 16 sources it receives to its 16 keys. Patch stereo sources to odd and even channel pairs. Set them to stereo in `Mixer Config` first.
 
 > [!TIP]
-> If you also want an unprocessed copy of an input going to the ME system, a tie line can send it there without using a channel.
+> If you also want an unprocessed copy of an input going to the ME system, a tie line can send it there without using a channel. On the [`I/O`](/sq/controls/#io) screen, touch `Tie Lines`, then the `ME` tab, and patch the input on the left to the ME channel at the top.
