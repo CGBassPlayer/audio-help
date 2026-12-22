@@ -7,7 +7,7 @@ tags: [output, routing]
 keywords: [delay tower, fill, zone, time alignment, subwoofer]
 unverified:
   - "Feeding the Matrix, all steps: from the M32 LIVE manual (2018) and X32 manual, both before v4"
-  - "Sending the Matrix to an Output: the OUTPUT tab and encoder 3 match the live guides on this site. Before v4 the tab was out 1-16, encoder 3 picked a category and encoder 4 the source. The v4.00 notes say the routing tabs were reorganized"
+  - "Sending the Matrix to an Output: encoder 3 matches the live guides on this site, but before v4 encoder 3 picked a category and encoder 4 the source"
   - "Setting the Delay: encoder 6 is from the M32 LIVE manual (2018) and X32 manual, both before v4"
   - "EQ and Dynamics: from the M32 LIVE manual (2018) and X32 manual, both before v4"
 ---

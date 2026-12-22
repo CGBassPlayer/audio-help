@@ -6,7 +6,7 @@ complexity: intermediate
 tags: [monitors, output]
 keywords: [iem, in ears, in-ear, wireless pack, ultranet, p16, personal mixer, transmitter]
 unverified:
-  - "Wireless Transmitter steps 3 to 5: the OUTPUT tab and encoder 3 match the live guides on this site. Before v4 the tab was out 1-16, encoder 3 picked a category and encoder 4 the source"
+  - "Wireless Transmitter steps 4 and 5: encoder 3 matches the live guides on this site, but before v4 encoder 3 picked a category and encoder 4 the source"
   - "Wireless Transmitter steps 6 and 7, tap point per MixBus pair: from the M32 LIVE manual (2018) and X32 manual, both before v4"
   - "Linking a pair of MixBuses for a stereo mix: not covered in any manual found"
   - "Personal Mixer steps 2 to 6: from the M32 LIVE manual (2018) and X32 manual, both before v4. The v4.00 notes say the routing tabs were reorganized"
