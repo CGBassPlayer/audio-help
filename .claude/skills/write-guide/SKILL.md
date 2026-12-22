@@ -7,7 +7,7 @@ description: Write, review or fix a console how-to guide under content/<console>
 
 A guide is read on a phone, standing at a desk, usually mid-show. Two things make it trustworthy: every physical control is a tooltip link that shows the reader where it is, and every step has been checked against the manual or is openly marked as unchecked. Nothing here is verified on hardware, so say that rather than let a guess read like fact.
 
-Two modes, same steps: **new guide** (all steps) and **review** (an existing guide: step 1, then steps 3-6, fixing as you go).
+Two modes, same steps: **new guide** (all steps) and **review** (an existing guide: step 1, then steps 3-7, fixing as you go).
 
 ## 1. Get the latest firmware version and the manual
 
@@ -68,12 +68,33 @@ unverified:
 
 Frontmatter is stripped from the page, but not from the repo, so readers never see the list. Don't use HTML comments for this: the site serves each guide's raw source as Markdown, so comments would leak. When a flagged step gets confirmed (on hardware or in a newer manual), remove its line.
 
-## 6. Report back
+## 6. Record what it was checked against
+
+Add both fields to the guide's frontmatter, so it is easy to see which guides need another look when new firmware comes out:
+
+```yaml
+validated_against: "1.6.0"
+validation_date: 2026-12-22
+```
+
+- `validated_against` is the firmware version your source covers, not the newest one available. A guide checked against the 1.6.0 manual says `"1.6.0"` even if 1.6.4 is out. With several sources, use the oldest version among them. Keep the quotes, or YAML reads `4.10` as `4.1`.
+- `validation_date` is the day you did the check, as `YYYY-MM-DD`. Update both fields on every review, even if no step changed.
+- They cover every step that is not listed in `unverified:`. If nothing could be checked against the latest major firmware, leave both fields out, and remove old ones. A missing field means "never checked on current firmware".
+
+Find what needs rechecking, then compare it with the latest version from step 1. Recheck a guide when there is a new major version (for the SQ, the first two digits, such as 1.5 to 1.6) or when the release notes mention a screen it uses:
+
+```sh
+grep -H "^validat" content/<console>/*.md      # checked, with version and date
+grep -L "^validated_against" content/<console>/*.md   # never checked (ignore _index.md and controls.md)
+```
+
+## 7. Report back
 
 Finish with a short report to the user, not buried in the diff:
 
 - Latest major firmware and where you found it. Manual used (name, firmware version, date) and how it was obtained. Any online sources used, with links.
 - Per guide: steps verified, with the manual section or page; steps flagged unverified, and why; controls left unlinked and why.
+- `validated_against` and `validation_date` per guide, and which guides have neither.
 - Anything the manual contradicted that you changed.
 - Build result with drafts, and the e2e result (`./e2e.sh`).
 
