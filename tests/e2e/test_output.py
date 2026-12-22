@@ -4,7 +4,7 @@ import re
 from html.parser import HTMLParser
 
 import pytest
-from site_data import CONTROLS, GUIDES, ROOT, SECTIONS
+from site_data import ROOT, SECTIONS
 
 PUBLIC = ROOT / "public"
 
@@ -60,12 +60,17 @@ def test_every_image_exists(html_pages):
     assert [(n, src) for n, src in images if not (src or "").startswith("/") or not (PUBLIC / src[1:]).is_file()] == []
 
 
-# The M32 pages used to live under /x32/, and X32 owners still look there.
-@pytest.mark.parametrize("path", ["/m32/", *(url for url in [*(g.url for g in GUIDES), *CONTROLS] if url.startswith("/m32/"))])
-def test_x32_address_redirects_to_m32(html_pages, path):
-    old = path.replace("/m32/", "/x32/").strip("/")
-    page = html_pages.get(f"{old}/index.html", "")
-    assert _is_redirect(page), f"add aliases to the front matter: /{old}/"
-    assert f'url=https://audiohelp.me{path}"' in page
-    new_markdown = PUBLIC / f"{path.strip('/')}.md"
-    assert (PUBLIC / f"{old}.md").read_text() == new_markdown.read_text()
+ALIASES = [
+    (alias.strip("/"), index.parent.name)
+    for index in sorted((ROOT / "content").glob("*/_index.md"))
+    for alias in re.findall(r'^  - "(/.+/)"$', index.read_text(), re.M)
+]
+
+
+# People look for the model they own, such as /x32-rack/.
+@pytest.mark.parametrize(("alias", "console"), ALIASES)
+def test_model_address_redirects_to_console(html_pages, alias, console):
+    page = html_pages.get(f"{alias}/index.html", "")
+    assert _is_redirect(page)
+    assert f'url=https://audiohelp.me/{console}/"' in page
+    assert (PUBLIC / f"{alias}.md").read_text() == (PUBLIC / f"{console}.md").read_text()

@@ -1,6 +1,5 @@
 ---
 title: Saving and Recalling a Scene
-aliases: ["/x32/save-and-recall-a-scene/"]
 complexity: beginner
 tags: [setup]
 keywords: [preset, snapshot, store, load show, save settings, restore settings]

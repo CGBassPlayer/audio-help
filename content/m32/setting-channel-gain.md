@@ -1,6 +1,5 @@
 ---
 title: Setting Channel Gain
-aliases: ["/x32/setting-channel-gain/"]
 complexity: beginner
 tags: [input]
 keywords: [too quiet, too loud, clipping, distortion, phantom power, 48v, preamp, no sound]

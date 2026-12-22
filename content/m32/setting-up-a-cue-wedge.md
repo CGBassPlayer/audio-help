@@ -1,6 +1,5 @@
 ---
 title: Setting Up a Cue Wedge
-aliases: ["/x32/setting-up-a-cue-wedge/"]
 complexity: intermediate
 tags: [monitors, output]
 keywords: [listen wedge, foh wedge, solo speaker, pfl, hear what the band hears]

@@ -1,7 +1,6 @@
 ---
 title: Assigning the User Controls
 draft: true
-aliases: ["/x32/user-assignable-controls/"]
 complexity: intermediate
 tags: [customization]
 keywords: [custom buttons, custom knobs, shortcut, user keys, soft keys, jump to page]

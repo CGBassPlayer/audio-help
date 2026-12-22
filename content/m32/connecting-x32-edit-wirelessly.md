@@ -1,6 +1,5 @@
 ---
 title: Connecting X32-Edit Wirelessly
-aliases: ["/x32/connecting-x32-edit-wirelessly/"]
 complexity: intermediate
 tags: [setup]
 keywords: [wifi, laptop, ipad, remote, app, network, x32 mix, router]

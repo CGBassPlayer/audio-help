@@ -1,6 +1,5 @@
 ---
 title: Setting Up a Mute Group
-aliases: ["/x32/setting-up-a-mute-group/"]
 complexity: intermediate
 tags: [groups]
 keywords: [mute all, mute several channels, mute band, panic button, mute between songs]
