@@ -4,6 +4,7 @@ draft: true
 complexity: intermediate
 tags: [setup]
 keywords: [firmware, update, upgrade, usb]
+validated_against: "1.6.0"
 ---
 
 Do this at home, not in the middle of load in.

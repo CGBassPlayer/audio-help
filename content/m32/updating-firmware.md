@@ -4,8 +4,9 @@ draft: true
 complexity: intermediate
 tags: [setup]
 keywords: [firmware, update, upgrade, usb]
+validated_against: "4.09"
 unverified:
-  - "Updating steps 4 to 6: the official v4.13 notes name the menu items, but not which encoder picks them"
+  - "Updating steps 3 to 5: the official v4.13 notes name the menu items, but not which encoder picks them"
 ---
 
 Do this at home, not in the middle of load in.
