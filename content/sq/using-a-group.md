@@ -1,12 +1,12 @@
 ---
 title: Using a Group
 draft: true
-# TODO: verify the "Several Channels at Once" steps against the SQ manual or console (how to assign multiple channels with the Sel buttons)
 complexity: advanced
 tags: [groups, routing]
 keywords: [subgroup, submix, bus, drum bus, group fader]
 unverified:
-  - "Restart warning after Apply in Bus Config: not in the 1.6.0 manual. Changing mono/stereo was confirmed on a console not to cut the audio, but changing the number of groups was not checked"
+  - "Bus Config audio warning: not in the 1.6.0 manual. That only the mixes being switched lose audio is from someone who uses the console, but they were not certain"
+validated_against: "1.6.0"
 ---
 
 A group lets you process and control several inputs together.
@@ -17,12 +17,12 @@ A group lets you process and control several inputs together.
 > Adding groups reduces the number of Aux Sends (monitor mixes).
 
 > [!CAUTION]
-> Applying this change restarts the console's core and interrupts audio. Do not do this during a show.
+> This can cut the audio on any mix that switches between an aux and a group. Do not switch a mix that is in use during a show.
 
 1. Press the [`Setup`](/sq/controls/#setup) Button
 2. Tap the `Mixer Config` Tab on the left-hand side
 3. Tap the `Bus Config` Tab at the top
-4. Tap the `Number of Groups` value and use the *Touch and Turn* knob to increase or decrease the number of groups as needed
+4. Tap the `Number of Groups` value and use the [touchscreen rotary](/sq/controls/#screen-encoder) to increase or decrease the number of groups as needed
 5. Tap `Apply`
 
 > [!NOTE]
