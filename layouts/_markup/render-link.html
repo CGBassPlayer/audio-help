@@ -1,4 +1,4 @@
-{{- $m := findRESubmatch `^/(m32|sq)/controls/#(.+)$` .Destination -}}
+{{- $m := findRESubmatch `^/(m32|sq|wing)/controls/#(.+)$` .Destination -}}
 {{- if $m -}}
   {{- $section := index $m 0 1 -}}
   {{- $id := index $m 0 2 -}}

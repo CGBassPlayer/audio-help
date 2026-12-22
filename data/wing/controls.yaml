@@ -1,0 +1,354 @@
+# Drafted from the manual and Behringer's panel photos, not checked on hardware. Full-size WING only.
+# Optional photo on any `at` entry: photo: /img/controls/<file>.jpg (file goes in static/img/controls/).
+models:
+- WING
+groups:
+- title: Main display
+  controls:
+  - id: home
+    name: HOME button
+    at:
+    - models: [WING]
+      where: Button 1 from the top in the column left of the main display.
+  - id: effects
+    name: EFFECTS button
+    at:
+    - models: [WING]
+      where: Button 2 from the top in the column left of the main display.
+  - id: meters
+    name: METERS button
+    at:
+    - models: [WING]
+      where: Button 3 from the top in the column left of the main display.
+  - id: routing
+    name: ROUTING button
+    at:
+    - models: [WING]
+      where: Button 4 from the top in the column left of the main display.
+  - id: setup
+    name: SETUP button
+    at:
+    - models: [WING]
+      where: Button 5 from the top in the column left of the main display.
+  - id: library
+    name: LIBRARY button
+    at:
+    - models: [WING]
+      where: Button 6 from the top in the column left of the main display.
+  - id: utility
+    name: UTILITY button
+    at:
+    - models: [WING]
+      where: Bottom button in the column left of the main display.
+  - id: screen-knobs
+    name: Screen knobs
+    at:
+    - models: [WING]
+      where: The row of six knobs under the main display. Each one changes the item shown above it on the screen.
+  - id: clr-solo
+    name: CLR SOLO button
+    at:
+    - models: [WING]
+      where: Right of the main display, at the top, above the main meter.
+  - id: touch-knob
+    name: Fine adjustment knob
+    at:
+    - models: [WING]
+      where: Right of the main display, below the main meter. Touch an item on the screen first, then turn it.
+  - id: blank-button
+    name: Blank button
+    at:
+    - models: [WING]
+      where: Right of the main display, at the bottom, below the fine adjustment knob. It has no label.
+- title: USB, monitoring and talkback
+  controls:
+  - id: monitor-view
+    name: VIEW button (USB and monitoring)
+    at:
+    - models: [WING]
+      where: Upper left of the console, in the corner of the USB AUDIO/DATA and MONITORING/TALKBACK panel.
+  - id: usb-port
+    name: USB port
+    at:
+    - models: [WING]
+      where: Upper left of the console, at the top of the USB AUDIO/DATA and MONITORING/TALKBACK panel.
+  - id: usb-access
+    name: USB ACCESS light
+    at:
+    - models: [WING]
+      where: Just to the right of the USB port in the upper left of the console.
+  - id: talk-level
+    name: TALK LEVEL knob
+    at:
+    - models: [WING]
+      where: Upper left of the console, left of the three knobs under the USB port.
+  - id: phones-level
+    name: PHONES LEVEL knob
+    at:
+    - models: [WING]
+      where: Upper left of the console, middle of the three knobs under the USB port.
+  - id: monitor-level
+    name: MONITOR LEVEL knob
+    at:
+    - models: [WING]
+      where: Upper left of the console, right of the three knobs under the USB port.
+  - id: talk-a
+    name: TALK A button
+    at:
+    - models: [WING]
+      where: Upper left of the console, first of the four buttons under the three knobs.
+  - id: talk-b
+    name: TALK B button
+    at:
+    - models: [WING]
+      where: Upper left of the console, second of the four buttons under the three knobs.
+  - id: dim
+    name: DIM button
+    at:
+    - models: [WING]
+      where: Upper left of the console, third of the four buttons under the three knobs. It is also marked ATTENUATE.
+  - id: mono
+    name: MONO button
+    at:
+    - models: [WING]
+      where: Upper left of the console, last of the four buttons under the three knobs.
+  - id: headphone-jacks
+    name: Headphone jacks
+    at:
+    - models: [WING]
+      where: Two jacks, one below each top corner of the console. Both carry the same signal.
+- title: Channel strip
+  controls:
+  - id: channel-view
+    name: VIEW button (channel strip)
+    at:
+    - models: [WING]
+      where: Right of the main display, at the left end of the CHANNEL PROCESSING knobs.
+  - id: channel-processing
+    name: Channel processing knobs and buttons
+    at:
+    - models: [WING]
+      where: Right of the main display, under the channel strip details. INPUT, FILTER, GATE, COMP, INSERT and MAIN, left to right.
+  - id: channel-eq
+    name: Channel equalizer knobs and EQ button
+    at:
+    - models: [WING]
+      where: Right of the main display, below the CHANNEL PROCESSING row.
+- title: 4-Channel Section
+  controls:
+  - id: gain-48v
+    name: GAIN 48V button
+    at:
+    - models: [WING]
+      where: Upper right corner of the console, top left of the block of eight buttons.
+  - id: four-channel-buttons
+    name: GATE, COMP, FILTER, F1-F3 and PAN MAIN buttons
+    at:
+    - models: [WING]
+      where: Upper right corner of the console, in the same block of eight as GAIN 48V.
+  - id: four-channel-knobs
+    name: 4-Channel Section knobs
+    at:
+    - models: [WING]
+      where: Upper right of the console, the four knobs under the small screen of the 4-Channel Section.
+  - id: four-channel-keys
+    name: 4-Channel Section lower buttons
+    at:
+    - models: [WING]
+      where: Upper right of the console, one unlabelled button under each of the four knobs.
+- title: Fader sections
+  controls:
+  - id: fader-view
+    name: VIEW button (fader sections)
+    at:
+    - models: [WING]
+      where: One for each fader section, at the top of its column of layer buttons, level with the scribble strips.
+  - id: select
+    name: SELECT button
+    at:
+    - models: [WING]
+      where: Top button on each fader strip, under the scribble strip.
+  - id: solo
+    name: SOLO button
+    at:
+    - models: [WING]
+      where: Second button on each fader strip, under SELECT.
+  - id: mute
+    name: MUTE button
+    at:
+    - models: [WING]
+      where: On each fader strip, between the level meter and the fader.
+  - id: strip-meters
+    name: Strip meters
+    at:
+    - models: [WING]
+      where: On each fader strip, between SOLO and MUTE.
+  - id: scribble-strips
+    name: Scribble strips
+    at:
+    - models: [WING]
+      where: The small screens above the SELECT buttons.
+  - id: channel-faders
+    name: Left section faders
+    at:
+    - models: [WING]
+      where: The 12 faders on the left. They usually control the input channels.
+  - id: center-faders
+    name: Center section faders
+    at:
+    - models: [WING]
+      where: The 8 faders in the middle. They usually control buses and DCAs.
+  - id: right-faders
+    name: Right section faders
+    at:
+    - models: [WING]
+      where: The 4 faders on the far right. They usually control mains and matrices.
+  - id: channel-layers
+    name: Channel layer buttons 1-12, 13-24, 25-36 and 37-40 AUX IN
+    at:
+    - models: [WING]
+      where: Left edge, the first four buttons in the column beside the left faders.
+  - id: sof-flip
+    name: SOF FLIP button
+    at:
+    - models: [WING]
+      where: Top button in the column beside the center faders, marked SENDS ON FADERS.
+  - id: dca
+    name: DCA button
+    at:
+    - models: [WING]
+      where: Second button in the column beside the center faders. The column beside the right faders has one too, also second from the top.
+  - id: main-matrix
+    name: MAIN MATRIX button
+    at:
+    - models: [WING]
+      where: Third button in the column beside the center faders. It is the top button in the column beside the right faders.
+  - id: bus-master
+    name: BUS MASTER button
+    at:
+    - models: [WING]
+      where: 'Fifth button in the column beside each fader section: left, center and right.'
+  - id: user-layers
+    name: USER 1 and USER 2 buttons
+    at:
+    - models: [WING]
+      where: In the column beside each fader section, under BUS MASTER.
+  - id: layer-arrows
+    name: Layer arrow buttons
+    at:
+    - models: [WING]
+      where: The bottom two buttons in the column beside each fader section, marked with arrows and a 4.
+- title: Custom Controls
+  controls:
+  - id: custom-view
+    name: VIEW buttons (Custom Controls)
+    at:
+    - models: [WING]
+      where: Left side of the Custom Controls panel, between the center and right faders. The upper one is for the top half, the lower one for the bottom half.
+  - id: custom-knobs
+    name: Custom Controls knobs and buttons
+    at:
+    - models: [WING]
+      where: Top half of the Custom Controls panel, between the center and right faders. Four knobs with eight buttons under them.
+  - id: preset-buttons
+    name: PRESETS UP and DOWN buttons
+    at:
+    - models: [WING]
+      where: Left side of the Custom Controls panel, beside the top eight buttons.
+  - id: mute-groups
+    name: MUTE GROUPS button
+    at:
+    - models: [WING]
+      where: Middle of the Custom Controls panel, in the row that starts with USER. It is fourth in the row.
+  - id: transport
+    name: 2-TRACK TRANSP and MULTI TRANSP buttons
+    at:
+    - models: [WING]
+      where: Middle of the Custom Controls panel, in the row that starts with USER. They are second and third in the row.
+  - id: show-control
+    name: SHOW CNTRL button
+    at:
+    - models: [WING]
+      where: Middle of the Custom Controls panel, last in the row that starts with USER.
+  - id: custom-lower-buttons
+    name: Custom Controls lower buttons
+    at:
+    - models: [WING]
+      where: Bottom of the Custom Controls panel, two rows of four unlabelled buttons under the small screen.
+  - id: daw
+    name: DAW button
+    at:
+    - models: [WING]
+      where: Lower left of the Custom Controls panel, marked REMOTE CONTROL.
+  - id: arrows-wheel
+    name: Arrow buttons and wheel
+    at:
+    - models: [WING]
+      where: Below the Custom Controls panel, left of the right faders.
+- title: Rear panel and connectors
+  controls:
+  - id: mic-inputs
+    name: Mic inputs 1-8
+    at:
+    - models: [WING]
+      where: On the back, the row of eight sockets marked IN. Input 1 is at the right end when you face the back.
+  - id: xlr-outputs
+    name: XLR outputs 1-8
+    at:
+    - models: [WING]
+      where: On the back, the row of eight sockets marked OUT, left of the mic inputs when you face the back.
+  - id: aux-inputs
+    name: AUX inputs 1-8
+    at:
+    - models: [WING]
+      where: On the back, the top row of 1/4 inch jacks.
+  - id: aux-outputs
+    name: AUX outputs 1-8
+    at:
+    - models: [WING]
+      where: On the back, the second row of 1/4 inch jacks. 7 and 8 are marked with headphones.
+  - id: power-switch
+    name: Power switch
+    at:
+    - models: [WING]
+      where: On the back, bottom left corner when you face the back, beside the power socket.
+  - id: network
+    name: Ethernet ports
+    at:
+    - models: [WING]
+      where: On the back, bottom row under CONTROL/AUDIO NETWORK, right of the power switch when you face the back.
+  - id: usb-b
+    name: USB port for a computer
+    at:
+    - models: [WING]
+      where: On the back, bottom row under CONTROL/AUDIO NETWORK, right of the two Ethernet ports when you face the back.
+  - id: aes50
+    name: AES50 ports A, B and C
+    at:
+    - models: [WING]
+      where: On the back, in the middle of the bottom row.
+  - id: stageconnect
+    name: StageConnect port
+    at:
+    - models: [WING]
+      where: On the back, bottom row, right of the AES50 ports when you face the back.
+  - id: aes-ebu
+    name: AES/EBU output and input
+    at:
+    - models: [WING]
+      where: On the back, bottom row, right of the StageConnect port when you face the back.
+  - id: expansion-slot
+    name: Expansion slot (WING-LIVE SD cards)
+    at:
+    - models: [WING]
+      where: On the back, bottom right when you face the back.
+  - id: midi-gpio
+    name: MIDI and GPIO jacks
+    at:
+    - models: [WING]
+      where: On the back, upper left when you face the back, above the power switch.
+  - id: lamp
+    name: Lamp socket
+    at:
+    - models: [WING]
+      where: On the back, top left corner when you face the back.
