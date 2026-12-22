@@ -30,6 +30,7 @@ Official links are in `content/<console>/_index.md`. Download each PDF into its 
 
 - Mirror an existing guide for the console. Numbered steps, one action each, `> [!NOTE]` / `> [!WARNING]` / `> [!TIP]` callouts, names as printed on the console in backticks.
 - Frontmatter: `title`, `draft: true`, `complexity`, `tags`, `keywords`. The allowed values live in `tests/e2e/test_frontmatter.py`; read it instead of guessing. Keep `draft: true` until someone has checked it on hardware.
+- Write only what the reader needs to do the task: steps, warnings, and what must be true first. No jokes, stories, opinions, product trivia or reasons they might want the feature. Name a section after what it does (`Using a Matrix`), not how hard it is (`The Complicated Way`). When reviewing, cut these.
 - Do not invent button names, tabs or menu paths. If the manual doesn't say, either leave the step out or keep it and flag it in step 5.
 
 ## 3. Link the controls
