@@ -4,12 +4,13 @@ draft: true
 complexity: intermediate
 tags: [monitors, output]
 keywords: [cue wedge, listen wedge, fob wedge, solo speaker, monitor out, check monitors, pfl]
+unverified:
+  - "Monitor source and solo options (encoders 6 and 2): unofficial, Sweetwater's guide for firmware 4.0x (seen only as a search summary, the page blocks automated reading), https://www.sweetwater.com/sweetcare/articles/behringer-x32-sound-routing-and-recording/"
+  - "Monitor gain and delay: only source is the 2016 manual (before v4), nothing readable found for v4"
+  - "The manual never uses the term cue wedge. Using the monitor outputs for one is our reading"
 ---
 
 A cue wedge is a small speaker next to the mix position that plays your solo (cue) signal. With it you can hear what a performer hears in their wedge or in-ears, without headphones.
-
-> [!NOTE]
-> The screen steps are written from the older manual. If the v4 firmware screens look different, check the manual.
 
 ## Connecting the Speaker
 
@@ -22,7 +23,7 @@ A cue wedge is a small speaker next to the mix position that plays your solo (cu
 
 1. Press the [`VIEW`](/m32/controls/#view) button in the `MONITOR` section.
 2. Turn [encoder 6](/m32/controls/#encoder-6) to pick what you hear when nothing is soloed, such as `LR PFL`, then press the encoder.
-3. Turn [encoder 1](/m32/controls/#encoder-1) to set the monitor gain.
+3. Turn the encoder under the monitor gain to set it.
 4. Set the speaker's volume with the [`MONITOR LEVEL`](/m32/controls/#monitor-level) knob on the top panel.
 
 ## Hearing a Monitor Mix
@@ -35,12 +36,12 @@ A cue wedge is a small speaker next to the mix position that plays your solo (cu
 
 ## Lining It Up with the Mains
 
-1. On the same `MONITOR` `VIEW` screen, turn [encoder 3](/m32/controls/#encoder-3) to set a delay. The screen shows feet, meters and milliseconds.
-2. Press [encoder 3](/m32/controls/#encoder-3) to turn the delay on.
+1. On the same `MONITOR` `VIEW` screen, turn the encoder under the delay setting. The screen shows feet, meters and milliseconds.
+2. Press the same encoder to turn the delay on.
 
 > [!TIP]
 > The delay lines the speaker up with the sound that has to travel from the stage to you.
 
 ## Using It for Channels
 
-Turn on `Solo Follows Select` ([encoder 2](/m32/controls/#encoder-2)) to hear any channel you select, which is good for EQ and compression. See [Using Solo and Headphones](/m32/using-solo-and-headphones/) for the other solo options.
+Turn [encoder 2](/m32/controls/#encoder-2) to `Solo Follows Select` and press it to turn it on. Solo a channel first, then you hear any channel you select, which is good for EQ and compression. See [Using Solo and Headphones](/m32/using-solo-and-headphones/) for the other solo options.
