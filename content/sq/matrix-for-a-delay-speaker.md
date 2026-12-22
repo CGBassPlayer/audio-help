@@ -5,7 +5,7 @@ complexity: advanced
 tags: [output, routing]
 keywords: [delay tower, fill, zone, time alignment, subwoofer]
 unverified:
-  - "Which fader layer or Mix key holds the matrix strips is not stated; the guide points to Strip Assign instead"
+  - "Default matrix strips (last 3 faders on layer C): seen on one console, model not recorded. The manual does not give the default layout, and the SQ5, SQ6 and SQ7 have different fader counts"
 validated_against: "1.6.0"
 ---
 
@@ -25,7 +25,7 @@ Speakers closer to the audience need a delay so their sound lines up with the ma
 You can also select the mix, then hold [`CH to All Mix`](/sq/controls/#ch-to-all-mix) to see its matrix sends on the faders.
 
 > [!NOTE]
-> If you can't find the matrix on a fader strip, assign it in `Setup`, then `Surface`, then `Strip Assign`. Drag the matrix from the top row onto a fader strip.
+> With the default layout, the matrices are the last 3 faders on layer [`C`](/sq/controls/#layers). All 6 layers can be customized, so yours may be somewhere else. To put a matrix on a fader, go to [`Setup`](/sq/controls/#setup), then `Surface`, then `Strip Assign`, and drag it from the top row onto a fader strip.
 
 ## Sending the Matrix to an Output
 
@@ -42,4 +42,4 @@ You can also select the mix, then hold [`CH to All Mix`](/sq/controls/#ch-to-all
 4. Make sure the delay's `In` button is on.
 
 > [!NOTE]
-> The delay goes up to 682 ms. You can change the units (ms, meters, feet) in `Setup`, then `Surface`, then `Surface Prefs`. Sound travels about 1 foot per millisecond, so that is a rough start. Fine tune it by ear.
+> The delay goes up to 682 ms. You can change the units (ms, meters, feet) in [`Setup`](/sq/controls/#setup), then `Surface`, then `Surface Prefs`. Sound travels about 1 foot per millisecond, so that is a rough start. Fine tune it by ear.
