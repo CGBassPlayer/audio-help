@@ -2,6 +2,7 @@
 title: "Allen & Heath SQ5 / SQ6 / SQ7"
 menuTitle: "SQ5/SQ6/SQ7"
 weight: 2
+photo: /img/sq/sq5-top.png
 ---
 
 - [SQ5 Official Quick Start Guide](https://www.allen-heath.com/content/uploads/2023/05/SQ5_AP11089_Introduction_issue2.pdf)

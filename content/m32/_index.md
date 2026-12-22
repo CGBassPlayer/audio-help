@@ -2,6 +2,7 @@
 title: "Behringer X32 / Midas M32"
 menuTitle: "X32 / M32"
 weight: 1
+photo: /img/x32/x32-top.png
 aliases: ["/x32/"]
 ---
 
