@@ -18,7 +18,7 @@ There are two ways to feed in-ear monitors. A wireless transmitter takes a mix f
 
 1. Plug the transmitter into an [XLR output](/m32/controls/#xlr-outputs) you are not already using.
 2. Press the [`ROUTING`](/m32/controls/#routing) button.
-3. Press the [right arrow](/m32/controls/#page-arrows) until the `OUTPUT` tab is displayed.
+3. Press the [right arrow](/m32/controls/#page-arrows) until the `OUT` tab is displayed.
 4. Use [encoder 1](/m32/controls/#encoder-1) to change to the output the transmitter is plugged into.
 5. Turn [encoder 3](/m32/controls/#encoder-3) to the MixBus category.
 6. Turn [encoder 4](/m32/controls/#encoder-4) to the MixBus for this performer, then press it to confirm.

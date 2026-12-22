@@ -7,7 +7,6 @@ tags: [output, routing]
 keywords: [delay tower, fill, zone, time alignment, subwoofer]
 unverified:
   - "Feeding the Matrix, all steps: from the M32 LIVE manual (2018) and X32 manual, both before v4"
-  - "Setting the Delay step 3: encoder 6 sets the delay (confirmed on a console), but pressing it to turn the delay on is from manuals older than v4"
   - "EQ and Dynamics: from the M32 LIVE manual (2018) and X32 manual, both before v4"
 ---
 
@@ -25,14 +24,14 @@ To send Main LR instead, press [`SELECT`](/m32/controls/#select) above the [main
 
 ## Sending the Matrix to an Output
 
-1. Press [`ROUTING`](/m32/controls/#routing), then press the [right arrow](/m32/controls/#page-arrows) until the `OUTPUT` tab is displayed.
+1. Press [`ROUTING`](/m32/controls/#routing), then press the [right arrow](/m32/controls/#page-arrows) until the `OUT` tab is displayed.
 2. Turn [encoder 1](/m32/controls/#encoder-1) to pick the physical output.
 3. Turn [encoder 3](/m32/controls/#encoder-3) to the matrix category.
 4. Turn [encoder 4](/m32/controls/#encoder-4) to pick the matrix, then press it to make the connection.
 
 ## Setting the Delay
 
-1. On the `OUTPUT` tab, turn [encoder 1](/m32/controls/#encoder-1) to the output the matrix is feeding.
+1. On the `OUT` tab, turn [encoder 1](/m32/controls/#encoder-1) to the output the matrix is feeding.
 2. Turn [encoder 6](/m32/controls/#encoder-6) to set the delay. The screen shows milliseconds, meters and feet.
 3. Press [encoder 6](/m32/controls/#encoder-6) to turn the delay on.
 

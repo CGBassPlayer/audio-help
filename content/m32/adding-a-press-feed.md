@@ -4,8 +4,6 @@ aliases: ["/x32/adding-a-press-feed/"]
 complexity: advanced
 tags: [output, routing]
 keywords: [media feed, press box, camera, line out, post fader]
-unverified:
-  - "Aux Outputs steps 4 to 6: encoders 3 and 4 were confirmed on a console for the OUTPUT tab. For AUX OUT they match the M32 LIVE manual (2018, before v4)"
 ---
 
 > [!NOTE]
@@ -23,7 +21,7 @@ Use this if you don't have time to build a separate mix. See [Adding Another Out
 ### XLR Output
 
 1. Press the [`ROUTING`](/m32/controls/#routing) button next to the screen.
-2. Press the [right arrow](/m32/controls/#page-arrows) until the `OUTPUT` tab is displayed.
+2. Press the [right arrow](/m32/controls/#page-arrows) until the `OUT` tab is displayed.
 3. Use [encoder 1](/m32/controls/#encoder-1) to change to an output you are not already using.
 4. Turn [encoder 3](/m32/controls/#encoder-3) to the MixBus category.
 5. Turn [encoder 4](/m32/controls/#encoder-4) to select your MixBus, then press it to confirm.
@@ -33,7 +31,7 @@ Use this if you don't have time to build a separate mix. See [Adding Another Out
 ### 1/4" Aux Outputs
 
 1. Press the [`ROUTING`](/m32/controls/#routing) Button
-2. Press the [right arrow](/m32/controls/#page-arrows) button until you are on `AUX OUT`. It will be on the second set of tabs
+2. Press the [right arrow](/m32/controls/#page-arrows) button until you are on `AUX`. It will be on the second set of tabs
 3. Use [encoder 1](/m32/controls/#encoder-1) to select your Aux output
 4. Turn [encoder 3](/m32/controls/#encoder-3) to the MixBus category.
 5. Turn [encoder 4](/m32/controls/#encoder-4) to your MixBus for the press feed.

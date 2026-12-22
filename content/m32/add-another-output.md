@@ -15,17 +15,18 @@ keywords: [line out, camera feed, extra output, video]
 > This output has no volume control of its own. Use a matrix if you need one.
 
 1. Press the [`ROUTING`](/m32/controls/#routing) button next to the screen.
-2. Press the [right arrow](/m32/controls/#page-arrows) until the `OUTPUT` tab is displayed.
+2. Press the [right arrow](/m32/controls/#page-arrows) until the `OUT` tab is displayed.
 3. Use the [leftmost encoder](/m32/controls/#encoder-1) to change to an output you are not already using.
 4. Turn [encoder 3](/m32/controls/#encoder-3) to the main mix category.
-5. Turn [encoder 4](/m32/controls/#encoder-4) to select `MAIN L/R`, then press it to confirm.
+5. Turn [encoder 4](/m32/controls/#encoder-4) to `Main L` or `Main R`, then press it to confirm.
+6. Each output carries one side only. For stereo, repeat steps 3-5 on a second output for the other side.
 
 ## Using a Matrix
 
 This gives the output its own volume control.
 
 1. Press the [`ROUTING`](/m32/controls/#routing) button next to the screen.
-2. Press the [right arrow](/m32/controls/#page-arrows) until the `OUTPUT` tab is displayed.
+2. Press the [right arrow](/m32/controls/#page-arrows) until the `OUT` tab is displayed.
 3. Use the [leftmost encoder](/m32/controls/#encoder-1) to change to an output you are not already using.
 4. Turn [encoder 3](/m32/controls/#encoder-3) to the matrix category.
 5. Turn [encoder 4](/m32/controls/#encoder-4) to select your matrix, then press it to confirm.
