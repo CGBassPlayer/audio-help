@@ -6,7 +6,7 @@ complexity: intermediate
 tags: [monitors, output]
 keywords: [iem, in ears, in-ear, wireless pack, ultranet, p16, personal mixer, transmitter]
 unverified:
-  - "Wireless Transmitter steps 6 and 7, tap point per MixBus pair: from the M32 LIVE manual (2018) and X32 manual, both before v4"
+  - "Wireless Transmitter steps 7 and 8, tap point per MixBus pair: from the M32 LIVE manual (2018) and X32 manual, both before v4"
   - "Linking a pair of MixBuses for a stereo mix: not covered in any manual found"
   - "Personal Mixer steps 2 to 6: from the M32 LIVE manual (2018) and X32 manual, both before v4. The v4.00 notes say the routing tabs were reorganized"
   - "From a Stage Box, all steps: from the X32 manual (before v4)"
@@ -20,12 +20,13 @@ There are two ways to feed in-ear monitors. A wireless transmitter takes a mix f
 2. Press the [`ROUTING`](/m32/controls/#routing) button.
 3. Press the [right arrow](/m32/controls/#page-arrows) until the `OUTPUT` tab is displayed.
 4. Use [encoder 1](/m32/controls/#encoder-1) to change to the output the transmitter is plugged into.
-5. Use the [third encoder](/m32/controls/#encoder-3) to select the MixBus for this performer, then press the encoder to confirm.
-6. Select any input channel, press the [`VIEW`](/m32/controls/#bus-send-view) button in the `BUS SENDS` section, then press the [down arrow](/m32/controls/#layer-arrows).
-7. Set the tap point for the MixBus pair to `Pre Fader`.
-8. Repeat steps 6 and 7 for every channel that will be in the mix.
-9. Turn the MixBus fader up to 0dB.
-10. Build the mix with [`Sends on Faders`](/m32/controls/#sends-on-faders). See [Sending a Channel to a Monitor Mix](/m32/channel-to-monitor-mix/).
+5. Turn [encoder 3](/m32/controls/#encoder-3) to the MixBus category.
+6. Turn [encoder 4](/m32/controls/#encoder-4) to the MixBus for this performer, then press it to confirm.
+7. Select any input channel, press the [`VIEW`](/m32/controls/#bus-send-view) button in the `BUS SENDS` section, then press the [down arrow](/m32/controls/#layer-arrows).
+8. Set the tap point for the MixBus pair to `Pre Fader`.
+9. Repeat steps 7 and 8 for every channel that will be in the mix.
+10. Turn the MixBus fader up to 0dB.
+11. Build the mix with [`Sends on Faders`](/m32/controls/#sends-on-faders). See [Sending a Channel to a Monitor Mix](/m32/channel-to-monitor-mix/).
 
 > [!WARNING]
 > The tap point is shared by each pair of MixBuses (1/2, 3/4, etc.). Do not use a pair that you set to `Post Fader` for something like a press feed.
