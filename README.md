@@ -1,7 +1,7 @@
 # Audio Help
 
-Static site containing basic walkthroughes on how to do specific things on various audio consoles. Currently only for
-x32/M32 consoles with work started to expand.
+Static site containing basic walkthroughes on how to do specific things on various audio consoles. Currently covers
+the Behringer X32/Midas M32, the Allen & Heath SQ and the Behringer WING, with more to come.
 
 This project uses [Hugo](https://gohugo.io/) to generate a static site, styled with Tailwind v4. It uses its own
 layouts, no third-party theme. The only JavaScript is the small inline script for the light/dark button; the site follows
