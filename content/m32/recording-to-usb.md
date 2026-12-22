@@ -1,6 +1,5 @@
 ---
 title: Recording a Stereo Mix to USB
-aliases: ["/x32/recording-to-usb/"]
 complexity: intermediate
 tags: [recording]
 keywords: [record show, usb stick, flash drive, thumb drive, x-live, capture, record main mix]

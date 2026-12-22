@@ -1,7 +1,6 @@
 ---
 title: Updating the Firmware
 draft: true
-aliases: ["/x32/updating-firmware/"]
 complexity: intermediate
 tags: [setup]
 keywords: [upgrade, new version, usb stick, console won't boot]

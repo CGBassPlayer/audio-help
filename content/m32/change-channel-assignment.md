@@ -1,6 +1,5 @@
 ---
 title: Changing a Channel Assignment
-aliases: ["/x32/change-channel-assignment/"]
 complexity: intermediate
 tags: [input, routing]
 keywords: [wrong input, channel source, patch, move channel]

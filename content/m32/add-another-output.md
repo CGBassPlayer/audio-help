@@ -1,6 +1,5 @@
 ---
 title: Adding Another Output Controlled by Main LR
-aliases: ["/x32/add-another-output/"]
 complexity: intermediate
 tags: [output, routing]
 keywords: [line out, camera feed, extra output, video]

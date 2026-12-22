@@ -1,6 +1,5 @@
 ---
 title: Setting Up a DCA Group
-aliases: ["/x32/setting-up-a-dca-group/"]
 complexity: intermediate
 tags: [groups]
 keywords: [vca, one fader, control several channels, turn down the band, spill]

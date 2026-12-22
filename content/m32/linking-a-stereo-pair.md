@@ -1,6 +1,5 @@
 ---
 title: Linking a Stereo Pair
-aliases: ["/x32/linking-a-stereo-pair/"]
 complexity: beginner
 tags: [input, setup]
 keywords: [stereo link, left right, link channels, unlink, keyboard, stereo input]

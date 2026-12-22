@@ -1,6 +1,5 @@
 ---
 title: Adding a Press Feed
-aliases: ["/x32/adding-a-press-feed/"]
 complexity: advanced
 tags: [output, routing]
 keywords: [media feed, press box, camera, line out, post fader]
