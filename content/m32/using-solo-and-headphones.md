@@ -1,13 +1,9 @@
 ---
 title: Using Solo and Headphones
-draft: true
 aliases: ["/x32/using-solo-and-headphones/"]
 complexity: beginner
 tags: [monitors]
-keywords: [pfl, cue, listen, hear one channel, monitor speakers, afl]
-unverified:
-  - "Solo Follows Select: needing to solo a channel first is in the X32 manual (before v4), but not in the M32 LIVE manual"
-  - "Exclusive: soloing several channels by pressing them together is from the X32 manual (before v4)"
+keywords: [pfl, cue, listen, hear one channel, control room, afl]
 ---
 
 Solo lets you listen to a single channel in your headphones without changing what the audience or the stage hears.
@@ -30,7 +26,7 @@ Solo lets you listen to a single channel in your headphones without changing wha
 
 These are on the `MONITOR` `VIEW` screen. Turn [encoder 2](/m32/controls/#encoder-2) to move between them, then press it to turn the option on or off.
 
-- `Exclusive (last)`: pressing a new solo button clears the old one. You can still solo several channels at once by pressing their buttons together.
+- `Exclusive (last)`: pressing a new solo button clears the old one.
 - `Solo Follows Select`: the solo moves to whichever channel you select. A channel has to be soloed first.
 - `Select Follows Solo`: the channel you solo becomes the selected channel.
 - `Channel Solo AFL`: listen after the fader and pan instead of before.

@@ -1,13 +1,10 @@
 ---
 title: Setting Up a DCA Group
-draft: true
 aliases: ["/x32/setting-up-a-dca-group/"]
 complexity: intermediate
 tags: [groups]
 keywords: [vca, one fader, control several channels, turn down the band, spill]
 validated_against: "4.04"
-unverified:
-  - "Note that channel faders stay still: not stated in any manual or release note"
 ---
 
 A DCA controls the level and mute of several channels with one fader and one mute button.

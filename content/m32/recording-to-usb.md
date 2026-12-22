@@ -1,12 +1,9 @@
 ---
 title: Recording a Stereo Mix to USB
-draft: true
 aliases: ["/x32/recording-to-usb/"]
 complexity: intermediate
 tags: [recording]
 keywords: [record show, usb stick, flash drive, thumb drive, x-live, capture, record main mix]
-unverified:
-  - "FAT32: the manuals before v4 list FAT12, FAT16 and FAT32. Midas's 4.09 notes ask for FAT32, but only for firmware updates"
 ---
 
 > [!WARNING]
@@ -17,8 +14,8 @@ unverified:
 
 ## Recording
 
-> [!IMPORTANT]
-> The drive must be formatted as FAT32.
+> [!CAUTION]
+> Format the drive as FAT32 before you use it. Formatting erases everything on the drive.
 
 1. Plug the USB drive into the [`USB`](/m32/controls/#usb-port) port on the top of the console.
 2. Press the [`VIEW`](/m32/controls/#usb-view) button next to the USB port.

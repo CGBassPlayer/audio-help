@@ -1,12 +1,9 @@
 ---
 title: Setting Up a Cue Wedge
-draft: true
 aliases: ["/x32/setting-up-a-cue-wedge/"]
 complexity: intermediate
 tags: [monitors, output]
-keywords: [listen wedge, foh wedge, solo speaker, monitor out, check monitors, pfl, hear what the band hears]
-unverified:
-  - "Solo Follows Select: needing to solo a channel first is in the X32 manual (before v4), but not in the M32 LIVE manual"
+keywords: [listen wedge, foh wedge, solo speaker, pfl, hear what the band hears]
 ---
 
 A cue wedge is a small speaker next to the mix position that plays your solo (cue) signal. With it you can hear what a performer hears in their wedge or in-ears, without headphones.

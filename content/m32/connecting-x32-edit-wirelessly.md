@@ -6,7 +6,6 @@ complexity: intermediate
 tags: [setup]
 keywords: [wifi, laptop, ipad, remote, app, network, x32 mix, router]
 unverified:
-  - "Checking the Network Settings: the DHCP setting is not named in the manuals, which describe typing in an IP address"
   - "Connecting the App: the manuals have you type the console's IP address. Picking it from a list is not covered"
   - "Phone or tablet note: the manuals only cover X32-Mix on an iPad"
 ---
@@ -20,10 +19,10 @@ unverified:
 
 1. Press the [`SETUP`](/m32/controls/#setup) button next to the screen.
 2. On the screen, navigate to the `NETWORK` tab.
-3. Check that DHCP is on. If it is off, turn it on.
+3. If DHCP is off, press [encoder 1](/m32/controls/#encoder-1) to turn it on.
 
 > [!NOTE]
-> If you do not use DHCP, set an IP address on the same network as your router and your computer.
+> If you do not use DHCP, set an IP address on the same network as your router and your computer. Turn [encoder 1](/m32/controls/#encoder-1) to pick the address, subnet mask or gateway, then turn encoders [2](/m32/controls/#encoder-2) to [5](/m32/controls/#encoder-5) to set the numbers.
 
 ## Connecting the App
 
