@@ -5,8 +5,10 @@ complexity: intermediate
 tags: [monitors, output]
 keywords: [iem, in ears, in-ear, wireless pack, me-1, me-500, personal mixer, transmitter]
 unverified:
-  - "The ME tab on the I/O screen is not named in the manual text; only ME patching being applied to dSnake ports is"
   - "Pre Fade key toggling all sends from the mix strip is from the sends section; the resulting state is not shown"
+  - "Restart warning after Apply: not in the 1.6.0 manual"
+  - "Tie line tip: the ME tab was confirmed under Outputs, not checked under Tie Lines"
+validated_against: "1.6.0"
 ---
 
 There are two ways to feed in-ear monitors. A wireless transmitter takes a mix from a console output, and an A&H ME personal mixer lets each performer build their own mix.
@@ -38,9 +40,10 @@ See [Sending a Channel to a Monitor Mix](/sq/channel-to-monitor-mix/) for buildi
 ME-1 and ME-U units take 40 channels, and ME-500 units take 16. Each performer mixes their own levels.
 
 1. Plug the ME unit into the [`SLink` port](/sq/controls/#slink), or into the monitor or expander port of an AR2412 or AB168.
-2. Press the [`I/O`](/sq/controls/#io) screen key and touch the `ME` tab.
-3. Touch `Patch`.
-4. Touch the blocks to patch the channels or mixes you want to send.
+2. Press the [`I/O`](/sq/controls/#io) screen key and touch `Outputs`.
+3. Touch `Direct Outs` to send channels, or `Mix Outs` to send mixes.
+4. Touch the `ME` tab. It only shows up for outputs.
+5. Touch `Patch`, then touch the blocks to patch what you want to send.
 
 > [!NOTE]
 > An ME-500 automatically assigns the first 16 sources it receives to its 16 keys. Patch stereo sources to odd and even channel pairs. Set them to stereo in `Mixer Config` first.
