@@ -17,10 +17,10 @@
   <p>No guides yet.</p>
   {{ end }}
   {{ range where .Pages "Layout" "controls" }}
-  <p class="mt-6"><a class="inline-flex min-h-11 items-center font-semibold" href="{{ .RelPermalink }}">{{ .Title }}</a></p>
+  <p class="mt-6"><a class="inline-flex min-h-11 items-center gap-2 font-semibold" href="{{ .RelPermalink }}">{{ .Title }}{{ partial "chevron.html" "" }}</a></p>
   {{ end }}
-  <details class="mt-2">
-    <summary class="flex min-h-11 cursor-pointer items-center font-semibold">Manuals &amp; console photos</summary>
+  <details class="group mt-2">
+    <summary class="flex min-h-11 cursor-pointer items-center gap-2 font-semibold text-accent [&::-webkit-details-marker]:hidden">Manuals &amp; console photos{{ partial "chevron.html" "rotate-90 group-open:-rotate-90" }}</summary>
     <div class="prose">{{ .Content }}</div>
   </details>
 {{ end }}

@@ -70,6 +70,20 @@ def test_manual_photos_load_and_fit(page, section):
         assert img.evaluate("e => e.naturalWidth > 0 && e.getBoundingClientRect().right <= innerWidth")
 
 
+@pytest.mark.parametrize("scheme", ["light", "dark"])
+def test_manuals_dropdown_matches_the_controls_link(page, scheme):
+    page.emulate_media(color_scheme=scheme)
+    page.goto("/m32/")
+    summary = page.locator("summary")
+    color = page.get_by_role("link", name="Find a Control").evaluate("e => getComputedStyle(e).color")
+    expect(summary).to_have_css("color", color)
+    arrow = summary.locator("svg")
+    expect(arrow).to_be_visible()
+    expect(arrow).to_have_css("rotate", "90deg")
+    summary.click()
+    expect(arrow).to_have_css("rotate", "-90deg")
+
+
 def test_footer_and_about(page):
     page.goto("/")
     footer = page.locator("footer")
