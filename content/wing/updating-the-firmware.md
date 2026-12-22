@@ -4,6 +4,7 @@ draft: true
 complexity: intermediate
 tags: [setup]
 keywords: [update, upgrade, version, usb stick, wing os]
+validated_against: "3.1"
 ---
 
 Download the firmware file for your console model (WING, WING Compact or WING Rack) from the product page on behringer.com.

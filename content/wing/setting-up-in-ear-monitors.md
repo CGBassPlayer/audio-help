@@ -4,6 +4,7 @@ draft: true
 complexity: advanced
 tags: [monitors, output]
 keywords: [iem, in ears, ears, personal mix, stereo mix, wing q, wireless pack, mix for singer]
+validated_against: "3.1"
 unverified:
   - "Sending the mix steps 3 and 4: left and right shown as separate items is taken from the manual's screenshot of the MONITOR group, not a bus"
   - "Protecting ears: the manual lists Speaker Manager as an effect for in-ear systems, but does not say which slots it fits in or promise that its limiter is a hard ceiling"

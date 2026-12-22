@@ -4,6 +4,7 @@ draft: true
 complexity: intermediate
 tags: [groups]
 keywords: [mute several channels, mute drums, mute all, scene change]
+validated_against: "3.1"
 unverified:
   - "Using a mute group step 2: that the small screen labels each mute group button is inferred from the panel photo"
 ---

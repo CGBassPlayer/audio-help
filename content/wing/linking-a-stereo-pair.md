@@ -4,6 +4,7 @@ draft: true
 complexity: intermediate
 tags: [input, routing]
 keywords: [link channels, stereo pair, keyboard, playback laptop, mid side, mono to stereo]
+validated_against: "3.1"
 unverified:
   - "Making a stereo Source step 3: the manual describes dragging to select several Sources, but does not spell out the selection used for grouping a pair"
   - "Lock icon: the manual says it must be green to edit, but not how to change it. The two lock buttons are from a screenshot"

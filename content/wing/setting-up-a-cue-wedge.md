@@ -4,6 +4,7 @@ draft: true
 complexity: advanced
 tags: [monitors, output]
 keywords: [cue, listen wedge, engineer monitor, hear stage mix, solo, pfl, check monitor mix]
+validated_against: "3.1"
 unverified:
   - "The whole approach: the manual describes the SPEAKERS monitor path but never mentions a cue wedge. Using it for one is our reading"
 ---

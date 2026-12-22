@@ -4,6 +4,7 @@ draft: true
 complexity: beginner
 tags: [customization]
 keywords: [label, name, scribble strip, color, icon, rename input]
+validated_against: "3.1"
 unverified:
   - "Renaming step 4: the manual does not describe the keyboard or how to confirm the name"
 ---

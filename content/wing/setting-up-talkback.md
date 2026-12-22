@@ -4,6 +4,7 @@ draft: true
 complexity: intermediate
 tags: [monitors, setup]
 keywords: [talk to band, talk to stage, god mic, intercom, talk a, talk b]
+validated_against: "3.1"
 ---
 
 Talkback lets you speak to people through the console's outputs, such as the performers through their monitors. The WING has two talkback paths, `TALK A` and `TALK B`, each with its own destinations.

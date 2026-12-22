@@ -4,6 +4,7 @@ draft: true
 complexity: beginner
 tags: [input]
 keywords: [too quiet, too loud, clipping, distortion, phantom power, 48v, preamp, trim, no sound]
+validated_against: "3.1"
 unverified:
   - "4-Channel Section: the manual says it controls a selected bank of four channels, but not how to choose the bank"
   - "Touch screen step 4: the GAIN knob on the HOME screen only shows in the product photo. The manual's screenshot has a USB Source and shows TRIM only"

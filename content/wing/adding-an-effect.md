@@ -4,6 +4,7 @@ draft: true
 complexity: advanced
 tags: [routing]
 keywords: [effect, fx, reverb, delay, bus send, insert, vocal reverb]
+validated_against: "3.1"
 ---
 
 Reverbs and delays are usually used through a bus send. The channels send some of their signal to a bus, and the effect sits on that bus.

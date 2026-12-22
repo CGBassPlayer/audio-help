@@ -4,6 +4,7 @@ draft: true
 complexity: beginner
 tags: [monitors, routing]
 keywords: [can't hear myself, wedge, in ears, iem, sends on faders, sof flip]
+validated_against: "3.1"
 ---
 
 A monitor mix on the WING is a bus. Use Sends on Faders to turn the channel faders into send levels for that bus.

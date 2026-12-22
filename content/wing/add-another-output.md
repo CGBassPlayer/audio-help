@@ -4,6 +4,7 @@ draft: true
 complexity: intermediate
 tags: [output, routing]
 keywords: [line out, press feed, camera feed, extra output, video, matrix, mult box]
+validated_against: "3.1"
 unverified:
   - "Simple way steps 5 and 6: left and right shown as separate items is taken from the manual's screenshot of the MONITOR group, not a Main bus"
   - "Mono feed: the manual says a User Signal can be a sum of left and right, but we have not written out the steps to set one up"

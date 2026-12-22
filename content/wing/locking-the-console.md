@@ -3,6 +3,7 @@ title: Locking the Console
 complexity: beginner
 tags: [setup]
 keywords: [lock board, unlock, frozen, blank screen, faders not working]
+validated_against: "3.1"
 unverified:
   - "Locking and unlocking: the manual does not say how long to hold the button"
   - "Forgotten combination: the manual only says to restart the console manually. Using the power switch is our reading of that"

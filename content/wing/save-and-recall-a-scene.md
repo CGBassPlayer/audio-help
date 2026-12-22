@@ -4,6 +4,7 @@ draft: true
 complexity: beginner
 tags: [setup]
 keywords: [snapshot, preset, load show, save settings]
+validated_against: "3.1"
 unverified:
   - "Saving step 2: the manual does not say how the new snapshot gets its name"
 ---

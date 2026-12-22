@@ -4,6 +4,7 @@ draft: true
 complexity: intermediate
 tags: [recording]
 keywords: [record show, flash drive, stereo mix, capture, usb recorder, 4 track]
+validated_against: "3.1"
 unverified:
   - "Choosing what to record steps 5 and 6: left and right shown as separate items is taken from the manual's screenshot of the MONITOR group, not a Main bus"
   - "Recording step 2: the 2-CH, 4-CH, 16 bit and 24 bit buttons are only named in a screenshot"
