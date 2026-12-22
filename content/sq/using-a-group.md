@@ -5,6 +5,8 @@ draft: true
 complexity: advanced
 tags: [groups, routing]
 keywords: [subgroup, submix, bus, drum bus, group fader]
+unverified:
+  - "Restart warning after Apply in Bus Config: not in the 1.6.0 manual. Changing mono/stereo was confirmed on a console not to cut the audio, but changing the number of groups was not checked"
 ---
 
 A group lets you process and control several inputs together.

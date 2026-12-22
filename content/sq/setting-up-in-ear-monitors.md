@@ -6,7 +6,6 @@ tags: [monitors, output]
 keywords: [iem, in ears, in-ear, wireless pack, me-1, me-500, personal mixer, transmitter]
 unverified:
   - "Pre Fade key toggling all sends from the mix strip is from the sends section; the resulting state is not shown"
-  - "Restart warning after Apply: not in the 1.6.0 manual"
 validated_against: "1.6.0"
 ---
 
@@ -19,10 +18,6 @@ An aux mix feeds the transmitter. Most in-ears are stereo, so make the aux stere
 1. Press the [`Setup`](/sq/controls/#setup) screen key and touch the `Mixer Config` tab.
 2. Touch `Mix Stereo`.
 3. Touch the `Mono/Stereo` button for the aux so it is stereo, then touch `Apply`.
-
-> [!WARNING]
-> Applying this change restarts the console's core and interrupts audio. Do not do this during a show.
-
 4. Press the [`Mix` key](/sq/controls/#mix-keys) for the aux. The faders now show each channel's send to it.
 5. Hold the [`Pre Fade`](/sq/controls/#pre-fade) key and press the [`Sel`](/sq/controls/#sel) key of the aux's master strip to change all the sends to pre fade.
 6. Raise each channel in the mix and set the aux master to 0 dB.

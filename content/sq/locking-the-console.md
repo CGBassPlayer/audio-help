@@ -4,8 +4,6 @@ draft: true
 complexity: beginner
 tags: [setup]
 keywords: [lock, password, users, walk away]
-unverified:
-  - "Unlocking step 2: the manual says the user's password is used when locking, but not that it is asked for after the unlock button. Step 1 was confirmed on a console with no password set"
 validated_against: "1.6.0"
 ---
 
