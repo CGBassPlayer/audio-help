@@ -1,6 +1,5 @@
 ---
 title: Renaming and Color-Coding a Channel
-aliases: ["/x32/renaming-a-channel/"]
 complexity: beginner
 tags: [customization]
 keywords: [label, scribble strip, colour, change name, icon]

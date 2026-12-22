@@ -1,7 +1,6 @@
 ---
 title: Setting Up a Matrix for a Delay Speaker
 draft: true
-aliases: ["/x32/matrix-for-a-delay-speaker/"]
 complexity: advanced
 tags: [output, routing]
 keywords: [delay tower, fill, zone, time alignment, subwoofer]

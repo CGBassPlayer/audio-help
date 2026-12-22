@@ -8,16 +8,11 @@
   {{ $lines = $lines | append "\n## Manuals & console photos\n" (printf "%s\n" (trim .RawContent "\n")) }}
   {{ $text := delimit $lines "\n" }}
   {{ $url = (resources.FromString (printf "%s.md" .Section) $text).RelPermalink }}
+  {{/* Hugo aliases only redirect HTML, so each alias gets a Markdown copy. */}}
   {{ range .Aliases }}{{ $_ := (resources.FromString (printf "%s.md" (strings.Trim . "/")) $text).RelPermalink }}{{ end }}
 {{ else }}
   {{ with .OutputFormats.Get "markdown" }}
     {{ $url = .RelPermalink }}
-    {{/* Hugo aliases only redirect HTML, so old Markdown addresses get a copy. Matches all.markdown.md. */}}
-    {{ range $.Aliases }}
-      {{ $text := printf "# %s\n\n%s\n" $.Title (trim $.RawContent "\n") }}
-      {{ if eq $.Layout "controls" }}{{ $text = partial "controls-markdown.html" $ }}{{ end }}
-      {{ $_ := (resources.FromString (printf "%s.md" (strings.Trim . "/")) $text).RelPermalink }}
-    {{ end }}
   {{ end }}
 {{ end }}
 {{ return $url }}

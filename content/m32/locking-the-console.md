@@ -1,6 +1,5 @@
 ---
 title: Locking the Console
-aliases: ["/x32/locking-the-console/"]
 complexity: beginner
 tags: [setup]
 keywords: [lock board, unlock, frozen, blank screen, faders not working]

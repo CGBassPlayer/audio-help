@@ -1,7 +1,6 @@
 ---
 title: Creating a Subgroup
 draft: true
-aliases: ["/x32/creating-a-subgroup/"]
 complexity: advanced
 tags: [groups, routing]
 keywords: [submix, bus, drum bus, group fader, group compression, drums together]

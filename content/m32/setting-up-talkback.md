@@ -1,6 +1,5 @@
 ---
 title: Setting Up Talkback
-aliases: ["/x32/setting-up-talkback/"]
 complexity: intermediate
 tags: [monitors, setup]
 keywords: [talk to band, talk to stage, god mic, intercom, comms, announce]

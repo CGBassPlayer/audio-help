@@ -1,7 +1,6 @@
 ---
 title: Adding Reverb or Another Effect
 draft: true
-aliases: ["/x32/adding-an-effect/"]
 complexity: intermediate
 tags: [routing]
 keywords: [reverb, delay, echo, fx, effects, vocal effect, send]

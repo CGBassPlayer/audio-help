@@ -1,7 +1,6 @@
 ---
 title: Setting Up In-Ear Monitors
 draft: true
-aliases: ["/x32/setting-up-in-ear-monitors/"]
 complexity: intermediate
 tags: [monitors, output]
 keywords: [iem, in ears, in-ear, wireless pack, ultranet, p16, personal mixer, transmitter]

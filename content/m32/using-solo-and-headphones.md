@@ -1,6 +1,5 @@
 ---
 title: Using Solo and Headphones
-aliases: ["/x32/using-solo-and-headphones/"]
 complexity: beginner
 tags: [monitors]
 keywords: [pfl, cue, listen, hear one channel, control room, afl]
