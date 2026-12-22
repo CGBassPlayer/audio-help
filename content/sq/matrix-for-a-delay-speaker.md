@@ -4,8 +4,6 @@ draft: true
 complexity: advanced
 tags: [output, routing]
 keywords: [delay tower, fill, zone, time alignment, subwoofer]
-unverified:
-  - "Default matrix strips (last 3 faders on layer C): seen on one console, model not recorded. The manual does not give the default layout, and the SQ5, SQ6 and SQ7 have different fader counts"
 validated_against: "1.6.0"
 ---
 
@@ -25,7 +23,12 @@ Speakers closer to the audience need a delay so their sound lines up with the ma
 You can also select the mix, then hold [`CH to All Mix`](/sq/controls/#ch-to-all-mix) to see its matrix sends on the faders.
 
 > [!NOTE]
-> With the default layout, the matrices are the last 3 faders on layer [`C`](/sq/controls/#layers). All 6 layers can be customized, so yours may be somewhere else. To put a matrix on a fader, go to [`Setup`](/sq/controls/#setup), then `Surface`, then `Strip Assign`, and drag it from the top row onto a fader strip.
+> With the default layout, the matrices are on:
+>
+> - **SQ6 and SQ7:** the last 3 faders on layer [`C`](/sq/controls/#layers)
+> - **SQ5 and SQ-Rack:** faders 2 to 4 on layer [`E`](/sq/controls/#layers)
+>
+> All 6 layers can be customized, so yours may be somewhere else. To put a matrix on a fader, go to [`Setup`](/sq/controls/#setup), then `Surface`, then `Strip Assign`, and drag it from the top row onto a fader strip.
 
 ## Sending the Matrix to an Output
 
