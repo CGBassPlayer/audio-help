@@ -1,9 +1,9 @@
 ---
 title: Setting Up a Mute Group
-draft: true
 complexity: intermediate
 tags: [groups]
-keywords: [mute all, mute several channels, mute band]
+keywords: [mute all, mute several channels, mute band, panic button, mute between songs]
+validated_against: "1.6.0"
 ---
 
 A mute group mutes several channels at once with a single soft key.

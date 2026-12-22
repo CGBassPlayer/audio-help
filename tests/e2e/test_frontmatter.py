@@ -27,3 +27,6 @@ def test_guide_frontmatter(path):
     tags = _list(front, "tags")
     assert 1 <= len(tags) <= 4 and set(tags) <= TAGS, tags
     assert _list(front, "keywords")
+    if re.search(r"^validated_against:", front, re.M):
+        # Unquoted, YAML would read 4.10 as 4.1.
+        assert re.fullmatch(r'"\d+(\.\d+)+"', _field(front, "validated_against"))
