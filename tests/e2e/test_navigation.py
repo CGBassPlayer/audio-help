@@ -45,8 +45,10 @@ def test_home_shows_a_photo_beside_each_console(page, section):
     photo = link.locator("img")
     expect(photo).to_have_js_property("complete", True)
     assert photo.evaluate("e => e.naturalWidth") > 0
-    left, name = photo.bounding_box(), link.locator("span").bounding_box()
+    card, left, name = link.bounding_box(), photo.bounding_box(), link.locator("span").bounding_box()
     assert left["x"] + left["width"] <= name["x"]
+    space_right = card["x"] + card["width"] - name["x"] - name["width"]
+    assert left["x"] - card["x"] == pytest.approx(space_right, abs=1)
 
 
 @pytest.mark.parametrize("draft", DRAFTS, ids=lambda g: g.url)
