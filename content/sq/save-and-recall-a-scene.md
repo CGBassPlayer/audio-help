@@ -1,12 +1,12 @@
 ---
 title: Saving and Recalling a Scene
-draft: true
 complexity: beginner
 tags: [setup]
-keywords: [preset, snapshot, load show, save settings]
+keywords: [preset, snapshot, store, load show, save settings, restore settings]
+validated_against: "1.6.0"
 ---
 
-To get to your scenes, press the [`Scenes`](/sq/controls/#scenes) Button and tap the `Scene Manager` Tab.
+To get to your scenes, press the [`Scenes`](/sq/controls/#scenes) Button and tap the `Scene Manager` Tab. These steps use the `All Scenes` list, so tap `All Scenes` above the list if `Cue List` is selected.
 
 ## Saving a New Scene
 

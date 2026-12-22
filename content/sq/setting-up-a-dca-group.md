@@ -1,9 +1,9 @@
 ---
 title: Setting Up a DCA Group
-draft: true
 complexity: intermediate
 tags: [groups]
-keywords: [vca, one fader, control several channels]
+keywords: [vca, one fader, control several channels, turn down the band, spill]
+validated_against: "1.6.0"
 ---
 
 A DCA controls the level and mute of several channels with one fader and one mute button.

@@ -3,7 +3,10 @@ title: Adding a Press Feed
 draft: true
 complexity: advanced
 tags: [output, routing]
-keywords: [media feed, press box, camera, line out, post fader]
+keywords: [media feed, press box, news crew, mult box, camera, video, livestream, line out]
+unverified:
+  - "Giving a Copy of Main LR step 4: the manual text lists Main LR L and Main LR R, so there may be two rows to patch instead of one LR row"
+validated_against: "1.6.0"
 ---
 
 ## Giving a Copy of Main LR
@@ -24,14 +27,15 @@ Use this if you don't have time to build a separate mix.
 This uses an aux mix that follows your channel faders and mutes, but you can balance it separately from Main LR.
 
 1. Press the [`Mix` key](/sq/controls/#mix-keys) for an aux you are not already using.
-2. Press the [`Routing`](/sq/controls/#routing) screen key and touch `Aux Snd`.
-3. Touch `All On` so every channel is sent, then touch `All Post` to set the sends post fader.
-4. Turn up the faders for every channel you want in the press feed, then adjust any that sound off in the feed.
-5. Press [`LR`](/sq/controls/#lr-mix) to return to the normal mix.
-6. Press the [`I/O`](/sq/controls/#io) screen key and touch `Outputs`, then `Mix Outs`.
-7. Touch `Patch` and touch the block where your aux row meets an output socket you are not already using.
-8. Set the aux master fader to 0 dB.
-9. Verify with the person connected that they are getting a signal from you.
+2. Press the [`Sel`](/sq/controls/#sel) key on the aux's master strip.
+3. Press the [`Routing`](/sq/controls/#routing) screen key and touch `Aux Snd`.
+4. Touch `All On` so every channel is sent, then touch `All Post` to set the sends post fader.
+5. Turn up the faders for every channel you want in the press feed, then adjust any that sound off in the feed.
+6. Press [`LR`](/sq/controls/#lr-mix) to return to the normal mix.
+7. Press the [`I/O`](/sq/controls/#io) screen key and touch `Outputs`, then `Mix Outs`.
+8. Touch `Patch` and touch the block where your aux row meets an output socket you are not already using.
+9. Set the aux master fader to 0 dB.
+10. Verify with the person connected that they are getting a signal from you.
 
 > [!WARNING]
 > Check that the aux isn't already feeding a monitor wedge or IEM, and that it isn't set to pre fade, before you use it.

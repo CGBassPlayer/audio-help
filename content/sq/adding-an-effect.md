@@ -1,9 +1,9 @@
 ---
 title: Adding Reverb or Another Effect
-draft: true
 complexity: intermediate
 tags: [routing]
-keywords: [reverb, delay, fx, effects, send]
+keywords: [fx, echo, delay, hall, chorus, vocals sound dry, effects send, fx return]
+validated_against: "1.6.0"
 ---
 
 This sets up a reverb or delay that several channels share, each with its own send level.

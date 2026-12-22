@@ -1,9 +1,9 @@
 ---
 title: Recording Multitrack Audio with SQ-Drive
-draft: true
 complexity: intermediate
 tags: [recording]
-keywords: [record show, hard drive, multitrack, capture, format drive]
+keywords: [record show, usb, flash drive, thumb drive, hard drive, capture, format drive]
+validated_against: "1.6.0"
 ---
 
 SQ-Drive records up to 16 channels at 96kHz or up to 32 channels at 48kHz.
