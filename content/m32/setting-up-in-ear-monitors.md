@@ -4,6 +4,10 @@ draft: true
 complexity: intermediate
 tags: [monitors, output]
 keywords: [iem, in ears, in-ear, wireless pack, ultranet, p16, personal mixer, transmitter]
+unverified:
+  - "Linking a pair of MixBuses for a stereo in-ear mix is not described in the manual"
+  - "Steps 2-5 use the v4 OUTPUT tab wording from the press feed guide; the manual (v3-era) calls it ANALOG OUT with a fourth encoder"
+  - "Pre Fader tap point per bus pair comes from the press feed guide, not the manual"
 ---
 
 There are two ways to feed in-ear monitors. A wireless transmitter takes a mix from a console output, and a personal mixer lets each performer build their own mix.

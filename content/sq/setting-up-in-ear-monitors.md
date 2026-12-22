@@ -4,6 +4,9 @@ draft: true
 complexity: intermediate
 tags: [monitors, output]
 keywords: [iem, in ears, in-ear, wireless pack, me-1, me-500, personal mixer, transmitter]
+unverified:
+  - "The ME tab on the I/O screen is not named in the manual text; only ME patching being applied to dSnake ports is"
+  - "Pre Fade key toggling all sends from the mix strip is from the sends section; the resulting state is not shown"
 ---
 
 There are two ways to feed in-ear monitors. A wireless transmitter takes a mix from a console output, and an A&H ME personal mixer lets each performer build their own mix.

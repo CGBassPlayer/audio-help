@@ -4,6 +4,9 @@ draft: true
 complexity: intermediate
 tags: [routing]
 keywords: [reverb, delay, fx, effects, send]
+unverified:
+  - "Which knob sets a channel's bus send is not stated; the guide uses Sends on Faders instead"
+  - "Screen flow is from the v3-era manual"
 ---
 
 The X32 has 8 built-in effects slots. This sets up a reverb-style effect that several channels share, each sending a different amount to it. For a delay or reverb on the whole mix, this is the way to do it.

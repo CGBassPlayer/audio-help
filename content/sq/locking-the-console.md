@@ -4,6 +4,8 @@ draft: true
 complexity: beginner
 tags: [setup]
 keywords: [lock, password, users, walk away]
+unverified:
+  - "Unlocking: the manual says Lock is on the home screen and the user password applies, but never describes unlocking"
 ---
 
 Lock the console if you are going to step away and don't want anyone else messing with it. The lock stops changes to the surface, so lock it after soundcheck or after doors open.

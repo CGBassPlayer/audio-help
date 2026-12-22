@@ -4,6 +4,9 @@ draft: true
 complexity: advanced
 tags: [output, routing]
 keywords: [delay tower, fill, zone, time alignment, subwoofer]
+unverified:
+  - "Which fader layer or Mix key holds the matrix strips is not stated; the guide points to Strip Assign instead"
+  - "Touching the Preamp block to reach the matrix delay is inferred from the mix channel preamp section"
 ---
 
 A matrix is a separate output you can feed from your mixes and process on its own. It is the way to run a delay tower, a fill, or a sub feed. The SQ has 3 of them.
