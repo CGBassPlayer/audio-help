@@ -3,6 +3,9 @@ title: "Behringer WING"
 menuTitle: "WING"
 weight: 3
 photo: /img/wing/wing-top.png
+aliases:
+  - "/wing-compact/"
+  - "/wing-rack/"
 ---
 
 These guides are written for the full-size WING. The WING Compact and WING Rack share the same screens and menus, but their panels differ, so some button locations will not match.
