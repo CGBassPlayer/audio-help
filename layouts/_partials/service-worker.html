@@ -1,0 +1,22 @@
+{{/* Publishes /sw.js with the list of everything to save. Takes the build ID; must be deferred, like the CSS it lists. */}}
+{{ $pages := slice }}
+{{ $aliases := dict }}
+{{ range $page := site.Pages }}
+  {{ $pages = $pages | append .RelPermalink }}
+  {{ range .Aliases }}{{ $aliases = merge $aliases (dict (printf "%s/" (strings.TrimSuffix "/" .)) $page.RelPermalink) }}{{ end }}
+{{ end }}
+{{/* The CSS, search and photo options must match css.html, section.html and home.html, or the file names differ. */}}
+{{ $css := resources.Get "css/main.css" | css.TailwindCSS (dict "minify" true) | fingerprint }}
+{{ $search := resources.Get "js/search.ts" | js.Build (dict "minify" true "format" "esm") | fingerprint }}
+{{ $assets := slice $css.RelPermalink $search.RelPermalink }}
+{{ range site.Sections }}
+  {{ with .Params.photo }}{{ $assets = $assets | append ((resources.Get .).Resize "480x webp").RelPermalink }}{{ end }}
+{{ end }}
+{{ range slice "" "/fonts" }}
+  {{ $dir := . }}
+  {{ range os.ReadDir (printf "static%s" .) }}
+    {{ if in (slice ".svg" ".png" ".woff2") (path.Ext .Name) }}{{ $assets = $assets | append (printf "%s/%s" $dir .Name) }}{{ end }}
+  {{ end }}
+{{ end }}
+{{ $defines := dict "BUILD" (jsonify .) "PAGES" (jsonify $pages) "ASSETS" (jsonify $assets) "ALIASES" (jsonify $aliases) }}
+{{ (resources.Get "js/sw.ts" | js.Build (dict "targetPath" "sw.js" "minify" true "defines" $defines)).Publish }}

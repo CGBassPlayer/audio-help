@@ -1,0 +1,8 @@
+{{/* Registers the offline worker. data-build lets the worker tell this deploy's pages from the last one's. */}}
+{{ if hugo.IsProduction }}
+{{ $build := partialCached "build-id.html" . }}
+<script id="offline" data-build="{{ $build }}">
+addEventListener("load", () => navigator.serviceWorker?.register("/sw.js").catch(() => {}));
+</script>
+{{ with (templates.Defer (dict "key" "service-worker" "data" $build)) }}{{ $_ := partial "service-worker.html" . }}{{ end }}
+{{ end }}
