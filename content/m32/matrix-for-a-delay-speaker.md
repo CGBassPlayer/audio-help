@@ -35,7 +35,7 @@ To send Main LR instead, press [`SELECT`](/m32/controls/#select) above the [main
 3. Press [encoder 6](/m32/controls/#encoder-6) to turn the delay on.
 
 > [!NOTE]
-> The delay is set on the output, not on the matrix. As a rough start, sound travels about 1 foot per millisecond. Fine tune it by ear.
+> The delay is set on the output, not on the matrix. As a rough start, sound travels about 1 foot per millisecond. The [Delay Speaker Chart](/basics/delay-speaker-chart/) has exact times. Fine tune it by ear.
 
 ## EQ and Dynamics
 

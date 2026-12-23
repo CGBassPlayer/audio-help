@@ -5,7 +5,7 @@
   {{ $lines := slice (printf "# %s\n" .Title) }}
   {{ range (where .Pages "Layout" "ne" "controls").ByTitle }}{{ $lines = $lines | append (printf "- [%s](%s)" .Title (.OutputFormats.Get "markdown").RelPermalink) }}{{ else }}{{ $lines = $lines | append "No guides yet." }}{{ end }}
   {{ range where .Pages "Layout" "controls" }}{{ $lines = $lines | append (printf "\n[%s](%s)" .Title (.OutputFormats.Get "markdown").RelPermalink) }}{{ end }}
-  {{ $lines = $lines | append "\n## Manuals & console photos\n" (printf "%s\n" (trim .RawContent "\n")) }}
+  {{ with trim .RawContent "\n" }}{{ $lines = $lines | append "\n## Manuals & console photos\n" (printf "%s\n" .) }}{{ end }}
   {{ $text := delimit $lines "\n" }}
   {{ $url = (resources.FromString (printf "%s.md" .Section) $text).RelPermalink }}
   {{/* Hugo aliases only redirect HTML, so each alias gets a Markdown copy. */}}

@@ -2,7 +2,7 @@ import re
 
 import pytest
 from playwright.sync_api import expect
-from site_data import CONTENT, CONTROLS, DRAFTS, GUIDES, PAGES, SECTIONS
+from site_data import CONSOLES, CONTENT, CONTROLS, DRAFTS, GUIDES, PAGES, SECTIONS
 
 
 def md_url(path):
@@ -33,14 +33,14 @@ def test_guide_markdown_is_the_source_under_its_title(page, guide):
 
 
 @pytest.mark.parametrize("section", SECTIONS, ids=lambda s: s.slug)
-def test_console_markdown_links_its_guides(page, section):
+def test_section_markdown_links_its_guides(page, section):
     text = fetch(page, f"/{section.slug}.md")
     links = re.findall(rf"\]\((/{section.slug}/[^)]+\.md)\)", text)
     assert sorted(links) == sorted(md_url(url) for url in [*(g.url for g in GUIDES), *CONTROLS] if url.startswith(f"/{section.slug}/"))
-    assert "Manual" in text
+    assert ("## Manuals" in text) == (section in CONSOLES)
 
 
-def test_home_markdown_links_each_console(page):
+def test_home_markdown_links_each_section(page):
     text = fetch(page, "/index.md")
     for section in SECTIONS:
         assert f"[{section.menu_title}](/{section.slug}.md)" in text
