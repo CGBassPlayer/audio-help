@@ -54,7 +54,7 @@ Link a control when the reader has to find it on the surface: buttons, knobs, en
 2. Link every mention, not only the first, like the existing guides: ``[`ROUTING`](/m32/controls/#routing)``.
 3. Run `python3 -I .claude/skills/write-guide/scripts/check_controls.py content/<console>/<guide>.md`. It exits 1 on an unknown id, and lists unlinked backticked names and "encoder N" mentions as candidates. It does not read unbackticked prose ("the main fader"), so compare the `--list` output against the steps yourself.
 4. If a control has no entry in `data/<console>/controls.yaml`, leave it as plain text and report it. Add a data entry only when the manual states where the control is.
-5. A console with no `data/<console>/controls.yaml` yet (WING) has nothing to link to. Say so in the report. The link renderer (`layouts/_markup/render-link.html`) only knows the consoles named in its regex, so adding control data for a new console also means adding it there.
+5. A console with no `data/<console>/controls.yaml` has nothing to link to. Say so in the report. The link renderer (`layouts/_markup/render-link.html`) only knows the consoles named in its regex, so adding control data for a new console also means adding it there.
 
 Hugo only validates control ids on pages it renders and skips drafts, so a broken id in a draft passes the normal build. Build with drafts to prove it: `docker compose run --rm hugo --buildDrafts --destination /tmp/draft-out`.
 
