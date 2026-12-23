@@ -11,7 +11,7 @@ unverified:
   - "Meter Moves, Mute group on consoles without the buttons: encoders on the MUTE GRP screen are from the M32R LIVE manual, before v4"
   - "Meter Moves, Main LR: the button assigning the channel is from the M32 and M32R LIVE manuals, before v4. That it is lit when assigned is not stated"
   - "Meter Moves, Gate: button and red GATE light are from the M32 and M32R LIVE manuals, before v4"
-  - "Meter Moves, Insert: the manuals (before v4) have the insert on/off on the CONFIG tab, but v4 moved that tab's encoders, so no encoder is given"
+  - "Meter Moves, Insert: a console photo of the v4 CONFIG tab shows Insert on encoder 6, but not whether you turn or press it"
   - "Meter Moves tip: that solo is taken after the gate and insert is inferred from the manuals (before v4), not stated"
   - "Every Channel Is Silent, Main fader: main MUTE is from the M32 manual, before v4"
 ---
@@ -59,7 +59,7 @@ The signal reaches the channel but stops after that.
 4. **Fader:** [`SENDS ON FADERS`](/m32/controls/#sends-on-faders) should not be flashing. If it is, press it, because the faders are showing a monitor mix. Then raise the channel's [fader](/m32/controls/#fader).
 5. **Main LR:** press [`SELECT`](/m32/controls/#select) on the channel. The [stereo bus button](/m32/controls/#stereo-bus) should be lit. If not, press it. If the channel goes through a subgroup, it may be off on purpose, so check the subgroup's mute and fader instead.
 6. **Gate:** if the red light in the `GATE` section stays on while the performer plays, press the [`GATE`](/m32/controls/#gate) button to turn the gate off. If the sound comes back, lower the [threshold](/m32/controls/#gate-threshold) before you turn it on again.
-7. **Insert:** on the `CONFIG` tab, the insert should be off unless you are using one. If it is on, turn it off.
+7. **Insert:** on the `CONFIG` tab, `Insert` should be off unless you are using one. If it is on, use [encoder 6](/m32/controls/#encoder-6) to turn it off.
 
 ## Every Channel Is Silent
 
