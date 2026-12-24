@@ -1,0 +1,24 @@
+{{ $title := cond .IsHome site.Title .Title }}
+{{ $description := site.Params.description }}
+{{ if and .IsPage .Section (ne .Layout "controls") }}
+  {{ $description = printf "%s, step by step. %s guide from %s." .Title .Parent.Title site.Title }}
+{{ end }}
+{{/* Preview crawlers do not take SVG or reliably WebP, so this is a JPEG on a 1200x630 card, the shape they crop to. */}}
+{{ $photo := "/apple-touch-icon.png" }}
+{{ $size := "resize 480x480" }}
+{{ $background := "#2a2f36" }}
+{{ with .CurrentSection }}{{ with .Params.photo }}
+  {{ $photo = . }}
+  {{ $size = "fit 1120x590" }}
+  {{ $background = "#ffffff" }}
+{{ end }}{{ end }}
+{{ $image := (resources.Get $photo).Process (printf "%s jpg %s" $size $background) }}
+{{ $image = $image.Filter (images.Padding (div (sub 630 $image.Height) 2) (div (sub 1200 $image.Width) 2) $background) }}
+<meta name="description" content="{{ $description }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ $image.Permalink }}">
+<meta name="twitter:card" content="summary_large_image">
