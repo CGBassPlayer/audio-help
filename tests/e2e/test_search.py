@@ -19,6 +19,9 @@ def search(page, path, query):
         ("/m32/", "wedge", "Setting Up a Cue Wedge"),
         ("/m32/", "can't hear myself", "Sending a Channel to a Monitor Mix"),
         ("/sq/", "slpit", "Digital Input Splits"),
+        ("/basics/", "squealing", "Ringing Out Monitors"),
+        ("/basics/", "delay tower", "Delay Speaker Chart"),
+        ("/basics/", "difference", "DCA, Subgroup, Mute Group, Aux or Matrix?"),
     ],
 )
 def test_best_match_is_first(page, path, query, title):

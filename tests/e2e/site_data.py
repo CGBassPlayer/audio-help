@@ -36,6 +36,9 @@ SECTIONS = [
     for meta in [_front_matter(index)]
 ]
 
+# Sections that are not a console have no photo or manuals.
+CONSOLES = [s for s in SECTIONS if s.slug != "basics"]
+
 _ALL = [
     (Guide(path.parent.name, path.stem, meta["title"]), meta.get("draft") == "true")
     for path in sorted(CONTENT.glob("*/*.md"))

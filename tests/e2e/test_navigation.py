@@ -2,7 +2,7 @@ import re
 
 import pytest
 from playwright.sync_api import expect
-from site_data import CONTROLS, DRAFTS, GUIDES, SECTIONS
+from site_data import CONSOLES, CONTROLS, DRAFTS, GUIDES, SECTIONS
 
 
 @pytest.mark.parametrize("guide", GUIDES, ids=lambda g: g.url)
@@ -20,7 +20,7 @@ def test_two_taps_to_guide_and_back(page, guide):
 
 
 @pytest.mark.parametrize("section", SECTIONS, ids=lambda s: s.slug)
-def test_console_lists_only_its_published_guides(page, section):
+def test_section_lists_only_its_published_guides(page, section):
     page.goto(f"/{section.slug}/")
     expected = sorted((g for g in GUIDES if g.section == section.slug), key=lambda g: g.title.lower())
     links = page.locator("[data-guides] a")
@@ -38,7 +38,7 @@ def test_controls_are_linked_below_the_guides(page, url):
     expect(page).to_have_url(re.compile(re.escape(url) + "$"))
 
 
-@pytest.mark.parametrize("section", SECTIONS, ids=lambda s: s.slug)
+@pytest.mark.parametrize("section", CONSOLES, ids=lambda s: s.slug)
 def test_home_shows_a_photo_beside_each_console(page, section):
     page.goto("/")
     link = page.get_by_role("main").get_by_role("link", name=section.menu_title, exact=True)
@@ -51,12 +51,26 @@ def test_home_shows_a_photo_beside_each_console(page, section):
     assert left["x"] - card["x"] == pytest.approx(space_right, abs=1)
 
 
+def test_basics_is_a_plain_link_below_the_consoles(page):
+    page.goto("/")
+    main = page.get_by_role("main")
+    expect(main.locator("ul a")).to_have_count(len(CONSOLES))
+    link = main.get_by_role("link", name="Audio Basics", exact=True)
+    expect(link.locator("img")).to_have_count(0)
+    last = main.locator("ul a").last.bounding_box()
+    assert link.bounding_box()["y"] >= last["y"] + last["height"]
+    link.click()
+    expect(page).to_have_url(re.compile("/basics/$"))
+    expect(page.locator("[data-guides] a").first).to_be_visible()
+    expect(page.locator("details, main img")).to_have_count(0)
+
+
 @pytest.mark.parametrize("draft", DRAFTS, ids=lambda g: g.url)
 def test_drafts_are_not_published(page, draft):
     assert page.goto(draft.url).status == 404
 
 
-@pytest.mark.parametrize("section", SECTIONS, ids=lambda s: s.slug)
+@pytest.mark.parametrize("section", CONSOLES, ids=lambda s: s.slug)
 def test_manual_photos_load_and_fit(page, section):
     page.goto(f"/{section.slug}/")
     images = page.locator("details img")
