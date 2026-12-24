@@ -19,9 +19,9 @@ Ringing out a wedge means turning it up until it starts to feed back, then cutti
 
 These often fix more than EQ does:
 
-- **Point the back of the mic at the wedge.** A cardioid mic picks up least from directly behind it. A supercardioid or hypercardioid picks up least from an angle, so put the wedge a bit to one side of the back.
-- **Get the mic close to the mouth**, and keep hands off the grille.
-- **Mute every mic you are not using.** Each time the number of open mics doubles, you lose about 3 dB before feedback.
+- Point the back of the mic at the wedge. A cardioid mic picks up least from directly behind it. A supercardioid or hypercardioid picks up least from an angle, so put the wedge a bit to one side of the back.
+- Get the mic close to the mouth, and keep hands off the grille.
+- Mute every mic you are not using. Each time the number of open mics doubles, you lose about 3 dB before feedback.
 
 ## Finding and Cutting the Feedback
 
@@ -36,7 +36,7 @@ These often fix more than EQ does:
 9. When a different frequency rings, repeat steps 5 to 8 for it.
 
 > [!TIP]
-> No analyzer? With the level just under ringing, pick a likely frequency and boost it a tiny bit, slowly. If the ringing comes back, that is the one, so cut it. If nothing changes, put it back to flat and try another. Common ones are 400 Hz, 630 Hz, 1.6 kHz and 4 kHz.
+> If you don't have an analyzer, keep the level just under ringing, pick a likely frequency and slowly boost it a tiny bit. If the ringing comes back, that is the one, so cut it. If nothing changes, put it back to flat and try another. Common ones are 400 Hz, 630 Hz, 1.6 kHz and 4 kHz.
 
 ## When to Stop
 
@@ -51,10 +51,10 @@ More cuts after that take away sound without giving you more level.
 
 ## Finishing
 
-1. Turn the monitor down at least 5 dB from where it last rang. This is your safety margin.
+1. Turn the monitor down at least 5 dB from where it last rang, as a safety margin.
 2. Have someone talk or sing into the mic, and listen from a safe distance first.
 3. Turn the main speakers up to show level and check again. They can start feedback that the wedge alone did not.
-4. Save your settings. See how on the [X32 / M32](/m32/save-and-recall-a-scene/) or [SQ](/sq/save-and-recall-a-scene/).
+4. Save your settings. See Saving and Recalling a Scene for the [X32 / M32](/m32/save-and-recall-a-scene/) or [SQ](/sq/save-and-recall-a-scene/).
 
 ## If It Rings During the Show
 

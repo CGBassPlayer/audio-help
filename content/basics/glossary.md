@@ -140,4 +140,4 @@ A digital level change after the gain. Use it when the gain can't be changed, su
 - **SQ:** Trim, up to 24 dB up or down
 - **WING:** Trim, up to 18 dB up or down
 
-Need help choosing? See [DCA, Subgroup, Mute Group, Aux or Matrix?](/basics/which-one-do-i-need/)
+For help choosing between them, see [DCA, Subgroup, Mute Group, Aux or Matrix?](/basics/which-one-do-i-need/)

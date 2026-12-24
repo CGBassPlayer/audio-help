@@ -99,4 +99,4 @@ This is the delay for 100 feet (30.5 m):
 | 86°F (30°C) | 87.2 ms |
 | 104°F (40°C) | 85.7 ms |
 
-That is about 2% for every 18°F (10°C). Add it when it is colder, take it off when it is hotter. It matters most on long distances outdoors, where the air can cool a lot between soundcheck and the end of the show.
+That is about 2% for every 18°F (10°C). Add it when it is colder and take it off when it is hotter. It matters most on long distances outdoors, where the air can cool a lot between soundcheck and the end of the show.
