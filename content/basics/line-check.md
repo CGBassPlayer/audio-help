@@ -7,7 +7,7 @@ keywords: [checklist, sound check, soundcheck, before the show, test mics, patch
 
 A line check confirms that every mic and cable works and shows up on the right channel. Do it before the soundcheck, and don't start mixing yet.
 
-You need one person on stage and one at the console.
+You need one person on stage and one at the console. Or if you are running solo, you will need to remotely control the mixer with a tablet.
 
 ## Before You Start
 
