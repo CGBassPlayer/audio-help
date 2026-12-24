@@ -44,4 +44,4 @@ You can also select the mix, then hold [`CH to All Mix`](/sq/controls/#ch-to-all
 4. Make sure the delay's `In` button is on.
 
 > [!NOTE]
-> The delay goes up to 682 ms. You can change the units (ms, meters, feet) in [`Setup`](/sq/controls/#setup), then `Surface`, then `Surface Prefs`. Sound travels about 1 foot per millisecond, so that is a rough start. Fine tune it by ear.
+> The delay goes up to 682 ms. You can change the units (ms, meters, feet) in [`Setup`](/sq/controls/#setup), then `Surface`, then `Surface Prefs`. Sound travels about 1 foot per millisecond, so that is a rough start. The [Delay Speaker Chart](/basics/delay-speaker-chart/) has exact times. Fine tune it by ear.

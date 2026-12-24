@@ -13,6 +13,8 @@ These guides are no nonsense and get you back to doing what you need to do to ma
 
 - Behringer X32 and Midas M32
 - Allen & Heath SQ5, SQ6 and SQ7
+- Behringer WING
+- [Audio Basics](/basics/), for things that work the same on any console
 
 Not every task has a guide yet. Pick your console to see the ones that are ready. That page also links to the manufacturer's manuals.
 

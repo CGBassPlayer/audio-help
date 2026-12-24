@@ -37,13 +37,13 @@ def _scripts(html):
     return [re.sub(r"^/js/search\.\w+\.js$", "search", s.get("src") or s.get("id") or "inline") for s in _Tags(html).scripts]
 
 
-def test_theme_and_console_search_are_the_only_javascript(html_pages):
-    consoles = {f"{s.slug}/index.html" for s in SECTIONS}
+def test_theme_and_section_search_are_the_only_javascript(html_pages):
+    sections = {f"{s.slug}/index.html" for s in SECTIONS}
 
     def expected(name, html):
         if _is_redirect(html):
             return []
-        return ["theme", "search"] if name in consoles else ["theme"]
+        return ["theme", "search"] if name in sections else ["theme"]
 
     bad = {name: s for name, html in html_pages.items() if (s := _scripts(html)) != expected(name, html)}
     assert bad == {}
