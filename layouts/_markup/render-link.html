@@ -14,8 +14,8 @@
     <b class="block">{{ $control.name }}</b>
     {{- partial "control-locations.html" (dict "data" $data "control" $control) -}}
     <span class="block">Not yet checked on a real console.</span>
-    <a class="block" href="{{ .Destination }}">All controls</a>
-  </span>
+    {{- /* No space before the closing tag: --minify would then drop the one after it, joining the next word. */ -}}
+    <a class="block" href="{{ .Destination }}">All controls</a></span>
 {{- else -}}
   <a href="{{ .Destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text }}</a>
 {{- end -}}

@@ -93,3 +93,24 @@
 /* The manual links are a list of their own, so they need full tap targets. */
 details .prose li { margin-block: 0.5rem; }
 details .prose li a { display: flex; min-height: 2.75rem; align-items: center; }
+
+/* Browsers leave out backgrounds when printing, so everything here has to work as black on white. */
+@media print {
+  /* Doubled to beat the dark theme's selectors. */
+  :root:root {
+    color-scheme: light;
+    --c-bg: #fff; --c-fg: #000; --c-card: #fff; --c-accent: #000;
+    --c-key-bg: #fff; --c-key-fg: #000; --c-warn-bg: #fff;
+    --c-warn: #000; --c-caution: #000;
+  }
+  @page { margin: 1.5cm; }
+  body > header, body > footer, .control-pop { display: none; }
+  main { padding: 0; }
+  h1, h2, h3, h4, .prose p:has(+ ol) { break-after: avoid; }
+  li, .alert { break-inside: avoid; }
+  .prose :where(code) { border: 1px solid; box-shadow: none; }
+  .control-key::after { content: none; }
+  .alert { border: 1px solid; border-left-width: 5px; }
+  .alert-warning, .alert-caution { border-width: 3px; border-left-width: 10px; }
+  [data-badges] > span { background: none; color: #000; }
+}

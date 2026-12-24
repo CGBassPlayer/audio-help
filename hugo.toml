@@ -25,6 +25,11 @@ target = 'assets'
 source = 'static/img'
 target = 'assets/img'
 
+# And the logo, for link previews.
+[[module.mounts]]
+source = 'static/apple-touch-icon.png'
+target = 'assets/apple-touch-icon.png'
+
 [[module.mounts]]
 source = 'hugo_stats.json'
 target = 'assets/notwatching/hugo_stats.json'
@@ -42,3 +47,18 @@ ugly = true
 home = ['html', 'markdown']
 section = ['html']
 page = ['html', 'markdown']
+
+# "Related guides" at the bottom of each guide. Keywords only order guides that share a tag; the threshold drops
+# those that share nothing else, such as "usb" on both recording and firmware guides.
+[related]
+threshold = 80
+includeNewer = true
+toLower = true
+
+[[related.indices]]
+name = 'tags'
+weight = 100
+
+[[related.indices]]
+name = 'keywords'
+weight = 10
